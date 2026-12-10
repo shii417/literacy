@@ -1,0 +1,4108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>英語表現ワーク トレーニング — Unit 1〜8 全収録</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-indigo-50: #eef2ff;
+      --bg-indigo-100: #e0e7ff;
+      --bg-emerald-50: #ecfdf5;
+      --bg-emerald-100: #d1fae5;
+      --bg-sky-50: #f0f9ff;
+      --bg-sky-100: #e0f2fe;
+      --bg-violet-50: #f5f3ff;
+      --bg-violet-100: #ede9fe;
+      --bg-amber-50: #fffbeb;
+      --bg-amber-100: #fef3c7;
+      --bg-rose-50: #fff1f2;
+      --bg-rose-100: #ffe4e6;
+
+      --text-main: #0f172a;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --text-indigo: #4338ca;
+      --text-indigo-dark: #3730a3;
+      --text-emerald: #047857;
+      --text-sky: #0369a1;
+      --text-violet: #6d28d9;
+      --text-amber: #b45309;
+      --text-rose: #be123c;
+
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --sky-primary: #0284c7;
+      --violet-primary: #7c3aed;
+      --rose-primary: #e11d48;
+
+      --border-light: #e2e8f0;
+      --border-mid: #cbd5e1;
+      --border-indigo: #4f46e5;
+      --border-indigo-soft: #a5b4fc;
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+      --radius-full: 9999px;
+
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 6px 16px rgba(79, 70, 229, 0.18);
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    input[type="text"] {
+      font-family: inherit;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Header & Navigation */
+    .app-header {
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border-light);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .header-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 12px 16px 0 16px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-md);
+      background-color: var(--primary);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+      box-shadow: var(--shadow-xs);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .mode-pill-group {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--bg-subtle);
+      padding: 4px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-light);
+    }
+
+    .mode-pill-btn {
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--text-sub);
+      transition: all 0.15s ease;
+    }
+
+    .mode-pill-btn.active {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .btn-settings-back {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-subtle);
+      color: var(--text-sub);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-settings-back:hover {
+      background-color: var(--border-light);
+    }
+
+    .main-nav {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+    }
+
+    .nav-tab-btn {
+      padding: 10px 6px;
+      font-size: 13px;
+      font-weight: 800;
+      border-bottom: 3px solid transparent;
+      color: var(--text-muted);
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .nav-tab-btn:hover {
+      color: var(--text-main);
+    }
+
+    .nav-tab-btn.active {
+      border-bottom-color: var(--primary);
+      color: var(--text-indigo);
+    }
+
+    /* Main Layout */
+    .main-container {
+      flex: 1;
+      max-width: 900px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 20px 16px 40px 16px;
+    }
+
+    .stack-lg > * + * { margin-top: 22px; }
+    .stack-md > * + * { margin-top: 16px; }
+    .stack-sm > * + * { margin-top: 10px; }
+    .stack-xs > * + * { margin-top: 6px; }
+
+    .card {
+      background-color: var(--bg-card);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-xs);
+      padding: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .card { padding: 26px; }
+      .brand-title { font-size: 16px; }
+      .brand-sub { font-size: 12px; }
+      .nav-tab-btn { font-size: 14px; }
+    }
+
+    .section-heading {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .section-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    /* Grids & Option Buttons */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .grid-presets {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .grid-presets {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .span-2-sm {
+        grid-column: span 2;
+      }
+    }
+
+    .option-card-btn {
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-light);
+      background-color: var(--bg-card);
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 800;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .option-card-btn:hover {
+      border-color: var(--border-mid);
+    }
+
+    .option-card-btn.active {
+      border-color: var(--primary);
+      background-color: var(--bg-indigo-50);
+      color: var(--text-indigo-dark);
+    }
+
+    .option-card-btn.left-align {
+      text-align: left;
+    }
+
+    .mode-detail-card {
+      padding: 14px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-light);
+      background-color: var(--bg-card);
+      text-align: left;
+      transition: all 0.15s ease;
+    }
+
+    .mode-detail-card:hover {
+      border-color: var(--border-mid);
+    }
+
+    .mode-detail-card.active {
+      border-color: var(--primary);
+      background-color: var(--bg-indigo-50);
+    }
+
+    .mode-detail-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .mode-detail-card.active .mode-detail-header {
+      color: var(--text-indigo-dark);
+    }
+
+    .mode-detail-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .mode-detail-card.active .mode-detail-sub {
+      color: var(--text-indigo);
+    }
+
+    .badge-selected {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: var(--radius-full);
+      background-color: var(--primary);
+      color: #ffffff;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    /* Checkboxes Box */
+    .checkbox-panel {
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .checkbox-panel.amber {
+      background-color: var(--bg-amber-50);
+      border-color: #fde68a;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .chk-label {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .chk-label input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .chk-subtext {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Unit Selector Pills */
+    .unit-box {
+      padding-top: 10px;
+    }
+
+    .unit-box-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .unit-actions button {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--text-indigo);
+    }
+
+    .unit-actions button:hover {
+      text-decoration: underline;
+    }
+
+    .unit-pill {
+      padding: 11px 13px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-light);
+      background-color: var(--bg-card);
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: left;
+      transition: all 0.15s ease;
+    }
+
+    .unit-pill.active {
+      border-color: var(--primary);
+      background-color: var(--bg-indigo-50);
+      color: var(--text-indigo-dark);
+    }
+
+    .unit-check-circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      background-color: var(--bg-subtle);
+      color: transparent;
+      flex-shrink: 0;
+      margin-left: 8px;
+    }
+
+    .unit-pill.active .unit-check-circle {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Primary CTA Button */
+    .btn-primary-lg {
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: var(--radius-lg);
+      background-color: var(--primary);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 800;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-primary-lg:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-primary-lg:active {
+      transform: scale(0.99);
+    }
+
+    .count-pill {
+      font-size: 12px;
+      background-color: rgba(255, 255, 255, 0.22);
+      padding: 3px 10px;
+      border-radius: var(--radius-full);
+      font-weight: 800;
+    }
+
+    /* Quiz Progress & Badges */
+    .progress-card {
+      background-color: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .progress-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .badge {
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .badge-indigo { background-color: var(--bg-indigo-100); color: var(--text-indigo-dark); }
+    .badge-emerald { background-color: var(--bg-emerald-100); color: var(--text-emerald); }
+    .badge-sky { background-color: var(--bg-sky-100); color: var(--text-sky); }
+    .badge-violet { background-color: var(--bg-violet-100); color: var(--text-violet); }
+    .badge-amber { background-color: var(--bg-amber-100); color: var(--text-amber); }
+    .badge-slate { background-color: var(--bg-subtle); color: var(--text-sub); }
+
+    .score-chip {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--text-emerald);
+      background-color: var(--bg-emerald-50);
+      border: 1px solid #a7f3d0;
+      padding: 3px 10px;
+      border-radius: var(--radius-sm);
+    }
+
+    .progress-num {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background-color: var(--bg-subtle);
+      border-radius: var(--radius-full);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background-color: var(--primary);
+      transition: width 0.25s ease;
+    }
+
+    /* Question Prompt & Tiles */
+    .prompt-box {
+      padding: 16px 18px;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+    }
+
+    .prompt-jp {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    @media (min-width: 640px) {
+      .prompt-jp { font-size: 18px; }
+    }
+
+    .prompt-hint-inline {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-indigo);
+      margin-left: 6px;
+    }
+
+    .sentence-frame {
+      margin-top: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      line-height: 1.6;
+    }
+
+    .slots-area {
+      min-height: 50px;
+      min-width: 210px;
+      padding: 8px 12px;
+      border-radius: var(--radius-md);
+      background-color: #ffffff;
+      border: 2px dashed var(--border-indigo-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .slots-area.full-width {
+      width: 100%;
+      min-height: 58px;
+    }
+
+    .slots-placeholder {
+      font-size: 12px;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .word-tile {
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 800;
+      transition: transform 0.1s ease, background-color 0.15s ease;
+      user-select: none;
+    }
+
+    .word-tile:active {
+      transform: scale(0.95);
+    }
+
+    .word-tile.placed {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .word-tile.placed:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .word-tile.bank {
+      border: 2px solid var(--border-light);
+      background-color: #ffffff;
+      color: var(--text-main);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .word-tile.bank:hover:not(:disabled) {
+      border-color: var(--primary);
+      background-color: var(--bg-indigo-50);
+    }
+
+    .word-tile.bank:disabled {
+      border-color: var(--bg-subtle);
+      background-color: var(--bg-subtle);
+      color: #cbd5e1;
+      cursor: default;
+      box-shadow: none;
+    }
+
+    .tile-controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .word-counter {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-indigo-50);
+      color: var(--text-indigo);
+      border: 1px solid var(--bg-indigo-100);
+    }
+
+    .mini-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .mini-btn {
+      font-size: 12px;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-subtle);
+      color: var(--text-sub);
+      transition: all 0.15s ease;
+    }
+
+    .mini-btn:hover {
+      background-color: var(--border-light);
+    }
+
+    .mini-btn.amber {
+      background-color: var(--bg-amber-50);
+      color: var(--text-amber);
+      border: 1px solid #fde68a;
+    }
+
+    .mini-btn.amber:hover {
+      background-color: var(--bg-amber-100);
+    }
+
+    .tile-bank-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 4px;
+    }
+
+    /* Text Inputs */
+    .text-input-field {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-mid);
+      background-color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .text-input-field:focus {
+      border-color: var(--primary);
+    }
+
+    .text-input-inline {
+      min-width: 210px;
+      padding: 8px 12px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-indigo-soft);
+      background-color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .text-input-inline:focus {
+      border-color: var(--primary);
+    }
+
+    /* Speaking Dialogue */
+    .dialogue-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .speaker-avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: #ffffff;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .speaker-a { background-color: var(--primary); }
+    .speaker-b { background-color: #059669; }
+
+    .speaking-jp-tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-sky-100);
+      color: var(--text-sky);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .speaking-blank-slot {
+      display: inline-block;
+      min-width: 160px;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      border-bottom: 2px solid #94a3b8;
+      background-color: #ffffff;
+      color: #94a3b8;
+      font-weight: 800;
+    }
+
+    .speaking-blank-slot.filled {
+      background-color: var(--bg-sky-50);
+      border-bottom-color: var(--sky-primary);
+      color: var(--text-sky);
+    }
+
+    .choice-btn {
+      padding: 8px 13px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border-light);
+      background-color: #ffffff;
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 800;
+      transition: all 0.15s ease;
+    }
+
+    .choice-btn:hover:not(:disabled) {
+      border-color: var(--sky-primary);
+      background-color: var(--bg-sky-50);
+    }
+
+    .choice-btn.selected {
+      border-color: var(--sky-primary);
+      background-color: var(--sky-primary);
+      color: #ffffff;
+    }
+
+    /* Feedback & Action Buttons */
+    .feedback-box {
+      padding: 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid;
+    }
+
+    .feedback-box.correct {
+      background-color: var(--bg-emerald-50);
+      border-color: #a7f3d0;
+    }
+
+    .feedback-box.wrong {
+      background-color: var(--bg-rose-50);
+      border-color: #fecdd3;
+    }
+
+    .feedback-title {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .feedback-box.correct .feedback-title { color: var(--text-emerald); }
+    .feedback-box.wrong .feedback-title { color: var(--text-rose); }
+
+    .answer-reveal-box {
+      background-color: rgba(255, 255, 255, 0.92);
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light);
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    .tip-text {
+      font-size: 12px;
+      color: var(--text-sub);
+      line-height: 1.55;
+    }
+
+    .alert-box {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .alert-amber {
+      background-color: var(--bg-amber-50);
+      border: 1px solid #fde68a;
+      color: var(--text-amber);
+    }
+
+    .alert-rose {
+      background-color: var(--bg-rose-50);
+      border: 1px solid #fecdd3;
+      color: var(--text-rose);
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      background-color: var(--primary);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      box-shadow: var(--shadow-xs);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-next {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      background-color: #0f172a;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      box-shadow: var(--shadow-xs);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-next:hover {
+      background-color: #1e293b;
+    }
+
+    .link-toggle-btn {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--text-indigo);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 8px;
+    }
+
+    .link-toggle-btn:hover {
+      text-decoration: underline;
+    }
+
+    /* Results Screen */
+    .result-header {
+      text-align: center;
+    }
+
+    .result-badge-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 60px;
+      height: 60px;
+      border-radius: var(--radius-lg);
+      background-color: var(--bg-indigo-100);
+      color: var(--text-indigo-dark);
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    .stat-card {
+      padding: 14px 10px;
+      border-radius: var(--radius-md);
+      text-align: center;
+      border: 1px solid var(--border-light);
+      background-color: var(--bg-subtle);
+    }
+
+    .stat-card.emerald {
+      background-color: var(--bg-emerald-50);
+      border-color: #a7f3d0;
+      color: var(--text-emerald);
+    }
+
+    .stat-card.indigo {
+      background-color: var(--bg-indigo-50);
+      border-color: var(--bg-indigo-100);
+      color: var(--text-indigo-dark);
+    }
+
+    .stat-label {
+      font-size: 11px;
+      font-weight: 800;
+      opacity: 0.85;
+    }
+
+    .stat-value {
+      font-size: 22px;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    .breakdown-item {
+      padding: 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-light);
+      background-color: #ffffff;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .breakdown-item.mistake {
+      background-color: var(--bg-rose-50);
+      border-color: #fecdd3;
+    }
+
+    .result-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: center;
+      padding-top: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .result-actions {
+        flex-direction: row;
+      }
+    }
+
+    .btn-action-sec {
+      padding: 13px 22px;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .btn-rose { background-color: var(--rose-primary); color: #ffffff; }
+    .btn-indigo { background-color: var(--primary); color: #ffffff; }
+    .btn-slate { background-color: var(--bg-subtle); color: var(--text-main); }
+
+    /* Listening Script Viewer Tab */
+    .filter-pills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      padding: 6px 12px;
+      border-radius: var(--radius-md);
+      font-size: 12px;
+      font-weight: 800;
+      border: 1px solid var(--border-light);
+      background-color: #ffffff;
+      color: var(--text-sub);
+    }
+
+    .filter-pill.active {
+      background-color: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .viewer-controls-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .viewer-controls-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .disp-toggle-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      padding: 4px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+    }
+
+    .disp-toggle-btn {
+      padding: 7px 6px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--text-sub);
+    }
+
+    .disp-toggle-btn.active {
+      background-color: #ffffff;
+      color: var(--text-indigo);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .search-wrap {
+      position: relative;
+    }
+
+    .search-clear-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-subtle);
+      color: var(--text-sub);
+    }
+
+    .ex-card {
+      background-color: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-light);
+      overflow: hidden;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .ex-card-header {
+      padding: 12px 16px;
+      background-color: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .btn-violet-sm {
+      padding: 6px 12px;
+      border-radius: var(--radius-md);
+      background-color: var(--violet-primary);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .script-row {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--bg-subtle);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .script-row:last-child {
+      border-bottom: none;
+    }
+
+    .script-row.clickable {
+      cursor: pointer;
+    }
+
+    .script-row.clickable:hover {
+      background-color: var(--bg-indigo-50);
+    }
+
+    .mask-chip {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .mask-chip.en { background-color: var(--border-light); color: var(--text-sub); }
+    .mask-chip.jp { background-color: var(--bg-amber-100); color: var(--text-amber); }
+
+    mark.hl {
+      background-color: #fde047;
+      color: var(--text-main);
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    /* Variation Guide */
+    .guide-unit-card {
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .guide-unit-header {
+      padding: 10px 14px;
+      background-color: var(--bg-indigo-50);
+      border-bottom: 1px solid var(--bg-indigo-100);
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-indigo-dark);
+    }
+
+    .guide-item {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--bg-subtle);
+      font-size: 13px;
+    }
+
+    .guide-item:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & 3 Main Navigation Tabs -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand" onclick="switchMainTab('practice'); goHome();">
+          <div class="brand-icon">E</div>
+          <div>
+            <div class="brand-title">英語表現ワーク トレーニング</div>
+            <div class="brand-sub">Unit 1〜8（Writing・Speaking・リスニングスクリプト）</div>
+          </div>
+        </div>
+
+        <div class="header-controls">
+          <div class="mode-pill-group" title="解答方式の切り替え">
+            <button type="button" id="hdr-mode-choice" class="mode-pill-btn active" onclick="switchInputModeGlobal('choice')">
+              選択式
+            </button>
+            <button type="button" id="hdr-mode-typing" class="mode-pill-btn" onclick="switchInputModeGlobal('typing')">
+              手入力
+            </button>
+          </div>
+
+          <button type="button" id="btn-home" class="btn-settings-back hidden" onclick="goHome()">
+            設定へ
+          </button>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <button type="button" id="tab-btn-practice" class="nav-tab-btn active" onclick="switchMainTab('practice')">
+          問題演習
+        </button>
+        <button type="button" id="tab-btn-scripts" class="nav-tab-btn" onclick="switchMainTab('scripts')">
+          リスニング文章確認
+        </button>
+        <button type="button" id="tab-btn-guide" class="nav-tab-btn" onclick="switchMainTab('guide')">
+          変わりやすい表現一覧
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-container">
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: 問題演習 (PRACTICE)                                             -->
+    <!-- ===================================================================== -->
+    <div id="tab-view-practice" class="stack-lg">
+
+      <!-- SETUP SCREEN -->
+      <section id="screen-setup" class="card stack-lg">
+        <div>
+          <h2 class="section-heading">トレーニング設定</h2>
+          <p class="section-desc">出題範囲・セクション・出題順・解答方式を選んで演習を開始します。</p>
+        </div>
+
+        <!-- 1. 出題範囲 -->
+        <div>
+          <label class="field-label">1. 出題範囲（Unit）</label>
+          <div class="grid-2">
+            <button type="button" id="scope-all" class="option-card-btn active" onclick="setScope('all')">
+              全範囲 (Unit 1〜8)
+            </button>
+            <button type="button" id="scope-unit" class="option-card-btn" onclick="setScope('unit')">
+              チャプターごと選択
+            </button>
+          </div>
+
+          <div id="unit-selector-box" class="unit-box hidden">
+            <div class="unit-box-header">
+              <span>出題するUnitを選択（複数可・Unit 7はリスニング文章のみ収録）</span>
+              <div class="unit-actions">
+                <button type="button" onclick="selectAllUnits(true)">すべて選択</button>
+                <span> | </span>
+                <button type="button" onclick="selectAllUnits(false)">全解除</button>
+              </div>
+            </div>
+            <div id="unit-pills" class="grid-2"></div>
+          </div>
+        </div>
+
+        <!-- 2. セクション選択 -->
+        <div>
+          <label class="field-label">2. セクション選択</label>
+          <div class="grid-presets">
+            <button type="button" id="preset-all" class="option-card-btn left-align active" onclick="applySectionPreset('all')">
+              すべて（全セクション）
+            </button>
+            <button type="button" id="preset-ws" class="option-card-btn left-align" onclick="applySectionPreset('ws')">
+              Writing + Speaking 一緒
+            </button>
+            <button type="button" id="preset-w" class="option-card-btn left-align" onclick="applySectionPreset('w')">
+              Writing のみ (Ex1 + Ex2記述)
+            </button>
+            <button type="button" id="preset-s" class="option-card-btn left-align" onclick="applySectionPreset('s')">
+              Speaking のみ (対話穴埋め)
+            </button>
+            <button type="button" id="preset-script" class="option-card-btn left-align span-2-sm" onclick="applySectionPreset('script')">
+              リスニング文章のみ（Unit 1〜8 全24ファイル・93文）
+            </button>
+          </div>
+
+          <div class="checkbox-panel">
+            <label class="chk-label">
+              <input type="checkbox" id="chk-sec-writing-ex1" checked onchange="syncSectionCheckboxes()" />
+              <span>Writing Ex1（語句整序）</span>
+            </label>
+            <label class="chk-label">
+              <input type="checkbox" id="chk-sec-writing-ex2" checked onchange="syncSectionCheckboxes()" />
+              <span>Writing Ex2（記述・全文1単語並べ替え）</span>
+            </label>
+            <label class="chk-label">
+              <input type="checkbox" id="chk-sec-speaking" checked onchange="syncSectionCheckboxes()" />
+              <span>Speaking（対話文穴埋め）</span>
+            </label>
+            <label class="chk-label">
+              <input type="checkbox" id="chk-sec-script" checked onchange="syncSectionCheckboxes()" />
+              <span>リスニング文章並べ替え（音声なし・1単語並べ替え）</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- 3. 出題順 -->
+        <div>
+          <label class="field-label">3. 出題順</label>
+          <div class="grid-2">
+            <button type="button" id="order-seq" class="option-card-btn active" onclick="setOrder('sequential')">
+              順番通り
+            </button>
+            <button type="button" id="order-rand" class="option-card-btn" onclick="setOrder('random')">
+              ランダム
+            </button>
+          </div>
+        </div>
+
+        <!-- 4. 解答方式 -->
+        <div>
+          <label class="field-label">4. 解答方式（演習中もヘッダーで切替可能）</label>
+          <div class="grid-2">
+            <button type="button" id="setup-mode-choice" class="mode-detail-card active" onclick="switchInputModeGlobal('choice')">
+              <div class="mode-detail-header">
+                <span>選択式（1単語チップ並べ替え・選択肢）</span>
+                <span id="badge-choice-selected" class="badge-selected">選択中</span>
+              </div>
+              <div class="mode-detail-sub">記述(Ex2)も含め、すべて1単語ごとのチップをタップして全文を組み立て</div>
+            </button>
+
+            <button type="button" id="setup-mode-typing" class="mode-detail-card" onclick="switchInputModeGlobal('typing')">
+              <div class="mode-detail-header">
+                <span>手入力（キーボード入力）</span>
+                <span id="badge-typing-selected" class="badge-selected hidden">選択中</span>
+              </div>
+              <div class="mode-detail-sub">大文字/小文字・句読点・短縮形ゆれ自動判定で本番さながらの練習</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- 5. 出題バリエーション -->
+        <div>
+          <label class="field-label">5. 出題バリエーション（テスト本番対策）</label>
+          <div class="checkbox-panel amber">
+            <label class="chk-label">
+              <input type="checkbox" id="chk-opt-writing-alt" onchange="updateAdditionalOptions()" />
+              <div>
+                <div>Writing の単語アレンジ問題（応用バリエーション）も含める</div>
+                <div class="chk-subtext">名詞・動詞・主語・時間などが入れ替わった応用問題を追加出題します</div>
+              </div>
+            </label>
+            <label class="chk-label">
+              <input type="checkbox" id="chk-opt-speaking-alt" onchange="updateAdditionalOptions()" />
+              <div>
+                <div>Speaking の別表現（Ex2 入れ替え表現）も出題する</div>
+                <div class="chk-subtext">Ex1の基本表現だけでなく、カッコ内の別表現パターンもすべて出題します</div>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Validation Error -->
+        <div id="setup-error" class="alert-box alert-rose hidden">
+          選択された条件に該当する問題がありません。セクションまたはUnitを選択してください。
+        </div>
+
+        <!-- Start Button -->
+        <div>
+          <button type="button" class="btn-primary-lg" onclick="startQuiz()">
+            <span>トレーニングを開始する</span>
+            <span id="question-count-badge" class="count-pill">全128問</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- QUIZ SCREEN -->
+      <section id="screen-quiz" class="stack-md hidden">
+        <div class="progress-card">
+          <div class="progress-top">
+            <div class="badge-row">
+              <span id="quiz-unit-badge" class="badge badge-indigo">Unit 1</span>
+              <span id="quiz-section-badge" class="badge badge-emerald">Writing</span>
+              <span id="quiz-var-badge" class="badge badge-slate">基本</span>
+              <span id="quiz-input-badge" class="badge badge-indigo">選択式</span>
+            </div>
+            <div class="badge-row">
+              <span id="quiz-score-text" class="score-chip">正解数: 0</span>
+              <span id="quiz-progress-text" class="progress-num">第 1 / 128 問</span>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div id="quiz-progress-bar" class="progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div id="question-card" class="card stack-md"></div>
+      </section>
+
+      <!-- RESULT SCREEN -->
+      <section id="screen-result" class="card stack-lg hidden">
+        <div class="result-header">
+          <div class="result-badge-icon">完了</div>
+          <h2 class="section-heading">トレーニング結果</h2>
+          <p class="section-desc">正答率と間違えた問題を確認して復習しましょう。</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">出題数</div>
+            <div id="res-total" class="stat-value">0問</div>
+          </div>
+          <div class="stat-card emerald">
+            <div class="stat-label">正解</div>
+            <div id="res-correct" class="stat-value">0問</div>
+          </div>
+          <div class="stat-card indigo">
+            <div class="stat-label">正答率</div>
+            <div id="res-rate" class="stat-value">0%</div>
+          </div>
+        </div>
+
+        <div id="res-breakdown" class="stack-sm"></div>
+
+        <div class="result-actions">
+          <button type="button" id="btn-retry-mistakes" class="btn-action-sec btn-rose hidden" onclick="retryMistakes()">
+            間違えた問題だけ再挑戦
+          </button>
+          <button type="button" class="btn-action-sec btn-indigo" onclick="startQuiz()">
+            同じ設定でもう一度
+          </button>
+          <button type="button" class="btn-action-sec btn-slate" onclick="goHome()">
+            設定画面へ戻る
+          </button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: リスニング文章確認 (LISTENING TRANSCRIPT VIEWER)                 -->
+    <!-- ===================================================================== -->
+    <div id="tab-view-scripts" class="stack-md hidden">
+      <div class="card stack-md">
+        <div class="progress-top">
+          <div>
+            <h2 class="section-heading">リスニング文章確認（Unit 1〜8 全24ファイル・93文）</h2>
+            <p class="section-desc">すべての英文・和訳の確認、暗記チェック、Exercise単位での1単語並べ替え演習ができます。</p>
+          </div>
+          <span id="script-match-count" class="badge badge-violet">93文表示中</span>
+        </div>
+
+        <div>
+          <div class="field-label" style="font-size:12px;">Unit 絞り込み</div>
+          <div id="script-unit-filters" class="filter-pills-wrap"></div>
+        </div>
+
+        <div class="viewer-controls-grid">
+          <div>
+            <div class="field-label" style="font-size:12px;">暗記用表示モード（隠した行はタップで個別表示）</div>
+            <div class="disp-toggle-group">
+              <button type="button" id="disp-mode-both" class="disp-toggle-btn active" onclick="setScriptDisplayMode('both')">
+                英文＋和訳
+              </button>
+              <button type="button" id="disp-mode-hide-jp" class="disp-toggle-btn" onclick="setScriptDisplayMode('hide-jp')">
+                和訳を隠す
+              </button>
+              <button type="button" id="disp-mode-hide-en" class="disp-toggle-btn" onclick="setScriptDisplayMode('hide-en')">
+                英文を隠す
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <div class="field-label" style="font-size:12px;">キーワード検索（英語・日本語対応）</div>
+            <div class="search-wrap">
+              <input type="text" id="script-search-input" class="text-input-field" style="padding:8px 64px 8px 12px; font-size:13px;"
+                oninput="handleScriptSearch(this.value)"
+                placeholder="例: airport / 予約 / engineer / バスケット..." />
+              <button type="button" id="script-search-clear" class="search-clear-btn hidden" onclick="clearScriptSearch()">
+                クリア
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="scripts-list-container" class="stack-lg"></div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: 変わりやすい表現一覧 (EXAM VARIATION GUIDE)                    -->
+    <!-- ===================================================================== -->
+    <div id="tab-view-guide" class="stack-md hidden">
+      <div class="card stack-md">
+        <div>
+          <h2 class="section-heading">テストで単語・表現が少し変わりそうな箇所一覧</h2>
+          <p class="section-desc">
+            Writing & Speaking の骨組み（文法・語順）はそのままに、テスト本番で名詞・動詞・主語・時間・場所が入れ替えられやすい箇所のまとめです。
+          </p>
+        </div>
+        <div id="variation-guide-container" class="stack-md"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    // =========================================================================
+    // 1. UNITS METADATA (Units 1 to 8)
+    // =========================================================================
+    const UNITS_META = [
+      { id: 1, label: "Unit 1", topic: "自己紹介・仕事" },
+      { id: 2, label: "Unit 2", topic: "趣味・出会い・外出" },
+      { id: 3, label: "Unit 3", topic: "食べ物・料理・見舞い" },
+      { id: 4, label: "Unit 4", topic: "スポーツ・約束" },
+      { id: 5, label: "Unit 5", topic: "文化・ほめ言葉/感謝" },
+      { id: 6, label: "Unit 6", topic: "交通/乗り物・あいづち" },
+      { id: 7, label: "Unit 7", topic: "旅行・ホテル・シャトルバス（リスニング文章のみ）" },
+      { id: 8, label: "Unit 8", topic: "社会問題・注意/許可・マナー" }
+    ];
+
+    // =========================================================================
+    // 2. DATASET A: WRITING & SPEAKING PROBLEMS (Units 1 to 6, 8)
+    // =========================================================================
+    const WS_PROBLEMS = [
+      // ==================== UNIT 1 ====================
+      {
+        id: "u1-w1-1", unit: 1, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "「自己紹介」に関わる表現",
+        standard: {
+          jp: "私の友人の中にはフランス語を話す人もいます。",
+          scrambleHint: "( speak / French / friends )",
+          prefix: "Some of my",
+          suffix: ".",
+          targetText: "friends speak French",
+          fullText: "Some of my friends speak French."
+        },
+        variation: {
+          jp: "私のクラスメートの中にはスペイン語を話す人もいます。",
+          scrambleHint: "( speak / Spanish / classmates )",
+          prefix: "Some of my",
+          suffix: ".",
+          targetText: "classmates speak Spanish",
+          fullText: "Some of my classmates speak Spanish."
+        },
+        tip: "friends (classmates/coworkers), French (Spanish/Chinese) のように名詞と言語が変わりやすい。"
+      },
+      {
+        id: "u1-w1-2", unit: 1, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "「自己紹介」に関わる表現",
+        standard: {
+          jp: "私の三人の子どもたちは生徒です。",
+          scrambleHint: "( students / are / children )",
+          prefix: "My three",
+          suffix: ".",
+          targetText: "children are students",
+          fullText: "My three children are students."
+        },
+        variation: {
+          jp: "私の二人の兄は大学生です。",
+          scrambleHint: "( college / students / are / brothers )",
+          prefix: "My two",
+          suffix: ".",
+          targetText: "brothers are college students",
+          fullText: "My two brothers are college students."
+        },
+        tip: "three children (two brothers), students (teachers/college students) の複数形呼応に注意。"
+      },
+      {
+        id: "u1-w1-3", unit: 1, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "「自己紹介」に関わる表現",
+        standard: {
+          jp: "私は学校で英語を学んでいます。",
+          scrambleHint: "( school / at / English )",
+          prefix: "I study",
+          suffix: ".",
+          targetText: "English at school",
+          fullText: "I study English at school."
+        },
+        variation: {
+          jp: "私は図書館で歴史を学んでいます。",
+          scrambleHint: "( library / the / at / history )",
+          prefix: "I study",
+          suffix: ".",
+          targetText: "history at the library",
+          fullText: "I study history at the library."
+        },
+        tip: "English (history/math), at school (at home/at the library) の教科と場所が変わりやすい。"
+      },
+      {
+        id: "u1-w2", unit: 1, section: "writing", type: "translate",
+        title: "Writing Ex2（記述・全文並べ替え）",
+        theme: "「自己紹介」に関わる表現",
+        standard: {
+          jp: "私は東京に住んでいます。",
+          vocabHint: "live in ＋ 都市名",
+          answers: ["I live in Tokyo."],
+          model: "I live in Tokyo."
+        },
+        variation: {
+          jp: "私の叔母は大阪に住んでいます。",
+          vocabHint: "live in ＋ 都市名（三人称単数 lives）",
+          answers: ["My aunt lives in Osaka."],
+          model: "My aunt lives in Osaka."
+        },
+        tip: "I (My aunt / We), Tokyo (Osaka/Kyoto) の主語と都市名が変わっても書けるように。"
+      },
+      {
+        id: "u1-s1", unit: 1, section: "speaking", type: "speaking",
+        title: "Speaking（対話文穴埋め）",
+        theme: "「自己紹介」の表現",
+        lines: [
+          { speaker: "A", text: "Hi. I'm Christine. Please call me Chris. Nice to meet you." },
+          { speaker: "B", text: "Hi, Chris. I'm Sophia. Nice to meet you, too. What do you do?" },
+          {
+            speaker: "A", blankIndex: 1, prefix: "", suffix: " How nice! Where do you live?",
+            choices: [
+              { text: "I'm a student.", jp: "私は学生です。", isEx1: true },
+              { text: "I'm a systems engineer.", jp: "私はシステムエンジニアです。", isEx1: false },
+              { text: "I teach at college.", jp: "私は大学で教えています。", isEx1: false }
+            ]
+          },
+          {
+            speaker: "A", blankIndex: 2, prefix: "", suffix: " How about you?",
+            choices: [
+              { text: "I live in my school dormitory.", jp: "私は学校の寮に住んでいます。", isEx1: true },
+              { text: "I live in Brooklyn.", jp: "私はブルックリンに住んでいます。", isEx1: false },
+              { text: "Near here.", jp: "この近くです。", isEx1: false }
+            ]
+          }
+        ],
+        tip: "職業・身分（I'm a student. / I'm a systems engineer. / I teach at college.）と居住地3パターンをすべて押さえよう。"
+      },
+
+      // ==================== UNIT 2 ====================
+      {
+        id: "u2-w1-1", unit: 2, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "「趣味」に関わる表現",
+        standard: {
+          jp: "私は時間がある時、映画を観ます。",
+          scrambleHint: "( in / watch / movies )",
+          prefix: "I",
+          suffix: "my free time.",
+          targetText: "watch movies in",
+          fullText: "I watch movies in my free time."
+        },
+        variation: {
+          jp: "私は時間がある時、本を読みます。",
+          scrambleHint: "( in / read / books )",
+          prefix: "I",
+          suffix: "my free time.",
+          targetText: "read books in",
+          fullText: "I read books in my free time."
+        },
+        tip: "watch movies (read books / listen to music) ＋ in my free time の語順に注意。"
+      },
+      {
+        id: "u2-w1-2", unit: 2, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "「趣味」に関わる表現",
+        standard: {
+          jp: "私の母は、ガーデニングに夢中です。",
+          scrambleHint: "( gardening / into / is )",
+          prefix: "My mother",
+          suffix: ".",
+          targetText: "is into gardening",
+          fullText: "My mother is into gardening."
+        },
+        variation: {
+          jp: "私の父は、料理に夢中です。",
+          scrambleHint: "( cooking / into / is )",
+          prefix: "My father",
+          suffix: ".",
+          targetText: "is into cooking",
+          fullText: "My father is into cooking."
+        },
+        tip: "mother (father), gardening (cooking/fishing) ＋ be into ~（〜に夢中である）。"
+      },
+      {
+        id: "u2-w1-3", unit: 2, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "「趣味」に関わる表現",
+        standard: {
+          jp: "あなたの趣味は何ですか。",
+          scrambleHint: "( hobbies / your / are )",
+          prefix: "What",
+          suffix: "?",
+          targetText: "are your hobbies",
+          fullText: "What are your hobbies?"
+        },
+        variation: {
+          jp: "あなたの趣味は何ですか。（単数形）",
+          scrambleHint: "( hobby / your / is )",
+          prefix: "What",
+          suffix: "?",
+          targetText: "is your hobby",
+          fullText: "What is your hobby?"
+        },
+        tip: "単数形になると What is your hobby? のように be 動詞が is に変化する点に注意！"
+      },
+      {
+        id: "u2-w2", unit: 2, section: "writing", type: "translate",
+        title: "Writing Ex2（記述・全文並べ替え）",
+        theme: "「趣味」に関わる表現",
+        standard: {
+          jp: "私は、ジョギングをするとさわやかな気分になります。",
+          vocabHint: "さわやかな気分になる：feel refreshed（Jogging makes me ~）",
+          answers: ["Jogging makes me feel refreshed."],
+          model: "Jogging makes me feel refreshed."
+        },
+        variation: {
+          jp: "私は、水泳をするとリラックスした気分になります。",
+          vocabHint: "リラックスした気分になる：feel relaxed（Swimming makes me ~）",
+          answers: ["Swimming makes me feel relaxed."],
+          model: "Swimming makes me feel relaxed."
+        },
+        tip: "Jogging (Swimming/Running), refreshed (relaxed/happy) の無生物主語構文（make O do）。"
+      },
+      {
+        id: "u2-s1", unit: 2, section: "speaking", type: "speaking",
+        title: "Speaking（対話文穴埋め）",
+        theme: "「出会い」の表現",
+        lines: [
+          { speaker: "A", text: "Hi, Noa. How are you?" },
+          {
+            speaker: "B", blankIndex: 1, prefix: "", suffix: " Great to see you.",
+            choices: [
+              { text: "I'm good.", jp: "元気です。", isEx1: true },
+              { text: "Pretty good.", jp: "かなり元気です。", isEx1: false },
+              { text: "Not too bad.", jp: "まあまあです。", isEx1: false }
+            ]
+          },
+          { speaker: "A", text: "Thanks. Great to see you, too. Long time no see." },
+          {
+            speaker: "B", blankIndex: 2, prefix: "Yes, ", suffix: "",
+            choices: [
+              { text: "it's been a while.", jp: "久しぶりですね。", isEx1: true },
+              { text: "indeed.", jp: "本当にそうですね。", isEx1: false },
+              { text: "I've been busy.", jp: "ずっと忙しかったです。", isEx1: false }
+            ]
+          }
+        ],
+        tip: "How are you? への返答3パターンと、久しぶりのあいさつ3パターンを覚えよう。"
+      },
+
+      // ==================== UNIT 3 ====================
+      {
+        id: "u3-w1-1", unit: 3, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "「食べ物」に関わる表現",
+        standard: {
+          jp: "ふだんは、朝7時に朝食を食べます。",
+          scrambleHint: "( have / at / breakfast )",
+          prefix: "I usually",
+          suffix: "seven in the morning.",
+          targetText: "have breakfast at",
+          fullText: "I usually have breakfast at seven in the morning."
+        },
+        variation: {
+          jp: "ふだんは、夕方6時に夕食を食べます。",
+          scrambleHint: "( have / at / dinner )",
+          prefix: "I usually",
+          suffix: "six in the evening.",
+          targetText: "have dinner at",
+          fullText: "I usually have dinner at six in the evening."
+        },
+        tip: "have breakfast at seven in the morning → have dinner at six in the evening のように食事と時刻が変わる。"
+      },
+      {
+        id: "u3-w1-2", unit: 3, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "「食べ物」に関わる表現",
+        standard: {
+          jp: "今夜、私たちは外食するつもりです。",
+          scrambleHint: "( eat / to / going )",
+          prefix: "We are",
+          suffix: "out tonight.",
+          targetText: "going to eat",
+          fullText: "We are going to eat out tonight."
+        },
+        variation: {
+          jp: "明日、彼らは外食するつもりです。",
+          scrambleHint: "( eat / to / going )",
+          prefix: "They are",
+          suffix: "out tomorrow.",
+          targetText: "going to eat",
+          fullText: "They are going to eat out tomorrow."
+        },
+        tip: "We (They), tonight (tomorrow) と be going to eat out（外食するつもり）。"
+      },
+      {
+        id: "u3-w1-3", unit: 3, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "「食べ物」に関わる表現",
+        standard: {
+          jp: "このカレーは辛かったですか。",
+          scrambleHint: "( was / curry / this )",
+          prefix: "",
+          suffix: "hot?",
+          targetText: "Was this curry",
+          fullText: "Was this curry hot?"
+        },
+        variation: {
+          jp: "あのスープは辛かったですか。",
+          scrambleHint: "( was / soup / that )",
+          prefix: "",
+          suffix: "spicy?",
+          targetText: "Was that soup",
+          fullText: "Was that soup spicy?"
+        },
+        tip: "this curry (that soup), hot (spicy/sweet) の過去形疑問文。文頭は大文字 Was。"
+      },
+      {
+        id: "u3-w2", unit: 3, section: "writing", type: "translate",
+        title: "Writing Ex2（記述・全文並べ替え）",
+        theme: "「食べ物」に関わる表現",
+        standard: {
+          jp: "今、韓国レストランは人気があります。",
+          vocabHint: "韓国レストラン（複数形）：Korean restaurants",
+          answers: [
+            "Korean restaurants are popular now.",
+            "Korean restaurant is so popular."
+          ],
+          model: "Korean restaurants are popular now."
+        },
+        variation: {
+          jp: "今、日本食レストランは人気があります。",
+          vocabHint: "日本食レストラン（複数形）：Japanese restaurants",
+          answers: ["Japanese restaurants are popular now."],
+          model: "Japanese restaurants are popular now."
+        },
+        tip: "Korean restaurants (Japanese restaurants / ramen shops) ※複数形＋areに注意。"
+      },
+      {
+        id: "u3-s1", unit: 3, section: "speaking", type: "speaking",
+        title: "Speaking（対話文穴埋め）",
+        theme: "「見舞い」の表現",
+        lines: [
+          { speaker: "A", text: "Hi, Mary. How are you feeling?" },
+          {
+            speaker: "B", blankIndex: 1, prefix: "I have ", suffix: "",
+            choices: [
+              { text: "a sore throat.", jp: "のどが痛いです", isEx1: true },
+              { text: "a cold.", jp: "風邪をひいています", isEx1: false },
+              { text: "a cough.", jp: "咳が出ます", isEx1: false },
+              { text: "a high fever.", jp: "高熱があります", isEx1: false }
+            ]
+          },
+          {
+            speaker: "A", blankIndex: 2, prefix: "Oh, I'm sorry to hear that. ", suffix: "",
+            choices: [
+              { text: "I hope you'll feel better soon.", jp: "早く良くなるといいですね。", isEx1: true },
+              { text: "Don't work hard.", jp: "無理しないでね。", isEx1: false },
+              { text: "Please take care of yourself.", jp: "お大事にしてください。", isEx1: false }
+            ]
+          },
+          { speaker: "B", text: "Thank you for your kindness." }
+        ],
+        tip: "症状（a sore throat. / a cold. / a cough. / a high fever.）すべてに冠詞「a」がつく点に注意。"
+      },
+
+      // ==================== UNIT 4 ====================
+      {
+        id: "u4-w1-1", unit: 4, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "「スポーツ」に関わる表現",
+        standard: {
+          jp: "このチームは強い。",
+          scrambleHint: "( is / team / strong )",
+          prefix: "This",
+          suffix: ".",
+          targetText: "team is strong",
+          fullText: "This team is strong."
+        },
+        variation: {
+          jp: "あの選手は速い。",
+          scrambleHint: "( is / player / fast )",
+          prefix: "That",
+          suffix: ".",
+          targetText: "player is fast",
+          fullText: "That player is fast."
+        },
+        tip: "This team is strong → That player is fast のように主語と形容詞が変わりやすい。"
+      },
+      {
+        id: "u4-w1-2", unit: 4, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "「スポーツ」に関わる表現",
+        standard: {
+          jp: "私たちのチームは試合に勝っています。",
+          scrambleHint: "( winning / is / the / match )",
+          prefix: "Our team",
+          suffix: ".",
+          targetText: "is winning the match",
+          fullText: "Our team is winning the match."
+        },
+        variation: {
+          jp: "私たちのチームは試合に負けています。",
+          scrambleHint: "( losing / is / the / game )",
+          prefix: "Our team",
+          suffix: ".",
+          targetText: "is losing the game",
+          fullText: "Our team is losing the game."
+        },
+        tip: "winning the match → losing the game の進行形とスペル（winning の n 重ね）に注意。"
+      },
+      {
+        id: "u4-w1-3", unit: 4, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "「スポーツ」に関わる表現",
+        standard: {
+          jp: "学校の陸上部は決勝戦に向けて準備しています。",
+          scrambleHint: "( for / preparing / is )",
+          prefix: "Our school's track and field team",
+          suffix: "the championships.",
+          targetText: "is preparing for",
+          fullText: "Our school's track and field team is preparing for the championships."
+        },
+        variation: {
+          jp: "学校のサッカー部は大会に向けて準備しています。",
+          scrambleHint: "( for / preparing / is )",
+          prefix: "Our school's soccer team",
+          suffix: "the tournament.",
+          targetText: "is preparing for",
+          fullText: "Our school's soccer team is preparing for the tournament."
+        },
+        tip: "track and field team (soccer team), the championships (the tournament) ＋ is preparing for ~。"
+      },
+      {
+        id: "u4-w2", unit: 4, section: "writing", type: "translate",
+        title: "Writing Ex2（記述・全文並べ替え）",
+        theme: "「スポーツ」に関わる表現",
+        standard: {
+          jp: "彼女のコーチは彼女にサーブの練習をするように言いました。",
+          vocabHint: "サーブの練習をする：practice services / tell ＋ 人 ＋ to do",
+          answers: ["Her coach told her to practice services."],
+          model: "Her coach told her to practice services."
+        },
+        variation: {
+          jp: "彼のコーチは彼に一生懸命練習するように言いました。",
+          vocabHint: "一生懸命練習する：practice hard / tell ＋ 人 ＋ to do",
+          answers: ["His coach told him to practice hard."],
+          model: "His coach told him to practice hard."
+        },
+        tip: "Her / her → His / him, practice services → practice hard（tell ＋ 人 ＋ to do）。"
+      },
+      {
+        id: "u4-s1", unit: 4, section: "speaking", type: "speaking",
+        title: "Speaking（対話文穴埋め）",
+        theme: "「約束」の表現",
+        lines: [
+          {
+            speaker: "A", blankIndex: 1, prefix: "Do you want to ", suffix: "?",
+            choices: [
+              { text: "play golf", jp: "ゴルフをする", isEx1: true },
+              { text: "go swimming", jp: "泳ぎに行く", isEx1: false },
+              { text: "go skiing", jp: "スキーに行く", isEx1: false }
+            ]
+          },
+          { speaker: "B", text: "Sure. When is it best for you?" },
+          {
+            speaker: "A", blankIndex: 2, prefix: "How about ", suffix: "?",
+            choices: [
+              { text: "Monday morning", jp: "月曜日の朝", isEx1: true },
+              { text: "tomorrow", jp: "明日", isEx1: false },
+              { text: "this afternoon", jp: "今日の午後", isEx1: false }
+            ]
+          },
+          { speaker: "B", text: "Sounds good to me!" }
+        ],
+        tip: "play golf と go swimming / go skiing の使い分け、日時の提案3パターンを押さえよう。"
+      },
+
+      // ==================== UNIT 5 ====================
+      {
+        id: "u5-w1-1", unit: 5, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "「文化」に関わる表現",
+        standard: {
+          jp: "トムは歌舞伎を見たことがありません。",
+          scrambleHint: "( never / has / seen )",
+          prefix: "Tom",
+          suffix: "a kabuki play in Japan.",
+          targetText: "has never seen",
+          fullText: "Tom has never seen a kabuki play in Japan."
+        },
+        variation: {
+          jp: "ケンは京都で神社を訪れたことがありません。",
+          scrambleHint: "( never / has / visited )",
+          prefix: "Ken",
+          suffix: "a shrine in Kyoto.",
+          targetText: "has never visited",
+          fullText: "Ken has never visited a shrine in Kyoto."
+        },
+        tip: "seen a kabuki play → visited a shrine / eaten sushi（現在完了の経験・否定 has never ＋ 過去分詞）。"
+      },
+      {
+        id: "u5-w1-2", unit: 5, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "「文化」に関わる表現",
+        standard: {
+          jp: "ともこは学園祭で2日間ずっと忙しい。",
+          scrambleHint: "( busy / been / has )",
+          prefix: "Tomoko",
+          suffix: "with her school festival for two days.",
+          targetText: "has been busy",
+          fullText: "Tomoko has been busy with her school festival for two days."
+        },
+        variation: {
+          jp: "ともこは旅行のことで3日間ずっとワクワクしています。",
+          scrambleHint: "( excited / been / has )",
+          prefix: "Tomoko",
+          suffix: "about her trip for three days.",
+          targetText: "has been excited",
+          fullText: "Tomoko has been excited about her trip for three days."
+        },
+        tip: "busy with her school festival → excited about her trip（現在完了の継続 has been ＋ 形容詞）。"
+      },
+      {
+        id: "u5-w1-3", unit: 5, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "「文化」に関わる表現",
+        standard: {
+          jp: "お正月の飾りを飾るために玄関を掃除したところです。",
+          scrambleHint: "( cleaned / just / have )",
+          prefix: "We",
+          suffix: "the entrance to put up New Year's decorations.",
+          targetText: "have just cleaned",
+          fullText: "We have just cleaned the entrance to put up New Year's decorations."
+        },
+        variation: {
+          jp: "パーティーのためにリビングを飾り付けたところです。",
+          scrambleHint: "( decorated / just / have )",
+          prefix: "We",
+          suffix: "the living room for the party.",
+          targetText: "have just decorated",
+          fullText: "We have just decorated the living room for the party."
+        },
+        tip: "cleaned the entrance → decorated the living room（have just ＋ 過去分詞）。"
+      },
+      {
+        id: "u5-w2", unit: 5, section: "writing", type: "translate",
+        title: "Writing Ex2（記述・全文並べ替え）",
+        theme: "「文化」に関わる表現",
+        standard: {
+          jp: "彼女はイギリスの歴史についてたくさん学びました。",
+          vocabHint: "〜についてたくさん学ぶ：learn a lot about ~",
+          answers: ["She learned a lot about British history."],
+          model: "She learned a lot about British history."
+        },
+        variation: {
+          jp: "彼は日本の文化についてたくさん学びました。",
+          vocabHint: "日本の文化：Japanese culture",
+          answers: ["He learned a lot about Japanese culture."],
+          model: "He learned a lot about Japanese culture."
+        },
+        tip: "She → He, British history → Japanese culture の入れ替えに注意。"
+      },
+      {
+        id: "u5-s1", unit: 5, section: "speaking", type: "speaking",
+        title: "Speaking（対話文穴埋め）",
+        theme: "「ほめ言葉・感謝」の表現",
+        lines: [
+          { speaker: "A", text: "You look beautiful in that pretty dress." },
+          {
+            speaker: "B", blankIndex: 1, prefix: "Thank you. ", suffix: " I just bought this dress from the shop you had told me about.",
+            choices: [
+              { text: "That is nice of you to say so.", jp: "そう言ってもらえてうれしいです。", isEx1: true },
+              { text: "You are kind to say so.", jp: "ご親切にありがとうございます。", isEx1: false },
+              { text: "I am glad you think so.", jp: "そう思ってもらえてうれしいです。", isEx1: false }
+            ]
+          },
+          { speaker: "A", text: "It's a great shop, isn't it?" },
+          {
+            speaker: "B", blankIndex: 2, prefix: "Yes, sure. It's ", suffix: "",
+            choices: [
+              { text: "lovely.", jp: "すてきですね。", isEx1: true },
+              { text: "excellent.", jp: "素晴らしいですね。", isEx1: false },
+              { text: "wonderful.", jp: "最高ですね。", isEx1: false },
+              { text: "superb.", jp: "極上ですね。", isEx1: false }
+            ]
+          }
+        ],
+        tip: "ほめ言葉への返し3パターンと、評価の形容詞4語（lovely. / excellent. / wonderful. / superb.）を覚えよう。"
+      },
+
+      // ==================== UNIT 6 ====================
+      {
+        id: "u6-w1-1", unit: 6, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "「交通・乗り物」に関わる表現",
+        standard: {
+          jp: "空港に着くのにどれくらいかかるでしょうか。",
+          scrambleHint: "( it / will / take )",
+          prefix: "How long",
+          suffix: "to get to the airport?",
+          targetText: "will it take",
+          fullText: "How long will it take to get to the airport?"
+        },
+        variation: {
+          jp: "駅に着くのにどれくらいかかるでしょうか。",
+          scrambleHint: "( it / will / take )",
+          prefix: "How long",
+          suffix: "to get to the station?",
+          targetText: "will it take",
+          fullText: "How long will it take to get to the station?"
+        },
+        tip: "the airport → the station / the hotel（How long will it take to ~ ?）。"
+      },
+      {
+        id: "u6-w1-2", unit: 6, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "「交通・乗り物」に関わる表現",
+        standard: {
+          jp: "どこで電車を乗り換えればいいですか。",
+          scrambleHint: "( I / should / change )",
+          prefix: "Where",
+          suffix: "trains?",
+          targetText: "should I change",
+          fullText: "Where should I change trains?"
+        },
+        variation: {
+          jp: "どこでバスを乗り換えればいいですか。",
+          scrambleHint: "( I / should / change )",
+          prefix: "Where",
+          suffix: "buses?",
+          targetText: "should I change",
+          fullText: "Where should I change buses?"
+        },
+        tip: "trains → buses（Where should I change ＋ 複数名詞 ?）。"
+      },
+      {
+        id: "u6-w1-3", unit: 6, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "「交通・乗り物」に関わる表現",
+        standard: {
+          jp: "乗車券はどこで買えますか。",
+          scrambleHint: "( I / can / buy )",
+          prefix: "Where",
+          suffix: "a ticket?",
+          targetText: "can I buy",
+          fullText: "Where can I buy a ticket?"
+        },
+        variation: {
+          jp: "地図はどこで手に入りますか。",
+          scrambleHint: "( I / can / get )",
+          prefix: "Where",
+          suffix: "a map?",
+          targetText: "can I get",
+          fullText: "Where can I get a map?"
+        },
+        tip: "buy a ticket → get a map（Where can I ＋ 動詞原形 ~ ?）。"
+      },
+      {
+        id: "u6-w2", unit: 6, section: "writing", type: "translate",
+        title: "Writing Ex2（記述・全文並べ替え）",
+        theme: "「交通・乗り物」に関わる表現",
+        standard: {
+          jp: "あなたはその座席にいくら支払えますか。",
+          vocabHint: "〜に支払う：pay for ~",
+          answers: ["How much can you pay for the seat?"],
+          model: "How much can you pay for the seat?"
+        },
+        variation: {
+          jp: "あなたはそのチケットにいくら支払えますか。",
+          vocabHint: "〜に支払う：pay for ~",
+          answers: ["How much can you pay for the ticket?"],
+          model: "How much can you pay for the ticket?"
+        },
+        tip: "the seat → the ticket（pay for の for に注意）。"
+      },
+      {
+        id: "u6-s1", unit: 6, section: "speaking", type: "speaking",
+        title: "Speaking（対話文穴埋め）",
+        theme: "「あいづち」の表現",
+        lines: [
+          {
+            speaker: "A", blankIndex: 1, prefix: "Hi, Dad. After graduation, I'm ", suffix: " in England.",
+            choices: [
+              { text: "going to be a football player", jp: "サッカー選手になるつもりです", isEx1: true },
+              { text: "going to study biology", jp: "生物学を勉強するつもりです", isEx1: false },
+              { text: "planning to get a job", jp: "就職する予定です", isEx1: false }
+            ]
+          },
+          { speaker: "B", text: "I see." },
+          { speaker: "A", text: "So, I want to study abroad this summer to upgrade my English skills." },
+          {
+            speaker: "B", blankIndex: 2, prefix: "Oh, ", suffix: "?",
+            choices: [
+              { text: "are you sure", jp: "本当ですか", isEx1: true },
+              { text: "do you", jp: "そうなんですか", isEx1: false },
+              { text: "really", jp: "本当ですか", isEx1: false },
+              { text: "seriously", jp: "本気で言っていますか", isEx1: false }
+            ]
+          }
+        ],
+        tip: "将来の予定3パターンと、驚きのあいづち4表現（are you sure / do you / really / seriously）を確認しよう。"
+      },
+
+      // ==================== UNIT 8 ====================
+      {
+        id: "u8-w1-1", unit: 8, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "「社会問題」に関わる表現",
+        standard: {
+          jp: "労働不足問題について考えることは大事です。",
+          scrambleHint: "( about / labor / thinking )",
+          prefix: "",
+          suffix: "shortage issues is important.",
+          targetText: "Thinking about labor",
+          fullText: "Thinking about labor shortage issues is important."
+        },
+        variation: {
+          jp: "環境保護問題について考えることは大事です。",
+          scrambleHint: "( about / environmental / thinking )",
+          prefix: "",
+          suffix: "protection issues is important.",
+          targetText: "Thinking about environmental",
+          fullText: "Thinking about environmental protection issues is important."
+        },
+        tip: "labor shortage → environmental protection（動名詞主語 Thinking about ~ is important.）。"
+      },
+      {
+        id: "u8-w1-2", unit: 8, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "「社会問題」に関わる表現",
+        standard: {
+          jp: "私たちは介護問題を解決することをあきらめてはいけません。",
+          scrambleHint: "( up / solving / give )",
+          prefix: "We shouldn't",
+          suffix: "nursing care issues.",
+          targetText: "give up solving",
+          fullText: "We shouldn't give up solving nursing care issues."
+        },
+        variation: {
+          jp: "私たちは地球温暖化問題を議論することをあきらめてはいけません。",
+          scrambleHint: "( up / discussing / give )",
+          prefix: "We shouldn't",
+          suffix: "global warming issues.",
+          targetText: "give up discussing",
+          fullText: "We shouldn't give up discussing global warming issues."
+        },
+        tip: "solving nursing care → discussing global warming（give up ＋ ~ing）。"
+      },
+      {
+        id: "u8-w1-3", unit: 8, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "「社会問題」に関わる表現",
+        standard: {
+          jp: "私は幼少の頃、町の清掃に参加したことを覚えています。",
+          scrambleHint: "( town / joining / the )",
+          prefix: "I remember",
+          suffix: "cleaning when I was little.",
+          targetText: "joining the town",
+          fullText: "I remember joining the town cleaning when I was little."
+        },
+        variation: {
+          jp: "私は子どもの頃、地元の祭りを手伝ったことを覚えています。",
+          scrambleHint: "( local / helping / the )",
+          prefix: "I remember",
+          suffix: "festival when I was a child.",
+          targetText: "helping the local",
+          fullText: "I remember helping the local festival when I was a child."
+        },
+        tip: "joining the town cleaning → helping the local festival（remember ＋ ~ing）。"
+      },
+      {
+        id: "u8-w2", unit: 8, section: "writing", type: "translate",
+        title: "Writing Ex2（記述・全文並べ替え）",
+        theme: "「社会問題」に関わる表現",
+        standard: {
+          jp: "人材不足は日本で最も困難な問題です。",
+          vocabHint: "人材不足：shortage of human resources",
+          answers: [
+            "Shortage of human resources is the most difficult issue in Japan.",
+            "Shortage of human resources is a big issue in Japan."
+          ],
+          model: "Shortage of human resources is the most difficult issue in Japan."
+        },
+        variation: {
+          jp: "地球温暖化は日本で最も深刻な問題です。",
+          vocabHint: "地球温暖化：global warming",
+          answers: ["Global warming is the most serious issue in Japan."],
+          model: "Global warming is the most serious issue in Japan."
+        },
+        tip: "Shortage of human resources (Global warming / Declining birthrate), most difficult (most serious)。"
+      },
+      {
+        id: "u8-s1", unit: 8, section: "speaking", type: "speaking",
+        title: "Speaking（対話文穴埋め）",
+        theme: "「注意・許可」の表現",
+        lines: [
+          { speaker: "A", text: "Mom, may I go shopping with my friend?" },
+          {
+            speaker: "B", blankIndex: 1, prefix: "", suffix: " Who are you going with?",
+            choices: [
+              { text: "Certainly.", jp: "もちろんいいですよ。", isEx1: true },
+              { text: "Of course.", jp: "もちろん。", isEx1: false },
+              { text: "Yes, you may.", jp: "ええ、いいですよ。", isEx1: false }
+            ]
+          },
+          { speaker: "A", text: "With my classmate, Lucy." },
+          {
+            speaker: "B", blankIndex: 2, prefix: "OK. ", suffix: " Don't spend too much money.",
+            choices: [
+              { text: "Keep in mind.", jp: "気をつけてね（心に留めておきなさい）。", isEx1: true },
+              { text: "Be careful.", jp: "気をつけてね。", isEx1: false },
+              { text: "Be cautious.", jp: "用心してね。", isEx1: false }
+            ]
+          }
+        ],
+        tip: "許可3表現（Certainly. / Of course. / Yes, you may.）と注意喚起3表現（Keep in mind. / Be careful. / Be cautious.）を押さえよう。"
+      }
+    ];
+
+    // =========================================================================
+    // 3. DATASET B: COMPLETE 24 LISTENING TRANSCRIPTS (93 SENTENCES, UNITS 1-8)
+    // =========================================================================
+    const LISTENING_EXERCISES = [
+      // ==================== UNIT 1 (03, 04, 05) ====================
+      {
+        exId: "u1-ex1", unit: 1, exerciseLabel: "Exercise 1（写真描写）", fileRef: "P-U Remedial 03",
+        sentences: [
+          { label: "1-(A)", en: "There are two people at the party.", jp: "パーティーには2人の人がいます。" },
+          { label: "1-(B)", en: "A man is talking with a woman.", jp: "男性が女性と話しています。" },
+          { label: "1-(C)", en: "Two men are shaking hands.", jp: "2人の男性が握手をしています。" },
+          { label: "2-(A)", en: "A woman is giving a speech in the class.", jp: "女性がクラスでスピーチをしています。" },
+          { label: "2-(B)", en: "A man is introducing a new student.", jp: "男性が新しい生徒を紹介しています。" },
+          { label: "2-(C)", en: "Some people are writing on the blackboard.", jp: "何人かの人が黒板に字を書いています。" }
+        ]
+      },
+      {
+        exId: "u1-ex2", unit: 1, exerciseLabel: "Exercise 2（応答文 Q&A）", fileRef: "P-U Remedial 04",
+        sentences: [
+          { label: "1", en: "Where are you from?", jp: "出身はどこですか。" },
+          { label: "2", en: "What do you do?", jp: "お仕事は何をしていますか。" }
+        ]
+      },
+      {
+        exId: "u1-ex3", unit: 1, exerciseLabel: "Exercise 3（会話文）", fileRef: "P-U Remedial 05",
+        sentences: [
+          { label: "A", en: "Hello. I'm Dorothy Smith from Temp Corporation. What can I do for you?", jp: "こんにちは。テンプ社のドロシー・スミスです。どのようなご用件でしょうか。" },
+          { label: "B", en: "Hi. My name is David Dryden. I'm looking for a job. I have worked as an engineer before.", jp: "こんにちは。デイビッド・ドライデンと申します。仕事を探しています。以前エンジニアとして働いていました。" },
+          { label: "A", en: "Let me ask some questions about your career.", jp: "あなたの経歴についていくつか質問させてください。" }
+        ]
+      },
+
+      // ==================== UNIT 2 (09, 10, 11) ====================
+      {
+        exId: "u2-ex1", unit: 2, exerciseLabel: "Exercise 1（写真描写）", fileRef: "P-U Remedial 09",
+        sentences: [
+          { label: "1-(A)", en: "People are waiting in line.", jp: "人々が列に並んで待っています。" },
+          { label: "1-(B)", en: "Some people are buying food.", jp: "何人かの人が食べ物を買っています。" },
+          { label: "1-(C)", en: "Some tickets are sold out.", jp: "いくつかのチケットは売り切れています。" },
+          { label: "2-(A)", en: "The airport is crowded.", jp: "空港は混雑しています。" },
+          { label: "2-(B)", en: "People are on the airplane.", jp: "人々は飛行機に乗っています。" },
+          { label: "2-(C)", en: "Some people are reading.", jp: "何人かの人が読書をしています。" }
+        ]
+      },
+      {
+        exId: "u2-ex2", unit: 2, exerciseLabel: "Exercise 2（応答文 Q&A）", fileRef: "P-U Remedial 10",
+        sentences: [
+          { label: "1", en: "What do you do in your free time?", jp: "暇な時間には何をしますか。" },
+          { label: "2", en: "Where do you want to go for vacation?", jp: "休暇にはどこへ行きたいですか。" }
+        ]
+      },
+      {
+        exId: "u2-ex3", unit: 2, exerciseLabel: "Exercise 3（会話文）", fileRef: "P-U Remedial 11",
+        sentences: [
+          { label: "A", en: "Hi, may I help you?", jp: "こんにちは、いらっしゃいませ。" },
+          { label: "B", en: "Yes, I'd like to get two adult tickets, please.", jp: "はい、大人用のチケットを2枚お願いします。" },
+          { label: "A", en: "Sure. Which would you like?", jp: "かしこまりました。どちらになさいますか。" },
+          { label: "B", en: "The 3 o'clock movie, please.", jp: "3時の映画をお願いします。" }
+        ]
+      },
+
+      // ==================== UNIT 3 (15, 16, 17) ====================
+      {
+        exId: "u3-ex1", unit: 3, exerciseLabel: "Exercise 1（写真描写）", fileRef: "P-U Remedial 15",
+        sentences: [
+          { label: "1-(A)", en: "There are some bottles on the counter.", jp: "カウンターの上にボトルがいくつかあります。" },
+          { label: "1-(B)", en: "There are some fruits in the basket.", jp: "かごの中に果物がいくつか入っています。" },
+          { label: "1-(C)", en: "There is a cup of tea on the tray.", jp: "トレイの上に紅茶が1杯あります。" },
+          { label: "2-(A)", en: "The man is cooking dinner.", jp: "その男性は夕食を作っています。" },
+          { label: "2-(B)", en: "The man is holding up a glass.", jp: "その男性はグラスを持ち上げています。" },
+          { label: "2-(C)", en: "The man is peeling a banana.", jp: "その男性はバナナの皮をむいています。" }
+        ]
+      },
+      {
+        exId: "u3-ex2", unit: 3, exerciseLabel: "Exercise 2（応答文 Q&A）", fileRef: "P-U Remedial 16",
+        sentences: [
+          { label: "1", en: "Would you like some water?", jp: "お水はいかがですか。" },
+          { label: "2", en: "I'm sorry, I overboiled the noodles.", jp: "すみません、麺をゆですぎてしまいました。" }
+        ]
+      },
+      {
+        exId: "u3-ex3", unit: 3, exerciseLabel: "Exercise 3（会話文）", fileRef: "P-U Remedial 17",
+        sentences: [
+          { label: "A", en: "Patrick, I baked some potatoes this morning.", jp: "パトリック、今朝じゃがいもを焼いたの。" },
+          { label: "B", en: "Wow. May I try one?", jp: "わあ、1つ食べてみてもいい？" },
+          { label: "A", en: "Sure. How does it taste?", jp: "もちろん。味はどう？" },
+          { label: "B", en: "Oh, it's wonderful.", jp: "ああ、すごくおいしいよ。" }
+        ]
+      },
+
+      // ==================== UNIT 4 (21, 22, 23) ====================
+      {
+        exId: "u4-ex1", unit: 4, exerciseLabel: "Exercise 1（写真描写）", fileRef: "P-U Remedial 21",
+        sentences: [
+          { label: "1-(A)", en: "Three students are practicing basketball.", jp: "3人の生徒がバスケットボールの練習をしています。" },
+          { label: "1-(B)", en: "Two girls are practicing lacrosse.", jp: "2人の女の子がラクロスの練習をしています。" },
+          { label: "1-(C)", en: "Three girls are practicing volleyball.", jp: "3人の女の子がバレーボールの練習をしています。" },
+          { label: "2-(A)", en: "Two boys are playing on the table.", jp: "2人の男の子がテーブルの上で遊んでいます。" },
+          { label: "2-(B)", en: "A boy is playing tennis.", jp: "1人の男の子がテニスをしています。" },
+          { label: "2-(C)", en: "The boys are playing table tennis.", jp: "男の子たちは卓球をしています。" }
+        ]
+      },
+      {
+        exId: "u4-ex2", unit: 4, exerciseLabel: "Exercise 2（応答文 Q&A）", fileRef: "P-U Remedial 22",
+        sentences: [
+          { label: "1", en: "Where are you playing American football?", jp: "どこでアメリカンフットボールをするのですか。" },
+          { label: "2", en: "Isn't the gym open 24 hours a day?", jp: "そのジムは24時間営業ではないのですか。" }
+        ]
+      },
+      {
+        exId: "u4-ex3", unit: 4, exerciseLabel: "Exercise 3（会話文）", fileRef: "P-U Remedial 23",
+        sentences: [
+          { label: "A", en: "Look, I've got two tickets for a baseball game.", jp: "ねえ、野球の試合のチケットを2枚手に入れたんだ。" },
+          { label: "B", en: "Wow, great. When is the game?", jp: "わあ、すごい。試合はいつ？" },
+          { label: "A", en: "It's this Saturday at 1 p.m.", jp: "今週の土曜日の午後1時だよ。" },
+          { label: "B", en: "Oh, no. I have to go to my cousin's wedding.", jp: "ああ、残念。いとこの結婚式に行かないといけないんだ。" }
+        ]
+      },
+
+      // ==================== UNIT 5 (27, 28, 29) ====================
+      {
+        exId: "u5-ex1", unit: 5, exerciseLabel: "Exercise 1（写真描写）", fileRef: "P-U Remedial 27",
+        sentences: [
+          { label: "1-(A)", en: "Several people are riding a train.", jp: "数人の人が電車に乗っています。" },
+          { label: "1-(B)", en: "People are throwing something from above.", jp: "人々が上から何かを投げています。" },
+          { label: "1-(C)", en: "All these people are swimming.", jp: "これらの人々は全員泳いでいます。" },
+          { label: "2-(A)", en: "One person is holding an umbrella.", jp: "1人の人が傘をさしています。" },
+          { label: "2-(B)", en: "Both people are wearing T-shirts.", jp: "2人ともTシャツを着ています。" },
+          { label: "2-(C)", en: "Many people are posing for a photograph.", jp: "多くの人が写真撮影のためにポーズをとっています。" }
+        ]
+      },
+      {
+        exId: "u5-ex2", unit: 5, exerciseLabel: "Exercise 2（応答文 Q&A）", fileRef: "P-U Remedial 28",
+        sentences: [
+          { label: "1", en: "Which country is famous for manga and anime?", jp: "どの国が漫画やアニメで有名ですか。" },
+          { label: "2", en: "Have you traveled abroad?", jp: "海外旅行をしたことがありますか。" }
+        ]
+      },
+      {
+        exId: "u5-ex3", unit: 5, exerciseLabel: "Exercise 3（モノローグ）", fileRef: "P-U Remedial 29",
+        sentences: [
+          { label: "1", en: "Attention please.", jp: "お知らせいたします。" },
+          { label: "2", en: "I'm Aiko.", jp: "私はアイコです。" },
+          { label: "3", en: "I'll introduce my friend Jack.", jp: "友達のジャックを紹介します。" },
+          { label: "4", en: "He is from Liverpool.", jp: "彼はリバプール出身です。" },
+          { label: "5", en: "He is studying Japanese.", jp: "彼は日本語を勉強しています。" },
+          { label: "6", en: "He finds Japanese very difficult, especially kanji.", jp: "彼は日本語、特に漢字がとても難しいと感じています。" },
+          { label: "7", en: "I teach him Japanese and help him with his homework.", jp: "私は彼に日本語を教え、宿題を手伝っています。" },
+          { label: "8", en: "He helps me with English grammar because it is very difficult.", jp: "英語の文法がとても難しいので、彼は私の英語の文法を手伝ってくれます。" }
+        ]
+      },
+
+      // ==================== UNIT 6 (33, 34, 35) ====================
+      {
+        exId: "u6-ex1", unit: 6, exerciseLabel: "Exercise 1（写真描写）", fileRef: "P-U Remedial 33",
+        sentences: [
+          { label: "1-(A)", en: "The man is boarding the ship.", jp: "その男性は船に乗り込んでいます。" },
+          { label: "1-(B)", en: "The man is holding up a magazine.", jp: "その男性は雑誌を持ち上げています。" },
+          { label: "1-(C)", en: "The man is rowing a boat.", jp: "その男性はボートをこいでいます。" },
+          { label: "2-(A)", en: "The woman is looking for a seat.", jp: "その女性は座席を探しています。" },
+          { label: "2-(B)", en: "The woman is reading a book on the train.", jp: "その女性は電車の中で本を読んでいます。" },
+          { label: "2-(C)", en: "The woman is waiting for a bus.", jp: "その女性はバスを待っています。" }
+        ]
+      },
+      {
+        exId: "u6-ex2", unit: 6, exerciseLabel: "Exercise 2（応答文 Q&A）", fileRef: "P-U Remedial 34",
+        sentences: [
+          { label: "1", en: "Hello. About how much is it from here to downtown?", jp: "すみません、ここからダウンタウンまでおよそいくらですか。" },
+          { label: "2", en: "Uh, sorry, where's my seat?", jp: "あの、すみません、私の席はどこですか。" }
+        ]
+      },
+      {
+        exId: "u6-ex3", unit: 6, exerciseLabel: "Exercise 3（会話文）", fileRef: "P-U Remedial 35",
+        sentences: [
+          { label: "A", en: "Excuse me, do you need a hand?", jp: "すみません、お手伝いしましょうか。" },
+          { label: "B", en: "Yeah, thanks. Which train should I take to get to Kent Ridge Station?", jp: "ええ、ありがとう。ケント・リッジ駅に行くにはどの電車に乗ればいいですか。" },
+          { label: "A", en: "You can take the next train on track number three. It takes about 15 minutes from here.", jp: "3番線の次の電車に乗れますよ。ここから約15分かかります。" },
+          { label: "B", en: "I see. Thanks a lot.", jp: "わかりました。どうもありがとうございます。" }
+        ]
+      },
+
+      // ==================== UNIT 7 (39, 40, 41) ====================
+      {
+        exId: "u7-ex1", unit: 7, exerciseLabel: "Exercise 1（写真描写）", fileRef: "P-U Remedial 39",
+        sentences: [
+          { label: "1-(A)", en: "The woman is taking a picture.", jp: "その女性は写真を撮っています。" },
+          { label: "1-(B)", en: "They are facing each other.", jp: "彼らは向かい合っています。" },
+          { label: "1-(C)", en: "There is a mountain behind the couple.", jp: "そのカップルの後ろに山があります。" },
+          { label: "2-(A)", en: "Three people are standing next to each other.", jp: "3人の人が隣り合って立っています。" },
+          { label: "2-(B)", en: "The boy is pushing a cart.", jp: "その男の子はカートを押しています。" },
+          { label: "2-(C)", en: "The man and the woman are working out at the gym.", jp: "その男女はジムで運動をしています。" }
+        ]
+      },
+      {
+        exId: "u7-ex2", unit: 7, exerciseLabel: "Exercise 2（応答文 Q&A）", fileRef: "P-U Remedial 40",
+        sentences: [
+          { label: "1", en: "Would you like to take a tour to the lake?", jp: "湖へのツアーに参加しませんか。" },
+          { label: "2", en: "Have you made a booking for the hotel?", jp: "ホテルの予約はしましたか。" }
+        ]
+      },
+      {
+        exId: "u7-ex3", unit: 7, exerciseLabel: "Exercise 3（会話文）", fileRef: "P-U Remedial 41",
+        sentences: [
+          { label: "A", en: "Do you want to take a taxi to the airport or wait for the next airport shuttle?", jp: "空港までタクシーで行きますか、それとも次の空港シャトルバスを待ちますか。" },
+          { label: "B", en: "Which is cheaper?", jp: "どちらが安いですか。" },
+          { label: "A", en: "The airport shuttle is cheaper, but with a big suitcase, a taxi is more convenient.", jp: "空港シャトルバスの方が安いですが、大きなスーツケースがあるならタクシーの方が便利です。" }
+        ]
+      },
+
+      // ==================== UNIT 8 (45, 46, 47) ====================
+      {
+        exId: "u8-ex1", unit: 8, exerciseLabel: "Exercise 1（写真描写）", fileRef: "P-U Remedial 45",
+        sentences: [
+          { label: "1-(A)", en: "He's littering in the street.", jp: "彼は通りにゴミをポイ捨てしています。" },
+          { label: "1-(B)", en: "He's throwing the trash in the trash can.", jp: "彼はゴミ箱にゴミを捨てています。" },
+          { label: "1-(C)", en: "He's picking up the trash on the street.", jp: "彼は通りのゴミを拾っています。" },
+          { label: "2-(A)", en: "Some bicycles are parked in the parking lot.", jp: "何台かの自転車が駐車場に停められています。" },
+          { label: "2-(B)", en: "Some bicycles are parked illegally.", jp: "何台かの自転車が違法駐車されています。" },
+          { label: "2-(C)", en: "Some bicycles are parked in the parking area for bicycles.", jp: "何台かの自転車が駐輪場に停められています。" }
+        ]
+      },
+      {
+        exId: "u8-ex2", unit: 8, exerciseLabel: "Exercise 2（応答文 Q&A）", fileRef: "P-U Remedial 46",
+        sentences: [
+          { label: "1", en: "Please turn off the light when you leave the room.", jp: "部屋を出る時は電気を消してください。" },
+          { label: "2", en: "Was the street crowded as usual?", jp: "通りはいつも通り混雑していましたか。" }
+        ]
+      },
+      {
+        exId: "u8-ex3", unit: 8, exerciseLabel: "Exercise 3（会話文）", fileRef: "P-U Remedial 47",
+        sentences: [
+          { label: "A", en: "Please take this seat.", jp: "どうぞこの席にお座りください。" },
+          { label: "B", en: "Oh, thank you so much.", jp: "ああ、どうもありがとうございます。" },
+          { label: "A", en: "You're welcome.", jp: "どういたしまして。" },
+          { label: "B", en: "I really appreciate it. It was hard for me to stand in the bus.", jp: "本当に感謝します。バスの中で立っているのがつらかったので。" }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. VARIATION GUIDE DATA (変わりやすい表現一覧)
+    // =========================================================================
+    const VARIATION_GUIDE = [
+      {
+        unit: "Unit 1（自己紹介）",
+        items: [
+          { target: "Writing Ex1-1", orig: "friends / French", change: "classmates, coworkers / Spanish, Chinese" },
+          { target: "Writing Ex1-2", orig: "three children / students", change: "two brothers / teachers, college students" },
+          { target: "Writing Ex1-3", orig: "English / at school", change: "history, math / at home, at the library" },
+          { target: "Writing Ex2", orig: "I / Tokyo", change: "My aunt lives in Osaka. / We live in Kyoto." },
+          { target: "Speaking Ex2", orig: "職業・居住地の入れ替え", change: "I'm a systems engineer. / I teach at college. / I live in Brooklyn. / Near here." }
+        ]
+      },
+      {
+        unit: "Unit 2（趣味・出会い）",
+        items: [
+          { target: "Writing Ex1-1", orig: "watch movies", change: "read books, listen to music" },
+          { target: "Writing Ex1-2", orig: "mother / gardening", change: "father / cooking, fishing" },
+          { target: "Writing Ex1-3", orig: "are your hobbies", change: "is your/his hobby（単数形になるとbe動詞がisに変化）" },
+          { target: "Writing Ex2", orig: "Jogging / refreshed", change: "Swimming, Running / relaxed, happy" },
+          { target: "Speaking Ex2", orig: "体調・再会の挨拶", change: "Pretty good. / Not too bad. / indeed. / I've been busy." }
+        ]
+      },
+      {
+        unit: "Unit 3（食べ物・見舞い）",
+        items: [
+          { target: "Writing Ex1-1", orig: "have breakfast at seven in the morning", change: "have dinner at six in the evening / eat lunch at twelve" },
+          { target: "Writing Ex1-2", orig: "We / tonight", change: "They / tomorrow" },
+          { target: "Writing Ex1-3", orig: "this curry / hot", change: "that soup / spicy, sweet" },
+          { target: "Writing Ex2", orig: "Korean restaurants", change: "Japanese restaurants, ramen shops（※複数形＋areに注意）" },
+          { target: "Speaking Ex2", orig: "症状・お見舞い表現", change: "a cold. / a cough. / a high fever. / Don't work hard. / Please take care of yourself." }
+        ]
+      },
+      {
+        unit: "Unit 4（スポーツ・約束）",
+        items: [
+          { target: "Writing Ex1-1", orig: "This team is strong", change: "That player is fast" },
+          { target: "Writing Ex1-2", orig: "winning the match", change: "losing the game" },
+          { target: "Writing Ex1-3", orig: "track and field team / the championships", change: "soccer team / the tournament" },
+          { target: "Writing Ex2", orig: "Her / her / practice services", change: "His / him / practice hard" },
+          { target: "Speaking Ex2", orig: "スポーツ・日時の提案", change: "go swimming / go skiing / tomorrow / this afternoon" }
+        ]
+      },
+      {
+        unit: "Unit 5（文化・ほめ言葉/感謝）",
+        items: [
+          { target: "Writing Ex1-1", orig: "seen a kabuki play in Japan", change: "visited a shrine in Kyoto / eaten sushi" },
+          { target: "Writing Ex1-2", orig: "busy with her school festival", change: "excited about her trip" },
+          { target: "Writing Ex1-3", orig: "cleaned the entrance", change: "decorated the living room" },
+          { target: "Writing Ex2", orig: "She / British history", change: "He / Japanese culture" },
+          { target: "Speaking Ex2", orig: "ほめ言葉への返し・評価", change: "You are kind to say so. / I am glad you think so. / excellent. / wonderful. / superb." }
+        ]
+      },
+      {
+        unit: "Unit 6（交通/乗り物・あいづち）",
+        items: [
+          { target: "Writing Ex1-1", orig: "the airport", change: "the station / the hotel" },
+          { target: "Writing Ex1-2", orig: "trains", change: "buses" },
+          { target: "Writing Ex1-3", orig: "buy a ticket", change: "get a map" },
+          { target: "Writing Ex2", orig: "the seat", change: "the ticket（pay for の for に注意）" },
+          { target: "Speaking Ex2", orig: "将来の予定・あいづち", change: "going to study biology / planning to get a job / do you / really / seriously" }
+        ]
+      },
+      {
+        unit: "Unit 8（社会問題・注意/許可）",
+        items: [
+          { target: "Writing Ex1-1", orig: "labor shortage", change: "environmental protection" },
+          { target: "Writing Ex1-2", orig: "solving nursing care", change: "discussing global warming" },
+          { target: "Writing Ex1-3", orig: "joining the town cleaning", change: "helping the local festival" },
+          { target: "Writing Ex2", orig: "Shortage of human resources / most difficult", change: "Global warming / most serious" },
+          { target: "Speaking Ex2", orig: "許可・注意表現", change: "Of course. / Yes, you may. / Be careful. / Be cautious." }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 5. STATE MANAGEMENT & 1-WORD TOKENIZER
+    // =========================================================================
+    function tokenizeWords(sentence) {
+      return sentence.trim().split(/\s+/).filter(Boolean);
+    }
+
+    let activeMainTab = "practice";
+
+    let config = {
+      sections: {
+        writingEx1: true,
+        writingEx2: true,
+        speaking: true,
+        script: true
+      },
+      scope: "all",
+      selectedUnits: [1, 2, 3, 4, 5, 6, 7, 8],
+      order: "sequential",
+      inputMode: "choice",
+      includeWritingAlt: false,
+      includeSpeakingAlt: false
+    };
+
+    let scriptViewerState = {
+      unitFilter: "all",
+      displayMode: "both",
+      searchQuery: "",
+      revealedRows: {}
+    };
+
+    let quizState = {
+      items: [],
+      currentIndex: 0,
+      results: [],
+      answered: false,
+      targetWords: [],
+      placedTiles: [],
+      bankStatus: [],
+      shuffledWords: [],
+      selectedChoices: {}
+    };
+
+    // =========================================================================
+    // 6. INITIALIZATION & NAVIGATION
+    // =========================================================================
+    function init() {
+      renderUnitPills();
+      renderScriptUnitFilters();
+      renderScriptsList();
+      renderVariationGuide();
+      updateQuestionCountBadge();
+    }
+
+    function switchMainTab(tabName) {
+      activeMainTab = tabName;
+      ["practice", "scripts", "guide"].forEach(t => {
+        const view = document.getElementById("tab-view-" + t);
+        const btn = document.getElementById("tab-btn-" + t);
+        if (t === tabName) {
+          view.classList.remove("hidden");
+          btn.classList.add("active");
+        } else {
+          view.classList.add("hidden");
+          btn.classList.remove("active");
+        }
+      });
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // 7. TAB 2: LISTENING TRANSCRIPT VIEWER
+    // =========================================================================
+    function renderScriptUnitFilters() {
+      const container = document.getElementById("script-unit-filters");
+      const filters = [{ id: "all", label: "すべて (All)" }, ...UNITS_META.map(u => ({ id: u.id, label: u.label }))];
+
+      container.innerHTML = filters.map(f => {
+        const isActive = scriptViewerState.unitFilter === f.id;
+        const arg = typeof f.id === "string" ? "'" + f.id + "'" : f.id;
+        return `
+          <button type="button" class="filter-pill ${isActive ? "active" : ""}" onclick="setScriptUnitFilter(${arg})">
+            ${f.label}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function setScriptUnitFilter(unitId) {
+      scriptViewerState.unitFilter = unitId;
+      renderScriptUnitFilters();
+      renderScriptsList();
+    }
+
+    function setScriptDisplayMode(mode) {
+      scriptViewerState.displayMode = mode;
+      scriptViewerState.revealedRows = {};
+
+      ["both", "hide-jp", "hide-en"].forEach(m => {
+        const btn = document.getElementById("disp-mode-" + m);
+        if (m === mode) btn.classList.add("active");
+        else btn.classList.remove("active");
+      });
+
+      renderScriptsList();
+    }
+
+    function handleScriptSearch(val) {
+      scriptViewerState.searchQuery = val.trim();
+      const clearBtn = document.getElementById("script-search-clear");
+      if (scriptViewerState.searchQuery) clearBtn.classList.remove("hidden");
+      else clearBtn.classList.add("hidden");
+      renderScriptsList();
+    }
+
+    function clearScriptSearch() {
+      document.getElementById("script-search-input").value = "";
+      handleScriptSearch("");
+    }
+
+    function toggleRevealScriptRow(rowKey) {
+      if (scriptViewerState.displayMode === "both") return;
+      scriptViewerState.revealedRows[rowKey] = !scriptViewerState.revealedRows[rowKey];
+      renderScriptsList();
+    }
+
+    function highlightText(text, query) {
+      if (!query) return escapeHTML(text);
+      const escapedQuery = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const regex = new RegExp("(" + escapedQuery + ")", "gi");
+      return escapeHTML(text).replace(regex, '<mark class="hl">$1</mark>');
+    }
+
+    function renderScriptsList() {
+      const container = document.getElementById("scripts-list-container");
+      const query = scriptViewerState.searchQuery.toLowerCase();
+      const unitFilter = scriptViewerState.unitFilter;
+      const mode = scriptViewerState.displayMode;
+
+      const filteredUnits = UNITS_META.filter(u => unitFilter === "all" || u.id === unitFilter);
+      let totalMatchedSentences = 0;
+      const htmlParts = [];
+
+      filteredUnits.forEach(u => {
+        const unitExercises = LISTENING_EXERCISES.filter(ex => ex.unit === u.id);
+        let unitCardsHTML = "";
+
+        unitExercises.forEach(ex => {
+          const matchedSentences = ex.sentences
+            .map((s, idx) => ({ ...s, origIdx: idx }))
+            .filter(s => !query || s.en.toLowerCase().includes(query) || s.jp.toLowerCase().includes(query));
+
+          if (matchedSentences.length === 0) return;
+          totalMatchedSentences += matchedSentences.length;
+
+          const rowsHTML = matchedSentences.map(s => {
+            const rowKey = ex.exId + "-" + s.origIdx;
+            const isRevealed = Boolean(scriptViewerState.revealedRows[rowKey]);
+            const hideEn = mode === "hide-en" && !isRevealed;
+            const hideJp = mode === "hide-jp" && !isRevealed;
+            const isInteractive = mode !== "both";
+
+            const badgeCls =
+              s.label === "A" ? "badge-indigo" :
+              s.label === "B" ? "badge-emerald" : "badge-slate";
+
+            return `
+              <div class="script-row ${isInteractive ? "clickable" : ""}" onclick="toggleRevealScriptRow('${rowKey}')">
+                <span class="badge ${badgeCls}" style="flex-shrink:0;">${s.label}</span>
+                <div class="stack-xs" style="flex:1;">
+                  <div style="font-size:14px; font-weight:800; color:var(--text-main);">
+                    ${hideEn
+                      ? '<span class="mask-chip en">タップして英文を表示</span>'
+                      : highlightText(s.en, scriptViewerState.searchQuery)}
+                  </div>
+                  <div style="font-size:13px; color:var(--text-sub);">
+                    ${hideJp
+                      ? '<span class="mask-chip jp">タップして和訳を表示</span>'
+                      : highlightText(s.jp, scriptViewerState.searchQuery)}
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join("");
+
+          unitCardsHTML += `
+            <div class="ex-card">
+              <div class="ex-card-header">
+                <div class="badge-row">
+                  <span style="font-size:13px; font-weight:800;">${ex.exerciseLabel}</span>
+                  <span class="badge badge-slate">${ex.fileRef}</span>
+                </div>
+                <button type="button" class="btn-violet-sm" onclick="practiceSpecificListeningExercise('${ex.exId}')">
+                  このExerciseを並べ替え演習する →
+                </button>
+              </div>
+              <div>${rowsHTML}</div>
+            </div>
+          `;
+        });
+
+        if (unitCardsHTML) {
+          htmlParts.push(`
+            <section class="stack-sm">
+              <div class="badge-row">
+                <span class="badge badge-indigo">${u.label}</span>
+                <h3 style="font-size:15px; font-weight:800;">${u.topic}</h3>
+              </div>
+              <div class="stack-md">${unitCardsHTML}</div>
+            </section>
+          `);
+        }
+      });
+
+      document.getElementById("script-match-count").textContent = totalMatchedSentences + "文表示中";
+
+      if (htmlParts.length === 0) {
+        container.innerHTML = `
+          <div class="card" style="text-align:center;">
+            <div style="font-weight:800; margin-bottom:4px;">該当する文章が見つかりませんでした</div>
+            <div class="section-desc">別のキーワードで検索するか、Unitフィルターを「すべて」に戻してください。</div>
+          </div>
+        `;
+      } else {
+        container.innerHTML = htmlParts.join("");
+      }
+    }
+
+    function practiceSpecificListeningExercise(exId) {
+      const ex = LISTENING_EXERCISES.find(e => e.exId === exId);
+      if (!ex) return;
+
+      const customItems = ex.sentences.map((s, idx) => ({
+        problem: {
+          id: ex.exId + "-" + idx,
+          unit: ex.unit,
+          section: "script",
+          type: "script",
+          exId: ex.exId,
+          exerciseLabel: ex.exerciseLabel,
+          fileRef: ex.fileRef,
+          sentenceLabel: s.label,
+          title: ex.exerciseLabel + " (" + (idx + 1) + "/" + ex.sentences.length + ")",
+          theme: "Unit " + ex.unit + " " + ex.exerciseLabel + "（" + ex.fileRef + "）",
+          jp: s.jp,
+          en: s.en,
+          words: tokenizeWords(s.en)
+        },
+        activeVar: "standard"
+      }));
+
+      switchMainTab("practice");
+      startQuiz(customItems);
+    }
+
+    // =========================================================================
+    // 8. TAB 3: EXAM VARIATION GUIDE
+    // =========================================================================
+    function renderVariationGuide() {
+      const container = document.getElementById("variation-guide-container");
+      container.innerHTML = VARIATION_GUIDE.map(group => `
+        <div class="guide-unit-card">
+          <div class="guide-unit-header">${escapeHTML(group.unit)}</div>
+          <div>
+            ${group.items.map(item => `
+              <div class="guide-item stack-xs">
+                <div><span class="badge badge-slate">${escapeHTML(item.target)}</span></div>
+                <div style="font-weight:700; color:var(--text-main);">
+                  元の表現：<span style="color:var(--text-indigo);">${escapeHTML(item.orig)}</span>
+                </div>
+                <div style="font-weight:700; color:var(--text-sub);">
+                  変わりやすい例：<span style="color:var(--text-emerald);">${escapeHTML(item.change)}</span>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // =========================================================================
+    // 9. TAB 1: SETTINGS UI & BUILDER
+    // =========================================================================
+    function applySectionPreset(preset) {
+      if (preset === "all") {
+        config.sections = { writingEx1: true, writingEx2: true, speaking: true, script: true };
+      } else if (preset === "ws") {
+        config.sections = { writingEx1: true, writingEx2: true, speaking: true, script: false };
+      } else if (preset === "w") {
+        config.sections = { writingEx1: true, writingEx2: true, speaking: false, script: false };
+      } else if (preset === "s") {
+        config.sections = { writingEx1: false, writingEx2: false, speaking: true, script: false };
+      } else if (preset === "script") {
+        config.sections = { writingEx1: false, writingEx2: false, speaking: false, script: true };
+      }
+
+      document.getElementById("chk-sec-writing-ex1").checked = config.sections.writingEx1;
+      document.getElementById("chk-sec-writing-ex2").checked = config.sections.writingEx2;
+      document.getElementById("chk-sec-speaking").checked = config.sections.speaking;
+      document.getElementById("chk-sec-script").checked = config.sections.script;
+
+      updatePresetButtonsUI();
+      updateQuestionCountBadge();
+    }
+
+    function syncSectionCheckboxes() {
+      config.sections.writingEx1 = document.getElementById("chk-sec-writing-ex1").checked;
+      config.sections.writingEx2 = document.getElementById("chk-sec-writing-ex2").checked;
+      config.sections.speaking = document.getElementById("chk-sec-speaking").checked;
+      config.sections.script = document.getElementById("chk-sec-script").checked;
+
+      updatePresetButtonsUI();
+      updateQuestionCountBadge();
+    }
+
+    function updatePresetButtonsUI() {
+      const { writingEx1: w1, writingEx2: w2, speaking: s, script: sc } = config.sections;
+      const wAll = w1 && w2;
+      const wNone = !w1 && !w2;
+
+      const activeKey =
+        (wAll && s && sc) ? "all" :
+        (wAll && s && !sc) ? "ws" :
+        (wAll && !s && !sc) ? "w" :
+        (wNone && s && !sc) ? "s" :
+        (wNone && !s && sc) ? "script" : "";
+
+      const map = {
+        all: "preset-all",
+        ws: "preset-ws",
+        w: "preset-w",
+        s: "preset-s",
+        script: "preset-script"
+      };
+
+      Object.keys(map).forEach(k => {
+        const el = document.getElementById(map[k]);
+        if (k === activeKey) el.classList.add("active");
+        else el.classList.remove("active");
+      });
+    }
+
+    function switchInputModeGlobal(mode) {
+      config.inputMode = mode;
+
+      const hdrChoice = document.getElementById("hdr-mode-choice");
+      const hdrTyping = document.getElementById("hdr-mode-typing");
+      if (mode === "choice") {
+        hdrChoice.classList.add("active");
+        hdrTyping.classList.remove("active");
+      } else {
+        hdrTyping.classList.add("active");
+        hdrChoice.classList.remove("active");
+      }
+
+      const sChoice = document.getElementById("setup-mode-choice");
+      const sTyping = document.getElementById("setup-mode-typing");
+      const bChoice = document.getElementById("badge-choice-selected");
+      const bTyping = document.getElementById("badge-typing-selected");
+
+      if (mode === "choice") {
+        sChoice.classList.add("active");
+        sTyping.classList.remove("active");
+        bChoice.classList.remove("hidden");
+        bTyping.classList.add("hidden");
+      } else {
+        sTyping.classList.add("active");
+        sChoice.classList.remove("active");
+        bTyping.classList.remove("hidden");
+        bChoice.classList.add("hidden");
+      }
+
+      const quizScreen = document.getElementById("screen-quiz");
+      if (activeMainTab === "practice" && !quizScreen.classList.contains("hidden") && !quizState.answered) {
+        loadQuestion();
+      }
+    }
+
+    function renderUnitPills() {
+      const container = document.getElementById("unit-pills");
+      container.innerHTML = UNITS_META.map(u => {
+        const isSelected = config.selectedUnits.includes(u.id);
+        return `
+          <button type="button" class="unit-pill ${isSelected ? "active" : ""}" onclick="toggleUnit(${u.id})">
+            <span>${u.label}（${u.topic}）</span>
+            <span class="unit-check-circle">${isSelected ? "✓" : ""}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function setScope(scope) {
+      config.scope = scope;
+      const btnAll = document.getElementById("scope-all");
+      const btnUnit = document.getElementById("scope-unit");
+      const box = document.getElementById("unit-selector-box");
+
+      if (scope === "all") {
+        btnAll.classList.add("active");
+        btnUnit.classList.remove("active");
+        box.classList.add("hidden");
+      } else {
+        btnUnit.classList.add("active");
+        btnAll.classList.remove("active");
+        box.classList.remove("hidden");
+      }
+      updateQuestionCountBadge();
+    }
+
+    function toggleUnit(unitId) {
+      if (config.selectedUnits.includes(unitId)) {
+        config.selectedUnits = config.selectedUnits.filter(id => id !== unitId);
+      } else {
+        config.selectedUnits.push(unitId);
+        config.selectedUnits.sort((a, b) => a - b);
+      }
+      renderUnitPills();
+      updateQuestionCountBadge();
+    }
+
+    function selectAllUnits(selectAll) {
+      config.selectedUnits = selectAll ? [1, 2, 3, 4, 5, 6, 7, 8] : [];
+      renderUnitPills();
+      updateQuestionCountBadge();
+    }
+
+    function setOrder(order) {
+      config.order = order;
+      const btnSeq = document.getElementById("order-seq");
+      const btnRand = document.getElementById("order-rand");
+      if (order === "sequential") {
+        btnSeq.classList.add("active");
+        btnRand.classList.remove("active");
+      } else {
+        btnRand.classList.add("active");
+        btnSeq.classList.remove("active");
+      }
+    }
+
+    function updateAdditionalOptions() {
+      config.includeWritingAlt = document.getElementById("chk-opt-writing-alt").checked;
+      config.includeSpeakingAlt = document.getElementById("chk-opt-speaking-alt").checked;
+      updateQuestionCountBadge();
+    }
+
+    function buildQuizItems() {
+      const targetUnits = config.scope === "all" ? [1, 2, 3, 4, 5, 6, 7, 8] : config.selectedUnits;
+      const items = [];
+
+      targetUnits.forEach(uId => {
+        if (config.sections.writingEx1) {
+          WS_PROBLEMS.filter(p => p.unit === uId && p.section === "writing" && p.type === "scramble").forEach(p => {
+            items.push({ problem: p, activeVar: "standard" });
+            if (config.includeWritingAlt) {
+              items.push({ problem: p, activeVar: "variation" });
+            }
+          });
+        }
+
+        if (config.sections.writingEx2) {
+          WS_PROBLEMS.filter(p => p.unit === uId && p.section === "writing" && p.type === "translate").forEach(p => {
+            items.push({ problem: p, activeVar: "standard" });
+            if (config.includeWritingAlt) {
+              items.push({ problem: p, activeVar: "variation" });
+            }
+          });
+        }
+
+        if (config.sections.speaking) {
+          WS_PROBLEMS.filter(p => p.unit === uId && p.section === "speaking").forEach(p => {
+            const b1Line = p.lines.find(l => l.blankIndex === 1);
+            const b2Line = p.lines.find(l => l.blankIndex === 2);
+
+            if (!config.includeSpeakingAlt) {
+              items.push({
+                problem: p,
+                activeVar: "standard",
+                targetSpeakingChoices: { 1: b1Line.choices[0], 2: b2Line.choices[0] }
+              });
+            } else {
+              const maxLen = Math.max(b1Line.choices.length, b2Line.choices.length);
+              for (let i = 0; i < maxLen; i++) {
+                items.push({
+                  problem: p,
+                  activeVar: i === 0 ? "standard" : "variation",
+                  targetSpeakingChoices: {
+                    1: b1Line.choices[i % b1Line.choices.length],
+                    2: b2Line.choices[i % b2Line.choices.length]
+                  }
+                });
+              }
+            }
+          });
+        }
+
+        if (config.sections.script) {
+          LISTENING_EXERCISES.filter(ex => ex.unit === uId).forEach(ex => {
+            ex.sentences.forEach((s, idx) => {
+              items.push({
+                problem: {
+                  id: ex.exId + "-" + idx,
+                  unit: uId,
+                  section: "script",
+                  type: "script",
+                  exId: ex.exId,
+                  exerciseLabel: ex.exerciseLabel,
+                  fileRef: ex.fileRef,
+                  sentenceLabel: s.label,
+                  title: ex.exerciseLabel + " [" + s.label + "]",
+                  theme: "Unit " + uId + " " + ex.exerciseLabel + "（" + ex.fileRef + "）",
+                  jp: s.jp,
+                  en: s.en,
+                  words: tokenizeWords(s.en)
+                },
+                activeVar: "standard"
+              });
+            });
+          });
+        }
+      });
+
+      return items;
+    }
+
+    function updateQuestionCountBadge() {
+      const count = buildQuizItems().length;
+      document.getElementById("question-count-badge").textContent = "全" + count + "問";
+      const errBox = document.getElementById("setup-error");
+      if (count > 0) errBox.classList.add("hidden");
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      if (copy.length > 1 && copy.every((val, idx) => val === arr[idx])) {
+        [copy[0], copy[1]] = [copy[1], copy[0]];
+      }
+      return copy;
+    }
+
+    // =========================================================================
+    // 10. QUIZ ENGINE
+    // =========================================================================
+    function startQuiz(customItems = null) {
+      let list = customItems ? [...customItems] : buildQuizItems();
+      if (list.length === 0) {
+        document.getElementById("setup-error").classList.remove("hidden");
+        return;
+      }
+
+      if (config.order === "random" && !customItems) {
+        list = shuffleArray(list);
+      }
+
+      quizState.items = list;
+      quizState.currentIndex = 0;
+      quizState.results = [];
+
+      showScreen("quiz");
+      loadQuestion();
+    }
+
+    function retryMistakes() {
+      const mistakes = quizState.results.filter(r => !r.isCorrect).map(r => r.item);
+      if (mistakes.length > 0) {
+        startQuiz(mistakes);
+      }
+    }
+
+    function goHome() {
+      showScreen("setup");
+    }
+
+    function showScreen(name) {
+      ["setup", "quiz", "result"].forEach(s => {
+        document.getElementById("screen-" + s).classList.add("hidden");
+      });
+      document.getElementById("screen-" + name).classList.remove("hidden");
+
+      const btnHome = document.getElementById("btn-home");
+      if (name === "setup") btnHome.classList.add("hidden");
+      else btnHome.classList.remove("hidden");
+    }
+
+    function updateProgressHeader() {
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const total = quizState.items.length;
+      const idx = quizState.currentIndex;
+      const correctCount = quizState.results.filter(r => r.isCorrect).length;
+
+      document.getElementById("quiz-unit-badge").textContent = "Unit " + q.unit;
+
+      const secBadge = document.getElementById("quiz-section-badge");
+      if (q.section === "writing") {
+        secBadge.textContent = q.type === "translate" ? "Writing Ex2 (記述)" : "Writing Ex1";
+        secBadge.className = "badge badge-emerald";
+      } else if (q.section === "speaking") {
+        secBadge.textContent = "Speaking";
+        secBadge.className = "badge badge-sky";
+      } else {
+        secBadge.textContent = "リスニング文章";
+        secBadge.className = "badge badge-violet";
+      }
+
+      const varBadge = document.getElementById("quiz-var-badge");
+      if (q.section === "script") {
+        varBadge.textContent = q.exerciseLabel.split("（")[0];
+        varBadge.className = "badge badge-slate";
+      } else if (item.activeVar === "variation") {
+        varBadge.textContent = q.section === "speaking" ? "Ex2 別表現" : "単語アレンジ";
+        varBadge.className = "badge badge-amber";
+      } else {
+        varBadge.textContent = "基本";
+        varBadge.className = "badge badge-slate";
+      }
+
+      const inputBadge = document.getElementById("quiz-input-badge");
+      inputBadge.textContent = config.inputMode === "choice" ? "選択式 (1単語)" : "手入力";
+
+      document.getElementById("quiz-score-text").textContent = "正解数: " + correctCount;
+      document.getElementById("quiz-progress-text").textContent = "第 " + (idx + 1) + " / " + total + " 問";
+      document.getElementById("quiz-progress-bar").style.width = ((idx / total) * 100) + "%";
+    }
+
+    function loadQuestion() {
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      quizState.answered = false;
+
+      updateProgressHeader();
+
+      if (q.type === "scramble") {
+        const data = q[item.activeVar];
+        const targetWords = tokenizeWords(data.targetText);
+        quizState.targetWords = targetWords;
+        quizState.placedTiles = [];
+        quizState.shuffledWords = shuffleArray(targetWords);
+        quizState.bankStatus = quizState.shuffledWords.map(() => false);
+        renderScrambleQuestion(item, data);
+      } else if (q.type === "translate") {
+        const data = q[item.activeVar];
+        const targetWords = tokenizeWords(data.model);
+        quizState.targetWords = targetWords;
+        quizState.placedTiles = [];
+        quizState.shuffledWords = shuffleArray(targetWords);
+        quizState.bankStatus = quizState.shuffledWords.map(() => false);
+        renderTranslateQuestion(item, data);
+      } else if (q.type === "speaking") {
+        quizState.targetWords = [];
+        quizState.selectedChoices = {};
+        renderSpeakingQuestion(item);
+      } else if (q.type === "script") {
+        const targetWords = q.words ? [...q.words] : tokenizeWords(q.en);
+        quizState.targetWords = targetWords;
+        quizState.placedTiles = [];
+        quizState.shuffledWords = shuffleArray(targetWords);
+        quizState.bankStatus = quizState.shuffledWords.map(() => false);
+        renderScriptQuestion(item, q);
+      }
+    }
+
+    // =========================================================================
+    // 11. NORMALIZATION & 1-WORD TILE INTERACTION
+    // =========================================================================
+    function normalizeText(str) {
+      return str
+        .replace(/[’‘]/g, "'")
+        .replace(/[“”]/g, '"')
+        .toLowerCase()
+        .replace(/\bi'm\b/g, "i am")
+        .replace(/\byou're\b/g, "you are")
+        .replace(/\bhe's\b/g, "he is")
+        .replace(/\bshe's\b/g, "she is")
+        .replace(/\bit's\b/g, "it is")
+        .replace(/\bwe're\b/g, "we are")
+        .replace(/\bthey're\b/g, "they are")
+        .replace(/\bwhere's\b/g, "where is")
+        .replace(/\bwhat's\b/g, "what is")
+        .replace(/\bi've\b/g, "i have")
+        .replace(/\byou've\b/g, "you have")
+        .replace(/\bwe've\b/g, "we have")
+        .replace(/\bthey've\b/g, "they have")
+        .replace(/\bi'd\b/g, "i would")
+        .replace(/\bi'll\b/g, "i will")
+        .replace(/\byou'll\b/g, "you will")
+        .replace(/\bisn't\b/g, "is not")
+        .replace(/\baren't\b/g, "are not")
+        .replace(/\bwasn't\b/g, "was not")
+        .replace(/\bweren't\b/g, "were not")
+        .replace(/\bdon't\b/g, "do not")
+        .replace(/\bdoesn't\b/g, "does not")
+        .replace(/\bdidn't\b/g, "did not")
+        .replace(/\bshouldn't\b/g, "should not")
+        .replace(/\bcan't\b/g, "cannot")
+        .replace(/\bwon't\b/g, "will not")
+        .replace(/[.,?!]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function updateTileUI(slotsId) {
+      const slotsEl = document.getElementById(slotsId);
+      const bankEl = document.getElementById("tile-bank");
+      const countBadge = document.getElementById("word-count-badge");
+      if (!slotsEl || !bankEl) return;
+
+      if (countBadge) {
+        countBadge.textContent = "選択中: " + quizState.placedTiles.length + " / " + quizState.targetWords.length + " 語";
+      }
+
+      if (quizState.placedTiles.length === 0) {
+        slotsEl.innerHTML = '<span class="slots-placeholder">下の1単語チップをタップして順番に並べよう</span>';
+      } else {
+        slotsEl.innerHTML = quizState.placedTiles.map((t, idx) => `
+          <button type="button" class="word-tile placed" title="タップで戻す" onclick="removePlacedTile(${idx}, '${slotsId}')">
+            ${escapeHTML(t.word)}
+          </button>
+        `).join("");
+      }
+
+      bankEl.innerHTML = quizState.shuffledWords.map((word, bankIdx) => {
+        const used = quizState.bankStatus[bankIdx];
+        return `
+          <button type="button" class="word-tile bank" ${used || quizState.answered ? "disabled" : ""} onclick="placeBankTile(${bankIdx}, '${slotsId}')">
+            ${escapeHTML(word)}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function placeBankTile(bankIdx, slotsId) {
+      if (quizState.answered || quizState.bankStatus[bankIdx]) return;
+      quizState.bankStatus[bankIdx] = true;
+      quizState.placedTiles.push({ word: quizState.shuffledWords[bankIdx], bankIdx });
+      updateTileUI(slotsId);
+    }
+
+    function removePlacedTile(slotIdx, slotsId) {
+      if (quizState.answered) return;
+      const removed = quizState.placedTiles.splice(slotIdx, 1)[0];
+      quizState.bankStatus[removed.bankIdx] = false;
+      updateTileUI(slotsId);
+    }
+
+    function undoLastTile(slotsId) {
+      if (quizState.answered || quizState.placedTiles.length === 0) return;
+      const removed = quizState.placedTiles.pop();
+      quizState.bankStatus[removed.bankIdx] = false;
+      updateTileUI(slotsId);
+    }
+
+    function hintNextWord(slotsId) {
+      if (quizState.answered) return;
+      let correctPrefixLen = 0;
+      while (
+        correctPrefixLen < quizState.placedTiles.length &&
+        correctPrefixLen < quizState.targetWords.length &&
+        quizState.placedTiles[correctPrefixLen].word === quizState.targetWords[correctPrefixLen]
+      ) {
+        correctPrefixLen++;
+      }
+
+      if (correctPrefixLen >= quizState.targetWords.length) return;
+
+      while (quizState.placedTiles.length > correctPrefixLen) {
+        const removed = quizState.placedTiles.pop();
+        quizState.bankStatus[removed.bankIdx] = false;
+      }
+
+      const neededWord = quizState.targetWords[correctPrefixLen];
+      const bankIdx = quizState.shuffledWords.findIndex(
+        (w, idx) => !quizState.bankStatus[idx] && w === neededWord
+      );
+      if (bankIdx !== -1) {
+        placeBankTile(bankIdx, slotsId);
+      }
+    }
+
+    function resetTiles(slotsId) {
+      if (quizState.answered) return;
+      quizState.placedTiles = [];
+      quizState.bankStatus = quizState.shuffledWords.map(() => false);
+      updateTileUI(slotsId);
+    }
+
+    function renderWordBuilderControls(slotsId) {
+      return `
+        <div class="tile-controls-bar">
+          <span id="word-count-badge" class="word-counter">
+            選択中: 0 / ${quizState.targetWords.length} 語
+          </span>
+          <div class="mini-btn-group">
+            <button type="button" class="mini-btn amber" onclick="hintNextWord('${slotsId}')">
+              次の1語ヒント
+            </button>
+            <button type="button" class="mini-btn" onclick="undoLastTile('${slotsId}')">
+              1語戻す
+            </button>
+            <button type="button" class="mini-btn" onclick="resetTiles('${slotsId}')">
+              リセット
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 12. RENDER: WRITING EXERCISE 1 (1-WORD SCRAMBLE)
+    // =========================================================================
+    function renderScrambleQuestion(item, data) {
+      const q = item.problem;
+      const card = document.getElementById("question-card");
+      const isChoice = config.inputMode === "choice";
+
+      card.innerHTML = `
+        <div>
+          <div style="font-size:12px; font-weight:800; color:var(--text-indigo);">${escapeHTML(q.theme)} — ${escapeHTML(q.title)}</div>
+          <p class="section-desc">
+            ${isChoice
+              ? "（ ）内の単語を1単語ずつタップして正しい語順に並べかえましょう。"
+              : "（ ）内の語句を並べかえて、空欄に入る英語を手入力しましょう。"}
+          </p>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-jp">
+            ${escapeHTML(data.jp)}
+            <span class="prompt-hint-inline">${escapeHTML(data.scrambleHint)}</span>
+          </div>
+
+          <div class="sentence-frame">
+            ${data.prefix ? `<span>${escapeHTML(data.prefix)}</span>` : ""}
+            ${isChoice ? `
+              <div id="scramble-slots" class="slots-area"></div>
+            ` : `
+              <input id="scramble-input" type="text" class="text-input-inline"
+                autocomplete="off" autocapitalize="off" spellcheck="false"
+                placeholder="空欄に入る英語を入力"
+                onkeydown="if(event.key==='Enter') checkScramble()" />
+            `}
+            ${data.suffix ? `<span>${escapeHTML(data.suffix)}</span>` : ""}
+          </div>
+        </div>
+
+        ${isChoice ? `
+          <div class="stack-sm">
+            ${renderWordBuilderControls("scramble-slots")}
+            <div id="tile-bank" class="tile-bank-wrap"></div>
+          </div>
+        ` : ""}
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <div id="action-buttons">
+          <button type="button" class="btn-submit" onclick="checkScramble()">
+            解答をチェックする
+          </button>
+        </div>
+      `;
+
+      if (isChoice) updateTileUI("scramble-slots");
+    }
+
+    function checkScramble() {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const data = q[item.activeVar];
+      const isChoice = config.inputMode === "choice";
+
+      let userAnswerText = "";
+      if (isChoice) {
+        if (quizState.placedTiles.length < quizState.targetWords.length) {
+          showInlineWarning("すべての単語（" + quizState.targetWords.length + "語）を並べてからチェックしてください。");
+          return;
+        }
+        userAnswerText = quizState.placedTiles.map(t => t.word).join(" ");
+      } else {
+        const inputEl = document.getElementById("scramble-input");
+        userAnswerText = inputEl.value.trim();
+        if (!userAnswerText) {
+          showInlineWarning("空欄に入る英語を入力してからチェックしてください。");
+          return;
+        }
+        inputEl.disabled = true;
+      }
+
+      quizState.answered = true;
+      const correctBlank = quizState.targetWords.join(" ");
+      const normUser = normalizeText(userAnswerText);
+      const isCorrect = normUser === normalizeText(correctBlank) || normUser === normalizeText(data.fullText);
+
+      quizState.results.push({ item, isCorrect, userAnswer: userAnswerText });
+      updateProgressHeader();
+      if (isChoice) updateTileUI("scramble-slots");
+
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `
+        <div class="feedback-box ${isCorrect ? "correct" : "wrong"}">
+          <div class="feedback-title">${isCorrect ? "◎ 正解！" : "✕ 語順・スペルを確認しよう"}</div>
+          <div class="answer-reveal-box">正解文：${escapeHTML(data.fullText)}</div>
+          <div class="tip-text"><strong style="color:var(--text-indigo);">【変わりやすい箇所】</strong>${escapeHTML(q.tip)}</div>
+        </div>
+      `;
+
+      renderNextButton();
+    }
+
+    // =========================================================================
+    // 13. RENDER: WRITING EXERCISE 2 (FULL-SENTENCE 1-WORD REORDERING / TYPING)
+    // =========================================================================
+    function renderTranslateQuestion(item, data) {
+      const q = item.problem;
+      const card = document.getElementById("question-card");
+      const isChoice = config.inputMode === "choice";
+
+      card.innerHTML = `
+        <div>
+          <div style="font-size:12px; font-weight:800; color:var(--text-emerald);">${escapeHTML(q.theme)} — ${escapeHTML(q.title)}</div>
+          <p class="section-desc">
+            ${isChoice
+              ? "日本文に合うように、すべての1単語チップをタップして正しい語順の英文を組み立てましょう。"
+              : "日本文を英語に直して入力しましょう。"}
+          </p>
+        </div>
+
+        <div class="prompt-box stack-xs">
+          <div class="prompt-jp">${escapeHTML(data.jp)}</div>
+          <div>
+            <button type="button" class="link-toggle-btn" onclick="document.getElementById('translate-hint').classList.toggle('hidden')">
+              語句・構文ヒントを見る / 隠す
+            </button>
+            <div id="translate-hint" class="hidden" style="margin-top:6px; font-size:12px; font-weight:700; background:#ffffff; padding:8px 10px; border-radius:8px; border:1px solid var(--border-light);">
+              ${escapeHTML(data.vocabHint)}
+            </div>
+          </div>
+        </div>
+
+        ${isChoice ? `
+          <div class="stack-sm">
+            <div id="translate-slots" class="slots-area full-width"></div>
+            ${renderWordBuilderControls("translate-slots")}
+            <div id="tile-bank" class="tile-bank-wrap"></div>
+          </div>
+        ` : `
+          <div class="stack-xs">
+            <label for="translate-input" style="font-size:12px; font-weight:800; color:var(--text-sub);">英文を手入力してください</label>
+            <input id="translate-input" type="text" class="text-input-field"
+              autocomplete="off" autocapitalize="off" spellcheck="false"
+              placeholder="英文を入力..."
+              onkeydown="if(event.key==='Enter') checkTranslate()" />
+          </div>
+        `}
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <div id="action-buttons">
+          <button type="button" class="btn-submit" onclick="checkTranslate()">
+            解答をチェックする
+          </button>
+        </div>
+      `;
+
+      if (isChoice) updateTileUI("translate-slots");
+    }
+
+    function checkTranslate() {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const data = q[item.activeVar];
+      const isChoice = config.inputMode === "choice";
+
+      let userAnswerText = "";
+      if (isChoice) {
+        if (quizState.placedTiles.length < quizState.targetWords.length) {
+          showInlineWarning("すべての単語（" + quizState.targetWords.length + "語）を並べてからチェックしてください。");
+          return;
+        }
+        userAnswerText = quizState.placedTiles.map(t => t.word).join(" ");
+      } else {
+        const inputEl = document.getElementById("translate-input");
+        userAnswerText = inputEl.value.trim();
+        if (!userAnswerText) {
+          showInlineWarning("英文を入力してからチェックしてください。");
+          return;
+        }
+        inputEl.disabled = true;
+      }
+
+      quizState.answered = true;
+      const normUser = normalizeText(userAnswerText);
+      const isCorrect = isChoice
+        ? userAnswerText === data.model
+        : data.answers.some(ans => normalizeText(ans) === normUser);
+
+      quizState.results.push({ item, isCorrect, userAnswer: userAnswerText });
+      updateProgressHeader();
+      if (isChoice) updateTileUI("translate-slots");
+
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `
+        <div class="feedback-box ${isCorrect ? "correct" : "wrong"}">
+          <div class="feedback-title">${isCorrect ? "◎ 正解！よくできました" : "✕ 模範解答と照らし合わせて確認しよう"}</div>
+          <div class="answer-reveal-box">模範解答：${escapeHTML(data.model)}</div>
+          <div class="tip-text"><strong style="color:var(--text-indigo);">【変わりやすい箇所】</strong>${escapeHTML(q.tip)}</div>
+        </div>
+      `;
+
+      renderNextButton();
+    }
+
+    // =========================================================================
+    // 14. RENDER: SPEAKING SECTION (DIALOGUE FILL-IN-THE-BLANK)
+    // =========================================================================
+    function renderSpeakingQuestion(item) {
+      const q = item.problem;
+      const targets = item.targetSpeakingChoices;
+      const card = document.getElementById("question-card");
+      const isChoice = config.inputMode === "choice";
+
+      const dialogueHTML = q.lines.map(line => {
+        const avClass = line.speaker === "A" ? "speaker-a" : "speaker-b";
+
+        if (!line.blankIndex) {
+          return `
+            <div class="dialogue-line">
+              <span class="speaker-avatar ${avClass}">${line.speaker}</span>
+              <div style="font-size:15px; font-weight:700; padding-top:3px;">${escapeHTML(line.text)}</div>
+            </div>
+          `;
+        } else {
+          const bIdx = line.blankIndex;
+          const targetObj = targets[bIdx];
+
+          if (isChoice) {
+            const chosen = quizState.selectedChoices[bIdx] || "";
+            return `
+              <div class="dialogue-line">
+                <span class="speaker-avatar ${avClass}">${line.speaker}</span>
+                <div class="stack-xs" style="flex:1;">
+                  <div><span class="speaking-jp-tag">[${bIdx}] の意味：「${escapeHTML(targetObj.jp)}」</span></div>
+                  <div style="font-size:15px; font-weight:700; line-height:1.7;">
+                    ${escapeHTML(line.prefix)}
+                    <span class="speaking-blank-slot ${chosen ? "filled" : ""}">
+                      ${chosen ? escapeHTML(chosen) : "[" + bIdx + "] 下から選択"}
+                    </span>
+                    ${escapeHTML(line.suffix)}
+                  </div>
+                  <div style="display:flex; flex-wrap:wrap; gap:6px; padding-top:4px;">
+                    ${line.choices.map((c, cIdx) => {
+                      const isSelected = chosen === c.text;
+                      return `
+                        <button type="button" class="choice-btn ${isSelected ? "selected" : ""}"
+                          ${quizState.answered ? "disabled" : ""}
+                          onclick="selectSpeakingChoice(${bIdx}, ${cIdx})">
+                          ${escapeHTML(c.text)}
+                        </button>
+                      `;
+                    }).join("")}
+                  </div>
+                </div>
+              </div>
+            `;
+          } else {
+            return `
+              <div class="dialogue-line">
+                <span class="speaker-avatar ${avClass}">${line.speaker}</span>
+                <div class="stack-xs" style="flex:1;">
+                  <div><span class="speaking-jp-tag">[${bIdx}] の日本語：「${escapeHTML(targetObj.jp)}」</span></div>
+                  <div class="sentence-frame" style="margin-top:0;">
+                    ${line.prefix ? `<span>${escapeHTML(line.prefix)}</span>` : ""}
+                    <input id="sp-input-${bIdx}" type="text" class="text-input-inline"
+                      autocomplete="off" autocapitalize="off" spellcheck="false"
+                      placeholder="[${bIdx}] の英語を入力"
+                      onkeydown="if(event.key==='Enter') checkSpeaking()" />
+                    ${line.suffix ? `<span>${escapeHTML(line.suffix)}</span>` : ""}
+                  </div>
+                </div>
+              </div>
+            `;
+          }
+        }
+      }).join("");
+
+      card.innerHTML = `
+        <div>
+          <div style="font-size:12px; font-weight:800; color:var(--text-sky);">${escapeHTML(q.theme)} — ${escapeHTML(q.title)}</div>
+          <p class="section-desc">
+            ${isChoice
+              ? "対話文の空欄 [1]・[2] に入る適切な英語表現を選択肢から選びましょう。"
+              : "日本語の意味に合うように、対話文の空欄 [1]・[2] に入る英語表現を手入力しましょう。"}
+          </p>
+        </div>
+
+        <div class="prompt-box stack-md">
+          ${dialogueHTML}
+        </div>
+
+        ${!isChoice ? `
+          <div>
+            <button type="button" class="link-toggle-btn" onclick="document.getElementById('sp-choice-hint').classList.toggle('hidden')">
+              ワークの選択肢一覧を見る（ヒント）
+            </button>
+            <div id="sp-choice-hint" class="hidden" style="margin-top:6px; padding:10px; border-radius:8px; background:#ffffff; border:1px solid var(--border-light); font-size:12px;">
+              ${q.lines.filter(l => l.blankIndex).map(l => `
+                <div style="margin-bottom:4px;"><strong>[${l.blankIndex}] の候補：</strong>${escapeHTML(l.choices.map(c => c.text).join(" / "))}</div>
+              `).join("")}
+            </div>
+          </div>
+        ` : ""}
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <div id="action-buttons">
+          <button type="button" class="btn-submit" onclick="checkSpeaking()">
+            解答をチェックする
+          </button>
+        </div>
+      `;
+    }
+
+    function selectSpeakingChoice(blankIndex, choiceIdx) {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const line = item.problem.lines.find(l => l.blankIndex === blankIndex);
+      if (!line || !line.choices[choiceIdx]) return;
+      quizState.selectedChoices[blankIndex] = line.choices[choiceIdx].text;
+      renderSpeakingQuestion(item);
+    }
+
+    function checkSpeaking() {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const targets = item.targetSpeakingChoices;
+      const blankLines = q.lines.filter(l => l.blankIndex);
+      const isChoice = config.inputMode === "choice";
+
+      const userAnswersMap = {};
+
+      if (isChoice) {
+        const allPicked = blankLines.every(l => Boolean(quizState.selectedChoices[l.blankIndex]));
+        if (!allPicked) {
+          showInlineWarning("空欄 [1] と [2] の両方を選択してからチェックしてください。");
+          return;
+        }
+        blankLines.forEach(l => {
+          userAnswersMap[l.blankIndex] = quizState.selectedChoices[l.blankIndex];
+        });
+      } else {
+        for (const l of blankLines) {
+          const el = document.getElementById("sp-input-" + l.blankIndex);
+          const val = el.value.trim();
+          if (!val) {
+            showInlineWarning("空欄 [" + l.blankIndex + "] の英語を入力してからチェックしてください。");
+            return;
+          }
+          userAnswersMap[l.blankIndex] = val;
+        }
+        blankLines.forEach(l => {
+          document.getElementById("sp-input-" + l.blankIndex).disabled = true;
+        });
+      }
+
+      quizState.answered = true;
+
+      const isCorrect = blankLines.every(l => {
+        const idx = l.blankIndex;
+        return normalizeText(userAnswersMap[idx]) === normalizeText(targets[idx].text);
+      });
+
+      const userSummary = blankLines.map(l => "[" + l.blankIndex + "] " + userAnswersMap[l.blankIndex]).join(" / ");
+      quizState.results.push({ item, isCorrect, userAnswer: userSummary });
+      updateProgressHeader();
+
+      if (isChoice) renderSpeakingQuestion(item);
+
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `
+        <div class="feedback-box ${isCorrect ? "correct" : "wrong"}">
+          <div class="feedback-title">${isCorrect ? "◎ 正解！" : "✕ 正解表現を確認しよう"}</div>
+          <div class="answer-reveal-box stack-xs">
+            ${blankLines.map(l => {
+              const idx = l.blankIndex;
+              const others = l.choices.filter(c => c.text !== targets[idx].text).map(c => c.text).join(" / ");
+              return `
+                <div>
+                  [${idx}] 正解：<span style="color:var(--text-indigo);">${escapeHTML(targets[idx].text)}</span>
+                  <span style="font-size:12px; font-weight:500; color:var(--text-muted);">（${escapeHTML(targets[idx].jp)}）</span>
+                  <div style="font-size:11px; font-weight:500; color:var(--text-muted);">別表現：${escapeHTML(others)}</div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+          <div class="tip-text"><strong style="color:var(--text-indigo);">【ポイント】</strong>${escapeHTML(q.tip)}</div>
+        </div>
+      `;
+
+      renderNextButton();
+    }
+
+    // =========================================================================
+    // 15. RENDER: LISTENING TRANSCRIPT 1-WORD REORDERING
+    // =========================================================================
+    function renderScriptQuestion(item, q) {
+      const card = document.getElementById("question-card");
+      const isChoice = config.inputMode === "choice";
+
+      card.innerHTML = `
+        <div>
+          <div style="font-size:12px; font-weight:800; color:var(--text-violet);">${escapeHTML(q.theme)} — ${escapeHTML(q.title)}</div>
+          <p class="section-desc">
+            ${isChoice
+              ? "日本語訳に合うように、下の1単語チップをタップして正しい語順の英文を作りましょう。"
+              : "日本語訳に合う英文をキーボードから手入力しましょう。"}
+          </p>
+        </div>
+
+        <div class="prompt-box stack-xs">
+          <div style="font-size:11px; font-weight:800; color:var(--text-muted);">日本語訳</div>
+          <div class="prompt-jp">${escapeHTML(q.jp)}</div>
+        </div>
+
+        ${isChoice ? `
+          <div class="stack-sm">
+            <div id="script-slots" class="slots-area full-width"></div>
+            ${renderWordBuilderControls("script-slots")}
+            <div id="tile-bank" class="tile-bank-wrap"></div>
+          </div>
+        ` : `
+          <div class="stack-xs">
+            <label for="script-input" style="font-size:12px; font-weight:800; color:var(--text-sub);">英文を手入力してください</label>
+            <input id="script-input" type="text" class="text-input-field"
+              autocomplete="off" autocapitalize="off" spellcheck="false"
+              placeholder="英文を入力..."
+              onkeydown="if(event.key==='Enter') checkScript()" />
+          </div>
+        `}
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <div id="action-buttons">
+          <button type="button" class="btn-submit" onclick="checkScript()">
+            解答をチェックする
+          </button>
+        </div>
+      `;
+
+      if (isChoice) updateTileUI("script-slots");
+    }
+
+    function checkScript() {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const isChoice = config.inputMode === "choice";
+
+      let userAnswerText = "";
+      if (isChoice) {
+        if (quizState.placedTiles.length < quizState.targetWords.length) {
+          showInlineWarning("すべての単語（" + quizState.targetWords.length + "語）を並べてからチェックしてください。");
+          return;
+        }
+        userAnswerText = quizState.placedTiles.map(t => t.word).join(" ");
+      } else {
+        const inputEl = document.getElementById("script-input");
+        userAnswerText = inputEl.value.trim();
+        if (!userAnswerText) {
+          showInlineWarning("英文を入力してからチェックしてください。");
+          return;
+        }
+        inputEl.disabled = true;
+      }
+
+      quizState.answered = true;
+      const isCorrect = isChoice
+        ? userAnswerText === q.en
+        : normalizeText(userAnswerText) === normalizeText(q.en);
+
+      quizState.results.push({ item, isCorrect, userAnswer: userAnswerText });
+      updateProgressHeader();
+      if (isChoice) updateTileUI("script-slots");
+
+      const parentEx = LISTENING_EXERCISES.find(e => e.exId === q.exId);
+      const contextLinesHTML = parentEx ? parentEx.sentences.map(s => {
+        const isCurrent = s.en === q.en && s.label === q.sentenceLabel;
+        return `
+          <div style="padding:8px 10px; border-radius:8px; margin-bottom:6px; background:${isCurrent ? "var(--bg-violet-100)" : "#ffffff"}; border:1px solid ${isCurrent ? "#c4b5fd" : "var(--border-light)"};">
+            <div style="display:flex; align-items:flex-start; gap:8px;">
+              <span class="badge badge-slate" style="font-size:11px;">${escapeHTML(s.label)}</span>
+              <div>
+                <div style="font-size:12px; font-weight:800;">${escapeHTML(s.en)}</div>
+                <div style="font-size:11px; color:var(--text-sub);">${escapeHTML(s.jp)}</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("") : "";
+
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `
+        <div class="feedback-box ${isCorrect ? "correct" : "wrong"}">
+          <div class="feedback-title">${isCorrect ? "◎ 正解！" : "✕ 正しい語順を確認しよう"}</div>
+          <div class="answer-reveal-box">正解英文：${escapeHTML(q.en)}</div>
+          ${parentEx ? `
+            <div>
+              <button type="button" class="link-toggle-btn" style="color:var(--text-violet);" onclick="document.getElementById('script-context-box').classList.toggle('hidden')">
+                元の会話・前後文脈を確認する（${escapeHTML(parentEx.exerciseLabel)} / ${escapeHTML(parentEx.fileRef)}）
+              </button>
+              <div id="script-context-box" class="hidden" style="margin-top:8px;">
+                ${contextLinesHTML}
+              </div>
+            </div>
+          ` : ""}
+        </div>
+      `;
+
+      renderNextButton();
+    }
+
+    // =========================================================================
+    // 16. NAVIGATION & RESULTS
+    // =========================================================================
+    function showInlineWarning(msg) {
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = '<div class="alert-box alert-amber">' + escapeHTML(msg) + '</div>';
+    }
+
+    function renderNextButton() {
+      const isLast = quizState.currentIndex === quizState.items.length - 1;
+      const btnArea = document.getElementById("action-buttons");
+      btnArea.innerHTML = `
+        <button type="button" class="btn-next" onclick="nextQuestion()">
+          ${isLast ? "結果を見る" : "次の問題へ →"}
+        </button>
+      `;
+    }
+
+    function nextQuestion() {
+      if (quizState.currentIndex < quizState.items.length - 1) {
+        quizState.currentIndex++;
+        loadQuestion();
+      } else {
+        showResults();
+      }
+    }
+
+    function showResults() {
+      showScreen("result");
+
+      const total = quizState.results.length;
+      const correct = quizState.results.filter(r => r.isCorrect).length;
+      const rate = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      document.getElementById("res-total").textContent = total + "問";
+      document.getElementById("res-correct").textContent = correct + "問";
+      document.getElementById("res-rate").textContent = rate + "%";
+
+      const retryBtn = document.getElementById("btn-retry-mistakes");
+      if (correct < total) retryBtn.classList.remove("hidden");
+      else retryBtn.classList.add("hidden");
+
+      const breakdownEl = document.getElementById("res-breakdown");
+      breakdownEl.innerHTML = quizState.results.map(r => {
+        const q = r.item.problem;
+        let prompt = "";
+        let correctAns = "";
+
+        if (q.type === "speaking") {
+          prompt = q.theme + "（" + r.item.targetSpeakingChoices[1].jp + " / " + r.item.targetSpeakingChoices[2].jp + "）";
+          correctAns = "[1] " + r.item.targetSpeakingChoices[1].text + " / [2] " + r.item.targetSpeakingChoices[2].text;
+        } else if (q.type === "script") {
+          prompt = q.jp;
+          correctAns = q.en;
+        } else {
+          const data = q[r.item.activeVar];
+          prompt = data.jp;
+          correctAns = q.type === "scramble" ? data.fullText : data.model;
+        }
+
+        return `
+          <div class="breakdown-item ${r.isCorrect ? "" : "mistake"}">
+            <div class="stack-xs">
+              <div class="badge-row">
+                <span class="badge badge-slate">Unit ${q.unit}</span>
+                <span style="font-size:12px; font-weight:700; color:var(--text-muted);">${escapeHTML(q.title)}</span>
+              </div>
+              <div style="font-size:14px; font-weight:800;">${escapeHTML(prompt)}</div>
+              <div style="font-size:12px; color:var(--text-muted);">あなたの解答：${escapeHTML(r.userAnswer)}</div>
+              ${!r.isCorrect ? `<div style="font-size:12px; font-weight:800; color:var(--text-indigo);">正解：${escapeHTML(correctAns)}</div>` : ""}
+            </div>
+            <span style="font-size:13px; font-weight:800; color:${r.isCorrect ? "var(--text-emerald)" : "var(--text-rose)"}; flex-shrink:0;">
+              ${r.isCorrect ? "◎ 正解" : "✕ 要復習"}
+            </span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    window.onload = init;
+  </script>
+</body>
+</html>
