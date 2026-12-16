@@ -1,0 +1,4023 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>英語表現ワーク トレーニング — Unit 1〜8</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-hover: #f8fafc;
+
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+
+      --text-main: #0f172a;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --text-faint: #94a3b8;
+
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --success-bg: #f0fdf4;
+      --success-border: #bbf7d0;
+      --success-text: #15803d;
+
+      --danger-bg: #fff1f2;
+      --danger-border: #fecdd3;
+      --danger-text: #be123c;
+
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --radius-full: 9999px;
+
+      --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
+    }
+
+    body {
+      font-family: "Inter", "Noto Sans JP", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    input[type="text"] {
+      font-family: inherit;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* =====================================================================
+       HEADER & TOP NAVIGATION (Minimalist Underline Tabs)
+       ===================================================================== */
+    .app-header {
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .header-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 20px 0 20px;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-main);
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .main-nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    .nav-tab-btn {
+      padding: 10px 2px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-tab-btn:hover {
+      color: var(--text-main);
+    }
+
+    .nav-tab-btn.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* =====================================================================
+       MAIN CONTAINER & SHARED LAYOUT
+       ===================================================================== */
+    .main-container {
+      flex: 1;
+      max-width: 720px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 28px 20px 56px 20px;
+    }
+
+    .stack-xl > * + * { margin-top: 28px; }
+    .stack-lg > * + * { margin-top: 22px; }
+    .stack-md > * + * { margin-top: 16px; }
+    .stack-sm > * + * { margin-top: 10px; }
+    .stack-xs > * + * { margin-top: 6px; }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .card { padding: 32px; }
+    }
+
+    .divider {
+      height: 1px;
+      background-color: var(--border);
+      border: none;
+    }
+
+    /* =====================================================================
+       SETUP SCREEN (Clean Single-Card Configuration)
+       ===================================================================== */
+    .setup-group-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .field-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-sub);
+    }
+
+    .text-links-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .text-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      transition: opacity 0.15s ease;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
+
+    .text-link.muted {
+      color: var(--text-muted);
+    }
+
+    .section-pills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 560px) {
+      .section-pills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .pill-toggle {
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background-color: var(--bg-card);
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      text-align: left;
+      transition: all 0.15s ease;
+    }
+
+    .pill-toggle:hover {
+      border-color: var(--border-strong);
+      background-color: var(--bg-hover);
+    }
+
+    .pill-toggle.active {
+      border-color: var(--accent);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .pill-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      color: transparent;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .pill-toggle.active .pill-dot {
+      border-color: var(--accent);
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Unit Grid Pills */
+    .units-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    @media (min-width: 560px) {
+      .units-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .unit-chip {
+      padding: 9px 10px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background-color: var(--bg-card);
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .unit-chip:hover {
+      border-color: var(--border-strong);
+    }
+
+    .unit-chip.active {
+      border-color: var(--accent);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .unit-topic-caption {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      min-height: 18px;
+    }
+
+    /* 2-Column Segmented Controls */
+    .grid-2-cols {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 560px) {
+      .grid-2-cols {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .segmented-control {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      background-color: var(--bg-subtle);
+      padding: 3px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+
+    .seg-btn {
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .seg-btn:hover {
+      color: var(--text-main);
+    }
+
+    .seg-btn.active {
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Simple Checkbox Row */
+    .checkbox-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-main);
+      user-select: none;
+    }
+
+    .checkbox-row input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    /* Primary Action Button */
+    .btn-primary {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      background-color: var(--accent);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.995);
+    }
+
+    .btn-secondary {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      background-color: var(--text-main);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      opacity: 0.9;
+    }
+
+    .kbd-hint {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background-color: rgba(255, 255, 255, 0.18);
+    }
+
+    /* =====================================================================
+       QUIZ SCREEN (Distraction-Free Top Bar & Clean Card)
+       ===================================================================== */
+    .quiz-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .back-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+
+    .back-link:hover {
+      color: var(--text-main);
+    }
+
+    .quiz-progress-group {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 280px;
+    }
+
+    .thin-progress-track {
+      flex: 1;
+      height: 5px;
+      background-color: var(--border);
+      border-radius: var(--radius-full);
+      overflow: hidden;
+    }
+
+    .thin-progress-fill {
+      height: 100%;
+      background-color: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .progress-fraction {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .compact-mode-switch {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--bg-subtle);
+      padding: 2px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .compact-mode-btn {
+      padding: 4px 9px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: all 0.15s ease;
+    }
+
+    .compact-mode-btn.active {
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+    }
+
+    /* Question Meta & Prompt */
+    .q-meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .q-meta-tag {
+      color: var(--accent);
+    }
+
+    .q-instruction {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .prompt-jp-text {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.55;
+    }
+
+    @media (min-width: 640px) {
+      .prompt-jp-text { font-size: 18px; }
+    }
+
+    /* Sentence Frame & Word Slots */
+    .sentence-inline-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .slots-container {
+      min-height: 48px;
+      min-width: 200px;
+      padding: 8px 12px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-page);
+      border: 1.5px dashed var(--border-strong);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 0.15s ease;
+    }
+
+    .slots-container.full {
+      width: 100%;
+      min-height: 56px;
+    }
+
+    .slots-placeholder {
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--text-faint);
+    }
+
+    .word-chip {
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 600;
+      user-select: none;
+      transition: all 0.12s ease;
+    }
+
+    .word-chip:active {
+      transform: scale(0.96);
+    }
+
+    .word-chip.placed {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .word-chip.placed:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .word-chip.bank {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+
+    .word-chip.bank:hover:not(:disabled) {
+      border-color: var(--accent);
+      color: var(--accent);
+      background-color: var(--accent-soft);
+    }
+
+    .word-chip.bank:disabled {
+      border-color: var(--border);
+      background-color: var(--bg-subtle);
+      color: var(--text-faint);
+      box-shadow: none;
+      cursor: default;
+    }
+
+    .word-chip.typing-used {
+      border-color: var(--border);
+      background-color: var(--bg-subtle);
+      color: var(--text-faint);
+      text-decoration: line-through;
+      box-shadow: none;
+    }
+
+    .word-bank-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 4px;
+    }
+
+    .toggle-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-sub);
+      transition: all 0.15s ease;
+    }
+
+    .toggle-pill-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .toggle-pill-btn.on {
+      border-color: var(--accent-border);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .toggle-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--text-faint);
+    }
+
+    .toggle-pill-btn.on .toggle-dot {
+      background-color: var(--accent);
+    }
+
+    .subtle-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .subtle-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .subtle-link-btn {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color 0.15s ease;
+    }
+
+    .subtle-link-btn:hover {
+      color: var(--accent);
+    }
+
+    /* Clean Text Inputs */
+    .clean-input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-strong);
+      background-color: var(--bg-card);
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--text-main);
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .clean-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+
+    .clean-input-inline {
+      min-width: 210px;
+      padding: 7px 12px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-strong);
+      background-color: var(--bg-card);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .clean-input-inline:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+
+    /* Speaking Dialogue Layout */
+    .dialogue-block {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .dialogue-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .speaker-pill {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-sub);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .speaker-pill.a {
+      background-color: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .speaking-hint-caption {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .speaking-blank-inline {
+      display: inline-block;
+      min-width: 150px;
+      padding: 2px 10px;
+      border-radius: var(--radius-sm);
+      border-bottom: 1.5px solid var(--border-strong);
+      background-color: var(--bg-page);
+      color: var(--text-faint);
+      font-weight: 600;
+    }
+
+    .speaking-blank-inline.filled {
+      background-color: var(--accent-soft);
+      border-bottom-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .speaking-choice-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 6px;
+    }
+
+    .speaking-choice-btn {
+      padding: 8px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+
+    .speaking-choice-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .speaking-choice-btn.selected {
+      border-color: var(--accent);
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Feedback Banners & Accordion */
+    .feedback-banner {
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid;
+    }
+
+    .feedback-banner.correct {
+      background-color: var(--success-bg);
+      border-color: var(--success-border);
+    }
+
+    .feedback-banner.wrong {
+      background-color: var(--danger-bg);
+      border-color: var(--danger-border);
+    }
+
+    .feedback-heading {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .feedback-banner.correct .feedback-heading {
+      color: var(--success-text);
+    }
+
+    .feedback-banner.wrong .feedback-heading {
+      color: var(--danger-text);
+    }
+
+    .feedback-answer-text {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .warning-banner {
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-sub);
+    }
+
+    .accordion-toggle {
+      margin-top: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .accordion-toggle:hover {
+      text-decoration: underline;
+    }
+
+    .context-panel {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(15, 23, 42, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .context-line {
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      background-color: rgba(255, 255, 255, 0.75);
+      border: 1px solid var(--border);
+      font-size: 12px;
+    }
+
+    .context-line.current {
+      background-color: #ffffff;
+      border-color: var(--accent-border);
+    }
+
+    /* =====================================================================
+       RESULTS SCREEN
+       ===================================================================== */
+    .result-summary {
+      text-align: center;
+      padding-bottom: 8px;
+    }
+
+    .result-score-hero {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .result-sub-stats {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .result-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .result-row {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .result-status {
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .result-status.ok { color: var(--success-text); }
+    .result-status.ng { color: var(--danger-text); }
+
+    .result-btn-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 560px) {
+      .result-btn-row {
+        flex-direction: row;
+      }
+    }
+
+    .btn-outline {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--bg-subtle);
+    }
+
+    /* =====================================================================
+       TAB 2: LISTENING TRANSCRIPT VIEWER
+       ===================================================================== */
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .unit-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-chip {
+      padding: 5px 11px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border);
+      background-color: var(--bg-card);
+      color: var(--text-sub);
+      font-size: 12px;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+
+    .filter-chip:hover {
+      border-color: var(--border-strong);
+    }
+
+    .filter-chip.active {
+      border-color: var(--accent);
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .viewer-tools-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .viewer-tools-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .disp-seg {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background-color: var(--bg-subtle);
+      padding: 3px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+
+    .disp-btn {
+      padding: 6px 4px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .disp-btn.active {
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+    }
+
+    .search-box-wrap {
+      position: relative;
+    }
+
+    .search-input-sm {
+      width: 100%;
+      padding: 7px 56px 7px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-card);
+      font-size: 13px;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .search-input-sm:focus {
+      border-color: var(--accent);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .unit-section-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .unit-section-title span {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .ex-block {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .ex-block-head {
+      padding: 11px 16px;
+      background-color: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ex-block-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-sub);
+    }
+
+    .ex-practice-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .ex-practice-link:hover {
+      text-decoration: underline;
+    }
+
+    .sentence-item {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .sentence-item:last-child {
+      border-bottom: none;
+    }
+
+    .sentence-item.interactive {
+      cursor: pointer;
+    }
+
+    .sentence-item.interactive:hover {
+      background-color: var(--bg-hover);
+    }
+
+    .sentence-num {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      min-width: 28px;
+      padding-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mask-pill {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-subtle);
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    mark.hl {
+      background-color: #fef08a;
+      color: inherit;
+      padding: 0 2px;
+      border-radius: 2px;
+    }
+
+    /* =====================================================================
+       TAB 3: VARIATION GUIDE
+       ===================================================================== */
+    .guide-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .guide-card-head {
+      padding: 12px 18px;
+      background-color: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .guide-row {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .guide-row:last-child {
+      border-bottom: none;
+    }
+
+    .guide-target {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimalist Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand" onclick="switchMainTab('practice'); goHome();">
+          <span class="brand-title">英語表現ワーク</span>
+          <span class="brand-sub">Unit 1–8</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <button type="button" id="tab-btn-practice" class="nav-tab-btn active" onclick="switchMainTab('practice')">
+          演習
+        </button>
+        <button type="button" id="tab-btn-scripts" class="nav-tab-btn" onclick="switchMainTab('scripts')">
+          リスニング原文
+        </button>
+        <button type="button" id="tab-btn-guide" class="nav-tab-btn" onclick="switchMainTab('guide')">
+          対策ポイント
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area (720px Centered Column) -->
+  <main class="main-container">
+
+    <!-- =====================================================================
+         TAB 1: 演習 (PRACTICE)
+         ===================================================================== -->
+    <div id="tab-view-practice">
+
+      <!-- SETUP SCREEN -->
+      <section id="screen-setup" class="card stack-lg">
+        <!-- 1. セクション選択 -->
+        <div>
+          <div class="setup-group-header">
+            <span class="field-label">セクション</span>
+            <div class="text-links-row">
+              <button type="button" class="text-link" onclick="applySectionPreset('all')">全選択</button>
+              <button type="button" class="text-link muted" onclick="applySectionPreset('ws')">W+Sのみ</button>
+            </div>
+          </div>
+
+          <div class="section-pills-grid">
+            <button type="button" id="sec-pill-writingEx1" class="pill-toggle active" onclick="toggleSection('writingEx1')">
+              <span>Writing Ex1（語句整序）</span>
+              <span class="pill-dot">✓</span>
+            </button>
+            <button type="button" id="sec-pill-writingEx2" class="pill-toggle active" onclick="toggleSection('writingEx2')">
+              <span>Writing Ex2（記述全文）</span>
+              <span class="pill-dot">✓</span>
+            </button>
+            <button type="button" id="sec-pill-speaking" class="pill-toggle active" onclick="toggleSection('speaking')">
+              <span>Speaking（対話穴埋め）</span>
+              <span class="pill-dot">✓</span>
+            </button>
+            <button type="button" id="sec-pill-script" class="pill-toggle active" onclick="toggleSection('script')">
+              <span>リスニング文章（並べ替え）</span>
+              <span class="pill-dot">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. 出題範囲（チャプター） -->
+        <div>
+          <div class="setup-group-header">
+            <span class="field-label">出題範囲</span>
+          </div>
+
+          <div class="units-grid" id="unit-chips-container"></div>
+          <div id="unit-topic-caption" class="unit-topic-caption">全範囲（Unit 1〜8）を選択中</div>
+        </div>
+
+        <!-- 3. 出題順 & 解答方式 -->
+        <div class="grid-2-cols">
+          <div>
+            <div class="setup-group-header">
+              <span class="field-label">出題順</span>
+            </div>
+            <div class="segmented-control">
+              <button type="button" id="order-seq" class="seg-btn active" onclick="setOrder('sequential')">順番通り</button>
+              <button type="button" id="order-rand" class="seg-btn" onclick="setOrder('random')">ランダム</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="setup-group-header">
+              <span class="field-label">解答方式</span>
+            </div>
+            <div class="segmented-control">
+              <button type="button" id="setup-mode-choice" class="seg-btn active" onclick="switchInputModeGlobal('choice')">選択式</button>
+              <button type="button" id="setup-mode-typing" class="seg-btn" onclick="switchInputModeGlobal('typing')">手入力</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. オプション -->
+        <div class="stack-sm">
+          <div id="setup-typing-choices-row" class="hidden" style="display:flex; flex-direction:column; gap:10px; padding:12px 14px; border-radius:var(--radius-md); background-color:var(--bg-page); border:1px solid var(--border);">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <span style="font-size:13px; font-weight:600; color:var(--text-main);">手入力時の単語選択肢表示</span>
+              <button type="button" id="setup-typing-choices-btn" class="toggle-pill-btn on" onclick="toggleShowTypingChoices()">
+                <span class="toggle-dot"></span>
+                <span id="setup-typing-choices-label">単語選択肢表示: ON</span>
+              </button>
+            </div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; padding-top:8px; border-top:1px solid var(--border);">
+              <span style="font-size:13px; font-weight:600; color:var(--text-main);">Speaking 手入力形式</span>
+              <div class="compact-mode-switch">
+                <button type="button" id="setup-sp-manual-kb" class="compact-mode-btn active" onclick="setSpeakingManualType('keyboard')">キーボード入力</button>
+                <button type="button" id="setup-sp-manual-tiles" class="compact-mode-btn" onclick="setSpeakingManualType('tiles')">1単語並べ替え</button>
+              </div>
+            </div>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="chk-opt-speaking-alt" onchange="updateAdditionalOptions()" />
+            <span>Speaking の別表現（Ex2）も含める</span>
+          </label>
+        </div>
+
+        <!-- Validation Message -->
+        <div id="setup-error" class="warning-banner hidden">
+          出題するセクションとUnitを1つ以上選択してください。
+        </div>
+
+        <!-- Start CTA -->
+        <div>
+          <button type="button" class="btn-primary" onclick="startQuiz()">
+            <span id="start-btn-label">演習をはじめる（全128問）</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- QUIZ SCREEN -->
+      <section id="screen-quiz" class="stack-md hidden">
+        <!-- Minimalist Quiz Top Bar -->
+        <div class="quiz-topbar">
+          <button type="button" class="back-link" onclick="goHome()">← 設定に戻る</button>
+
+          <div class="quiz-progress-group">
+            <div class="thin-progress-track">
+              <div id="quiz-progress-bar" class="thin-progress-fill" style="width: 0%"></div>
+            </div>
+            <span id="quiz-progress-text" class="progress-fraction">1 / 128</span>
+          </div>
+
+          <div class="compact-mode-switch" title="解答方式の切り替え">
+            <button type="button" id="quiz-mode-choice" class="compact-mode-btn active" onclick="switchInputModeGlobal('choice')">選択式</button>
+            <button type="button" id="quiz-mode-typing" class="compact-mode-btn" onclick="switchInputModeGlobal('typing')">手入力</button>
+          </div>
+        </div>
+
+        <!-- Question Card -->
+        <div id="question-card" class="card stack-lg"></div>
+      </section>
+
+      <!-- RESULT SCREEN -->
+      <section id="screen-result" class="card stack-lg hidden">
+        <div class="result-summary">
+          <div id="res-rate" class="result-score-hero">0%</div>
+          <div id="res-sub-stats" class="result-sub-stats">0 / 0 問正解</div>
+        </div>
+
+        <div id="res-breakdown" class="result-list"></div>
+
+        <div class="result-btn-row">
+          <button type="button" id="btn-retry-mistakes" class="btn-primary hidden" onclick="retryMistakes()">
+            間違えた問題だけ再挑戦
+          </button>
+          <button type="button" class="btn-outline" onclick="startQuiz()">
+            同じ設定でもう一度
+          </button>
+          <button type="button" class="btn-outline" onclick="goHome()">
+            設定画面へ戻る
+          </button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =====================================================================
+         TAB 2: リスニング原文 (LISTENING TRANSCRIPT VIEWER)
+         ===================================================================== -->
+    <div id="tab-view-scripts" class="stack-lg hidden">
+      <div class="stack-sm">
+        <div class="toolbar-row">
+          <div id="script-unit-filters" class="unit-filter-bar"></div>
+          <span id="script-match-count" style="font-size:12px; font-weight:600; color:var(--text-muted);">93文</span>
+        </div>
+
+        <div class="viewer-tools-grid">
+          <div class="disp-seg">
+            <button type="button" id="disp-mode-both" class="disp-btn active" onclick="setScriptDisplayMode('both')">すべて表示</button>
+            <button type="button" id="disp-mode-hide-jp" class="disp-btn" onclick="setScriptDisplayMode('hide-jp')">和訳を隠す</button>
+            <button type="button" id="disp-mode-hide-en" class="disp-btn" onclick="setScriptDisplayMode('hide-en')">英文を隠す</button>
+          </div>
+
+          <div class="search-box-wrap">
+            <input type="text" id="script-search-input" class="search-input-sm"
+              oninput="handleScriptSearch(this.value)"
+              placeholder="キーワード検索（英語・日本語）" />
+            <button type="button" id="script-search-clear" class="search-clear hidden" onclick="clearScriptSearch()">クリア</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="scripts-list-container" class="stack-lg"></div>
+    </div>
+
+    <!-- =====================================================================
+         TAB 3: 対策ポイント (VARIATION GUIDE)
+         ===================================================================== -->
+    <div id="tab-view-guide" class="stack-md hidden">
+      <p style="font-size:13px; color:var(--text-muted);">
+        骨組み（文法・語順）はそのままに、テスト本番で名詞・動詞・主語・時間などが入れ替えられやすい箇所のまとめです。
+      </p>
+      <div id="variation-guide-container" class="stack-md"></div>
+    </div>
+
+  </main>
+
+  <script>
+    // =========================================================================
+    // 1. UNITS METADATA (Units 1 to 8)
+    // =========================================================================
+    const UNITS_META = [
+      { id: 1, label: "Unit 1", topic: "自己紹介" },
+      { id: 2, label: "Unit 2", topic: "趣味 / 出会い" },
+      { id: 3, label: "Unit 3", topic: "食べ物 / 見舞い" },
+      { id: 4, label: "Unit 4", topic: "スポーツ / 約束" },
+      { id: 5, label: "Unit 5", topic: "文化 / ほめ言葉・感謝" },
+      { id: 6, label: "Unit 6", topic: "交通・乗り物 / あいづち" },
+      { id: 7, label: "Unit 7", topic: "旅行・ホテル・シャトルバス（リスニングのみ）" },
+      { id: 8, label: "Unit 8", topic: "社会問題 / 注意・許可" }
+    ];
+
+    // =========================================================================
+    // 2. DATASET A: WRITING & SPEAKING PROBLEMS (EXACT DATA PRESERVED)
+    // =========================================================================
+    const WS_PROBLEMS = [
+      // ==================== UNIT 1 ====================
+      {
+        id: "u1-w1-1", unit: 1, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "自己紹介",
+        ja: "私の友人の中にはフランス語を話す人もいます。",
+        prefix: "Some of my",
+        suffix: ".",
+        words: ["friends", "speak", "French"],
+        fullText: "Some of my friends speak French."
+      },
+      {
+        id: "u1-w1-2", unit: 1, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "自己紹介",
+        ja: "私の三人の子どもたちは生徒です。",
+        prefix: "My three",
+        suffix: ".",
+        words: ["children", "are", "students"],
+        fullText: "My three children are students."
+      },
+      {
+        id: "u1-w1-3", unit: 1, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "自己紹介",
+        ja: "私は学校で英語を学んでいます。",
+        prefix: "I study",
+        suffix: ".",
+        words: ["English", "at", "school"],
+        fullText: "I study English at school."
+      },
+      {
+        id: "u1-w2-1", unit: 1, section: "writing", type: "translate",
+        title: "Writing Ex2（記述全文）",
+        theme: "自己紹介",
+        ja: "私は東京に住んでいます。",
+        answer: "I live in Tokyo."
+      },
+      {
+        id: "u1-s1", unit: 1, section: "speaking", type: "speaking",
+        title: "Speaking（対話穴埋め）",
+        theme: "「自己紹介」の表現",
+        lines: [
+          { speaker: "A", text: "Hi. I'm Christine. Please call me Chris. Nice to meet you." },
+          { speaker: "B", text: "Hi, Chris. I'm Sophia. Nice to meet you, too. What do you do?" },
+          {
+            speaker: "A", blankIndex: 1, prefix: "", suffix: "",
+            jaHint: "私は学生です。 / システムエンジニアです。 / 大学で教えています。",
+            choices: [
+              { text: "I'm a student.", isMain: true },
+              { text: "I'm a systems engineer.", isMain: false },
+              { text: "I teach at college.", isMain: false }
+            ]
+          },
+          { speaker: "B", text: "How nice! Where do you live?" },
+          {
+            speaker: "A", blankIndex: 2, prefix: "", suffix: " How about you?",
+            jaHint: "学校の寮に住んでいます。 / ブルックリンに住んでいます。 / この近くです。",
+            choices: [
+              { text: "I live in my school dormitory.", isMain: true },
+              { text: "I live in Brooklyn.", isMain: false },
+              { text: "Near here.", isMain: false }
+            ]
+          }
+        ]
+      },
+
+      // ==================== UNIT 2 ====================
+      {
+        id: "u2-w1-1", unit: 2, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "趣味 / 出会い",
+        ja: "私は時間がある時、映画を観ます。",
+        prefix: "I",
+        suffix: "my free time.",
+        words: ["watch", "movies", "in"],
+        fullText: "I watch movies in my free time."
+      },
+      {
+        id: "u2-w1-2", unit: 2, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "趣味 / 出会い",
+        ja: "私の母は、ガーデニングに夢中です。",
+        prefix: "My mother",
+        suffix: ".",
+        words: ["is", "into", "gardening"],
+        fullText: "My mother is into gardening."
+      },
+      {
+        id: "u2-w1-3", unit: 2, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "趣味 / 出会い",
+        ja: "あなたの趣味は何ですか。",
+        prefix: "What",
+        suffix: "?",
+        words: ["are", "your", "hobbies"],
+        fullText: "What are your hobbies?"
+      },
+      {
+        id: "u2-w2-1", unit: 2, section: "writing", type: "translate",
+        title: "Writing Ex2（記述全文）",
+        theme: "趣味 / 出会い",
+        ja: "私は、ジョギングをするとさわやかな気分になります。（さわやかな気分になる：feel refreshed）",
+        answer: "Jogging makes me feel refreshed."
+      },
+      {
+        id: "u2-s1", unit: 2, section: "speaking", type: "speaking",
+        title: "Speaking（対話穴埋め）",
+        theme: "「出会い」の表現",
+        lines: [
+          { speaker: "A", text: "Hi, Noa. How are you?" },
+          {
+            speaker: "B", blankIndex: 1, prefix: "", suffix: " Great to see you.",
+            jaHint: "元気です。 / かなり良いです。 / まあまあです。",
+            choices: [
+              { text: "I'm good.", isMain: true },
+              { text: "Pretty good.", isMain: false },
+              { text: "Not too bad.", isMain: false }
+            ]
+          },
+          { speaker: "A", text: "Thanks. Great to see you, too. Long time no see." },
+          {
+            speaker: "B", blankIndex: 2, prefix: "Yes, ", suffix: "",
+            jaHint: "しばらくぶりですね。 / 本当にそうですね。 / ずっと忙しかったです。",
+            choices: [
+              { text: "it's been a while.", isMain: true },
+              { text: "indeed.", isMain: false },
+              { text: "I've been busy.", isMain: false }
+            ]
+          }
+        ]
+      },
+
+      // ==================== UNIT 3 ====================
+      {
+        id: "u3-w1-1", unit: 3, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "食べ物 / 見舞い",
+        ja: "ふだんは、朝7時に朝食を食べます。",
+        prefix: "I usually",
+        suffix: "seven in the morning.",
+        words: ["have", "breakfast", "at"],
+        fullText: "I usually have breakfast at seven in the morning."
+      },
+      {
+        id: "u3-w1-2", unit: 3, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "食べ物 / 見舞い",
+        ja: "今夜、私たちは外食するつもりです。",
+        prefix: "We are",
+        suffix: "out tonight.",
+        words: ["going", "to", "eat"],
+        fullText: "We are going to eat out tonight."
+      },
+      {
+        id: "u3-w1-3", unit: 3, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "食べ物 / 見舞い",
+        ja: "このカレーは辛かったですか。",
+        prefix: "",
+        suffix: "hot?",
+        words: ["Was", "this", "curry"],
+        fullText: "Was this curry hot?"
+      },
+      {
+        id: "u3-w2-1", unit: 3, section: "writing", type: "translate",
+        title: "Writing Ex2（記述全文）",
+        theme: "食べ物 / 見舞い",
+        ja: "今、韓国レストランは人気があります。",
+        answer: "Korean restaurants are popular now."
+      },
+      {
+        id: "u3-s1", unit: 3, section: "speaking", type: "speaking",
+        title: "Speaking（対話穴埋め）",
+        theme: "「見舞い」の表現",
+        lines: [
+          { speaker: "A", text: "Hi, Mary. How are you feeling?" },
+          {
+            speaker: "B", blankIndex: 1, prefix: "I have ", suffix: "",
+            jaHint: "のどの痛み / 風邪 / 咳 / 高熱",
+            choices: [
+              { text: "a sore throat.", isMain: true },
+              { text: "a cold.", isMain: false },
+              { text: "a cough.", isMain: false },
+              { text: "a high fever.", isMain: false }
+            ]
+          },
+          {
+            speaker: "A", blankIndex: 2, prefix: "Oh, I'm sorry to hear that. ", suffix: "",
+            jaHint: "早く良くなるといいですね。 / 無理しないでね。 / お大事にしてください。",
+            choices: [
+              { text: "I hope you'll feel better soon.", isMain: true },
+              { text: "Don't work hard.", isMain: false },
+              { text: "Please take care of yourself.", isMain: false }
+            ]
+          },
+          { speaker: "B", text: "Thank you for your kindness." }
+        ]
+      },
+
+      // ==================== UNIT 4 ====================
+      {
+        id: "u4-w1-1", unit: 4, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "スポーツ / 約束",
+        ja: "このチームは強い。",
+        prefix: "This",
+        suffix: ".",
+        words: ["team", "is", "strong"],
+        fullText: "This team is strong."
+      },
+      {
+        id: "u4-w1-2", unit: 4, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "スポーツ / 約束",
+        ja: "私たちのチームは試合に勝っています。",
+        prefix: "Our team",
+        suffix: ".",
+        words: ["is", "winning", "the", "match"],
+        fullText: "Our team is winning the match."
+      },
+      {
+        id: "u4-w1-3", unit: 4, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "スポーツ / 約束",
+        ja: "学校の陸上部は決勝戦に向けて準備しています。",
+        prefix: "Our school's track and field team",
+        suffix: "the championships.",
+        words: ["is", "preparing", "for"],
+        fullText: "Our school's track and field team is preparing for the championships."
+      },
+      {
+        id: "u4-w2-1", unit: 4, section: "writing", type: "translate",
+        title: "Writing Ex2（記述全文）",
+        theme: "スポーツ / 約束",
+        ja: "彼女のコーチは彼女にサーブの練習をするように言いました。（サーブの練習をする：practice services）",
+        answer: "Her coach told her to practice services."
+      },
+      {
+        id: "u4-s1", unit: 4, section: "speaking", type: "speaking",
+        title: "Speaking（対話穴埋め）",
+        theme: "「約束」の表現",
+        lines: [
+          {
+            speaker: "A", blankIndex: 1, prefix: "Do you want to ", suffix: " ?",
+            jaHint: "ゴルフをする / 水泳に行く / スキーに行く",
+            choices: [
+              { text: "play golf", isMain: true },
+              { text: "go swimming", isMain: false },
+              { text: "go skiing", isMain: false }
+            ]
+          },
+          { speaker: "B", text: "Sure. When is it best for you?" },
+          {
+            speaker: "A", blankIndex: 2, prefix: "How about ", suffix: " ?",
+            jaHint: "月曜日の朝 / 明日 / 今日の午後",
+            choices: [
+              { text: "Monday morning", isMain: true },
+              { text: "tomorrow", isMain: false },
+              { text: "this afternoon", isMain: false }
+            ]
+          },
+          { speaker: "B", text: "Sounds good to me!" }
+        ]
+      },
+
+      // ==================== UNIT 5 ====================
+      {
+        id: "u5-w1-1", unit: 5, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "文化 / ほめ言葉・感謝",
+        ja: "トムは歌舞伎を見たことがありません。",
+        prefix: "Tom",
+        suffix: "a kabuki play in Japan.",
+        words: ["has", "never", "seen"],
+        fullText: "Tom has never seen a kabuki play in Japan."
+      },
+      {
+        id: "u5-w1-2", unit: 5, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "文化 / ほめ言葉・感謝",
+        ja: "ともこは学園祭で2日間ずっと忙しい。",
+        prefix: "Tomoko",
+        suffix: "with her school festival for two days.",
+        words: ["has", "been", "busy"],
+        fullText: "Tomoko has been busy with her school festival for two days."
+      },
+      {
+        id: "u5-w1-3", unit: 5, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "文化 / ほめ言葉・感謝",
+        ja: "お正月の飾りを飾るために玄関を掃除したところです。",
+        prefix: "We",
+        suffix: "the entrance to put up New Year's decorations.",
+        words: ["have", "just", "cleaned"],
+        fullText: "We have just cleaned the entrance to put up New Year's decorations."
+      },
+      {
+        id: "u5-w2-1", unit: 5, section: "writing", type: "translate",
+        title: "Writing Ex2（記述全文）",
+        theme: "文化 / ほめ言葉・感謝",
+        ja: "彼女はイギリスの歴史についてたくさん学びました。",
+        answer: "She learned a lot about British history."
+      },
+      {
+        id: "u5-s1", unit: 5, section: "speaking", type: "speaking",
+        title: "Speaking（対話穴埋め）",
+        theme: "「ほめ言葉・感謝」の表現",
+        lines: [
+          { speaker: "A", text: "You look beautiful in that pretty dress." },
+          {
+            speaker: "B", blankIndex: 1, prefix: "Thank you. ", suffix: " I just bought this dress from the shop you had told me about.",
+            jaHint: "そう言っていただけてうれしいです。 / 親切にそう言ってくださりありがとうございます。 / そう思っていただけてうれしいです。",
+            choices: [
+              { text: "That is nice of you to say so.", isMain: true },
+              { text: "You are kind to say so.", isMain: false },
+              { text: "I am glad you think so.", isMain: false }
+            ]
+          },
+          { speaker: "A", text: "It's a great shop, isn't it?" },
+          {
+            speaker: "B", blankIndex: 2, prefix: "Yes, sure. It's ", suffix: "",
+            jaHint: "素敵です。 / 素晴らしいです。 / 最高です。 / 見事です。",
+            choices: [
+              { text: "lovely.", isMain: true },
+              { text: "excellent.", isMain: false },
+              { text: "wonderful.", isMain: false },
+              { text: "superb.", isMain: false }
+            ]
+          }
+        ]
+      },
+
+      // ==================== UNIT 6 ====================
+      {
+        id: "u6-w1-1", unit: 6, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "交通・乗り物 / あいづち",
+        ja: "空港に着くのにどれくらいかかるでしょうか。",
+        prefix: "How long",
+        suffix: "to get to the airport?",
+        words: ["will", "it", "take"],
+        fullText: "How long will it take to get to the airport?"
+      },
+      {
+        id: "u6-w1-2", unit: 6, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "交通・乗り物 / あいづち",
+        ja: "どこで電車を乗り換えればいいですか。",
+        prefix: "Where",
+        suffix: "trains?",
+        words: ["should", "I", "change"],
+        fullText: "Where should I change trains?"
+      },
+      {
+        id: "u6-w1-3", unit: 6, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "交通・乗り物 / あいづち",
+        ja: "乗車券はどこで買えますか。",
+        prefix: "Where",
+        suffix: "a ticket?",
+        words: ["can", "I", "buy"],
+        fullText: "Where can I buy a ticket?"
+      },
+      {
+        id: "u6-w2-1", unit: 6, section: "writing", type: "translate",
+        title: "Writing Ex2（記述全文）",
+        theme: "交通・乗り物 / あいづち",
+        ja: "あなたはその座席にいくら支払えますか。",
+        answer: "How much can you pay for the seat?"
+      },
+      {
+        id: "u6-s1", unit: 6, section: "speaking", type: "speaking",
+        title: "Speaking（対話穴埋め）",
+        theme: "「あいづち」の表現",
+        lines: [
+          {
+            speaker: "A", blankIndex: 1, prefix: "Hi, Dad. After graduation, I'm ", suffix: " in England.",
+            jaHint: "サッカー選手になるつもり / 生物学を勉強するつもり / 就職する予定",
+            choices: [
+              { text: "going to be a football player", isMain: true },
+              { text: "going to study biology", isMain: false },
+              { text: "planning to get a job", isMain: false }
+            ]
+          },
+          { speaker: "B", text: "I see." },
+          { speaker: "A", text: "So, I want to study abroad this summer to upgrade my English skills." },
+          {
+            speaker: "B", blankIndex: 2, prefix: "Oh, ", suffix: " ?",
+            jaHint: "本当ですか / そうなの / 本当に / マジで",
+            choices: [
+              { text: "are you sure", isMain: true },
+              { text: "do you", isMain: false },
+              { text: "really", isMain: false },
+              { text: "seriously", isMain: false }
+            ]
+          }
+        ]
+      },
+
+      // ==================== UNIT 8 ====================
+      {
+        id: "u8-w1-1", unit: 8, section: "writing", type: "scramble",
+        title: "Writing Ex1-1（語句整序）",
+        theme: "社会問題 / 注意・許可",
+        ja: "労働不足問題について考えることは大事です。",
+        prefix: "",
+        suffix: "shortage issues is important.",
+        words: ["Thinking", "about", "labor"],
+        fullText: "Thinking about labor shortage issues is important."
+      },
+      {
+        id: "u8-w1-2", unit: 8, section: "writing", type: "scramble",
+        title: "Writing Ex1-2（語句整序）",
+        theme: "社会問題 / 注意・許可",
+        ja: "私たちは介護問題を解決することをあきらめてはいけません。",
+        prefix: "We shouldn't",
+        suffix: "nursing care issues.",
+        words: ["give", "up", "solving"],
+        fullText: "We shouldn't give up solving nursing care issues."
+      },
+      {
+        id: "u8-w1-3", unit: 8, section: "writing", type: "scramble",
+        title: "Writing Ex1-3（語句整序）",
+        theme: "社会問題 / 注意・許可",
+        ja: "私は幼少の頃、町の清掃に参加したことを覚えています。",
+        prefix: "I remember",
+        suffix: "cleaning when I was little.",
+        words: ["joining", "the", "town"],
+        fullText: "I remember joining the town cleaning when I was little."
+      },
+      {
+        id: "u8-w2-1", unit: 8, section: "writing", type: "translate",
+        title: "Writing Ex2（記述全文）",
+        theme: "社会問題 / 注意・許可",
+        ja: "人材不足は日本で最も困難な問題です。（人材不足：shortage of human resources）",
+        answer: "Shortage of human resources is the most difficult issue in Japan."
+      },
+      {
+        id: "u8-s1", unit: 8, section: "speaking", type: "speaking",
+        title: "Speaking（対話穴埋め）",
+        theme: "「注意・許可」の表現",
+        lines: [
+          { speaker: "A", text: "Mom, may I go shopping with my friend?" },
+          {
+            speaker: "B", blankIndex: 1, prefix: "", suffix: " Who are you going with?",
+            jaHint: "もちろんいいですよ。 / もちろんです。 / はい、いいですよ。",
+            choices: [
+              { text: "Certainly.", isMain: true },
+              { text: "Of course.", isMain: false },
+              { text: "Yes, you may.", isMain: false }
+            ]
+          },
+          { speaker: "A", text: "With my classmate, Lucy." },
+          {
+            speaker: "B", blankIndex: 2, prefix: "OK. ", suffix: " Don't spend too much money.",
+            jaHint: "心に留めておきなさい。 / 気をつけなさい。 / 用心しなさい。",
+            choices: [
+              { text: "Keep in mind.", isMain: true },
+              { text: "Be careful.", isMain: false },
+              { text: "Be cautious.", isMain: false }
+            ]
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 3. DATASET B: COMPLETE 24 LISTENING TRANSCRIPTS (93 SENTENCES, EXACT DATA)
+    // =========================================================================
+    const LISTENING_EXERCISES = [
+      // ==================== UNIT 1 (File 03, 04, 05) ====================
+      {
+        exId: "u1-ex1", unit: 1, exerciseLabel: "Ex1（写真描写）", fileRef: "File 03",
+        sentences: [
+          { label: "1-A", en: "There are two people at the party.", jp: "パーティーには2人の人がいます。" },
+          { label: "1-B", en: "A man is talking with a woman.", jp: "男性が女性と話しています。" },
+          { label: "1-C", en: "Two men are shaking hands.", jp: "2人の男性が握手をしています。" },
+          { label: "2-A", en: "A woman is giving a speech in the class.", jp: "女性がクラスでスピーチをしています。" },
+          { label: "2-B", en: "A man is introducing a new student.", jp: "男性が新しい生徒を紹介しています。" },
+          { label: "2-C", en: "Some people are writing on the blackboard.", jp: "何人かの人が黒板に字を書いています。" }
+        ]
+      },
+      {
+        exId: "u1-ex2", unit: 1, exerciseLabel: "Ex2（応答文 Q&A）", fileRef: "File 04",
+        sentences: [
+          { label: "1", en: "Where are you from?", jp: "出身はどこですか。" },
+          { label: "2", en: "What do you do?", jp: "お仕事は何をしていますか。" }
+        ]
+      },
+      {
+        exId: "u1-ex3", unit: 1, exerciseLabel: "Ex3（会話文）", fileRef: "File 05",
+        sentences: [
+          { label: "1", en: "Hello. I'm Dorothy Smith from Temp Corporation.", jp: "こんにちは。テンプ社のドロシー・スミスです。" },
+          { label: "2", en: "What can I do for you?", jp: "どのようなご用件でしょうか。" },
+          { label: "3", en: "Hi. My name is David Dryden.", jp: "こんにちは。私の名前はデイビッド・ドライデンです。" },
+          { label: "4", en: "I'm looking for a job.", jp: "仕事を探しています。" },
+          { label: "5", en: "I have worked as an engineer before.", jp: "以前エンジニアとして働いたことがあります。" },
+          { label: "6", en: "Let me ask some questions about your career.", jp: "あなたの経歴についていくつか質問させてください。" }
+        ]
+      },
+
+      // ==================== UNIT 2 (File 09, 10, 11) ====================
+      {
+        exId: "u2-ex1", unit: 2, exerciseLabel: "Ex1（写真描写）", fileRef: "File 09",
+        sentences: [
+          { label: "1-A", en: "People are waiting in line.", jp: "人々が一列に並んでいます。" },
+          { label: "1-B", en: "Some people are buying food.", jp: "食べ物を買っている人もいます。" },
+          { label: "1-C", en: "Some tickets are sold out.", jp: "一部のチケットは売り切れています。" },
+          { label: "2-A", en: "The airport is crowded.", jp: "空港は混雑しています。" },
+          { label: "2-B", en: "People are on the airplane.", jp: "人々は飛行機に乗っています。" },
+          { label: "2-C", en: "Some people are reading.", jp: "読書をしている人もいます。" }
+        ]
+      },
+      {
+        exId: "u2-ex2", unit: 2, exerciseLabel: "Ex2（応答文 Q&A）", fileRef: "File 10",
+        sentences: [
+          { label: "1", en: "What do you do in your free time?", jp: "暇なときは何をしていますか。" },
+          { label: "2", en: "Where do you want to go for vacation?", jp: "休暇にはどこに行きたいですか。" }
+        ]
+      },
+      {
+        exId: "u2-ex3", unit: 2, exerciseLabel: "Ex3（会話文）", fileRef: "File 11",
+        sentences: [
+          { label: "1", en: "Hi, may I help you?", jp: "いらっしゃいませ、ご用件は何でしょうか。" },
+          { label: "2", en: "Yes, I'd like to get two adult tickets, please.", jp: "はい、大人用のチケットを2枚お願いします。" },
+          { label: "3", en: "Sure. Which would you like?", jp: "かしこまりました。どちらがよろしいですか。" },
+          { label: "4", en: "The 3 o'clock movie, please.", jp: "3時の映画をお願いします。" }
+        ]
+      },
+
+      // ==================== UNIT 3 (File 15, 16, 17) ====================
+      {
+        exId: "u3-ex1", unit: 3, exerciseLabel: "Ex1（写真描写）", fileRef: "File 15",
+        sentences: [
+          { label: "1-A", en: "There are some bottles on the counter.", jp: "カウンターの上にボトルがいくつかあります。" },
+          { label: "1-B", en: "There are some fruits in the basket.", jp: "かごの中に果物がいくつか入っています。" },
+          { label: "1-C", en: "There is a cup of tea on the tray.", jp: "トレイの上に1杯のお茶があります。" },
+          { label: "2-A", en: "The man is cooking dinner.", jp: "その男性は夕食を作っています。" },
+          { label: "2-B", en: "The man is holding up a glass.", jp: "その男性はグラスを掲げています。" },
+          { label: "2-C", en: "The man is peeling a banana.", jp: "その男性はバナナの皮をむいています。" }
+        ]
+      },
+      {
+        exId: "u3-ex2", unit: 3, exerciseLabel: "Ex2（応答文 Q&A）", fileRef: "File 16",
+        sentences: [
+          { label: "1", en: "Would you like some water?", jp: "お水はいかがですか。" },
+          { label: "2", en: "I'm sorry, I overboiled the noodles.", jp: "すみません、麺をゆですぎてしまいました。" }
+        ]
+      },
+      {
+        exId: "u3-ex3", unit: 3, exerciseLabel: "Ex3（会話文）", fileRef: "File 17",
+        sentences: [
+          { label: "1", en: "Patrick, I baked some potatoes this morning.", jp: "パトリック、今朝じゃがいもを焼いたの。" },
+          { label: "2", en: "Wow. May I try one?", jp: "わあ。1つ食べてみてもいい？" },
+          { label: "3", en: "Sure. How does it taste?", jp: "もちろん。味はどう？" },
+          { label: "4", en: "Oh, it's wonderful.", jp: "おお、すごくおいしいよ。" }
+        ]
+      },
+
+      // ==================== UNIT 4 (File 21, 22, 23) ====================
+      {
+        exId: "u4-ex1", unit: 4, exerciseLabel: "Ex1（写真描写）", fileRef: "File 21",
+        sentences: [
+          { label: "1-A", en: "Three students are practicing basketball.", jp: "3人の生徒がバスケットボールを練習しています。" },
+          { label: "1-B", en: "Two girls are practicing lacrosse.", jp: "2人の女の子がラクロスの練習をしています。" },
+          { label: "1-C", en: "Three girls are practicing volleyball.", jp: "3人の女の子がバレーボールの練習をしています。" },
+          { label: "2-A", en: "Two boys are playing on the table.", jp: "2人の男の子がテーブルの上で遊んでいます。" },
+          { label: "2-B", en: "A boy is playing tennis.", jp: "1人の男の子がテニスをしています。" },
+          { label: "2-C", en: "The boys are playing table tennis.", jp: "その男の子たちは卓球をしています。" }
+        ]
+      },
+      {
+        exId: "u4-ex2", unit: 4, exerciseLabel: "Ex2（応答文 Q&A）", fileRef: "File 22",
+        sentences: [
+          { label: "1", en: "Where are you playing American football?", jp: "どこでアメリカンフットボールをしているのですか。" },
+          { label: "2", en: "Isn't the gym open 24 hours a day?", jp: "そのジムは24時間営業ではないのですか。" }
+        ]
+      },
+      {
+        exId: "u4-ex3", unit: 4, exerciseLabel: "Ex3（会話文）", fileRef: "File 23",
+        sentences: [
+          { label: "1", en: "Look, I've got two tickets for a baseball game.", jp: "見て、野球の試合のチケットを2枚手に入れたんだ。" },
+          { label: "2", en: "Wow, great. When is the game?", jp: "わあ、すごいね。試合はいつ？" },
+          { label: "3", en: "It's this Saturday at 1 p.m.", jp: "今週の土曜日の午後1時だよ。" },
+          { label: "4", en: "Oh, no. I have to go to my cousin's wedding.", jp: "ああ、だめだ。いとこの結婚式に行かなきゃいけないんだ。" }
+        ]
+      },
+
+      // ==================== UNIT 5 (File 27, 28, 29) ====================
+      {
+        exId: "u5-ex1", unit: 5, exerciseLabel: "Ex1（写真描写）", fileRef: "File 27",
+        sentences: [
+          { label: "1-A", en: "Several people are riding a train.", jp: "数人の人が電車に乗っています。" },
+          { label: "1-B", en: "People are throwing something from above.", jp: "人々が上から何かを投げています。" },
+          { label: "1-C", en: "All these people are swimming.", jp: "これらの人々は全員泳いでいます。" },
+          { label: "2-A", en: "One person is holding an umbrella.", jp: "1人の人が傘をさしています。" },
+          { label: "2-B", en: "Both people are wearing T-shirts.", jp: "2人ともTシャツを着ています。" },
+          { label: "2-C", en: "Many people are posing for a photograph.", jp: "多くの人が写真のためにポーズをとっています。" }
+        ]
+      },
+      {
+        exId: "u5-ex2", unit: 5, exerciseLabel: "Ex2（応答文 Q&A）", fileRef: "File 28",
+        sentences: [
+          { label: "1", en: "Which country is famous for manga and anime?", jp: "マンガとアニメで有名な国はどこですか。" },
+          { label: "2", en: "Have you traveled abroad?", jp: "海外旅行をしたことがありますか。" }
+        ]
+      },
+      {
+        exId: "u5-ex3", unit: 5, exerciseLabel: "Ex3（モノローグ）", fileRef: "File 29",
+        sentences: [
+          { label: "1", en: "Attention please. I'm Aiko.", jp: "ご注目ください。私はアイコです。" },
+          { label: "2", en: "I'll introduce my friend Jack.", jp: "友人のジャックを紹介します。" },
+          { label: "3", en: "He is from Liverpool.", jp: "彼はリバプール出身です。" },
+          { label: "4", en: "He is studying Japanese.", jp: "彼は日本語を勉強しています。" },
+          { label: "5", en: "He finds Japanese very difficult, especially kanji.", jp: "彼は日本語、特に漢字がとても難しいと感じています。" },
+          { label: "6", en: "I teach him Japanese and help him with his homework.", jp: "私は彼に日本語を教え、宿題を手伝っています。" },
+          { label: "7", en: "He helps me with English grammar because it is very difficult.", jp: "英文法はとても難しいので、彼が私を手伝ってくれます。" }
+        ]
+      },
+
+      // ==================== UNIT 6 (File 33, 34, 35) ====================
+      {
+        exId: "u6-ex1", unit: 6, exerciseLabel: "Ex1（写真描写）", fileRef: "File 33",
+        sentences: [
+          { label: "1-A", en: "The man is boarding the ship.", jp: "その男性は船に乗り込んでいます。" },
+          { label: "1-B", en: "The man is holding up a magazine.", jp: "その男性は雑誌を掲げています。" },
+          { label: "1-C", en: "The man is rowing a boat.", jp: "その男性はボートを漕いでいます。" },
+          { label: "2-A", en: "The woman is looking for a seat.", jp: "その女性は座席を探しています。" },
+          { label: "2-B", en: "The woman is reading a book on the train.", jp: "その女性は電車の中で本を読んでいます。" },
+          { label: "2-C", en: "The woman is waiting for a bus.", jp: "その女性はバスを待っています。" }
+        ]
+      },
+      {
+        exId: "u6-ex2", unit: 6, exerciseLabel: "Ex2（応答文 Q&A）", fileRef: "File 34",
+        sentences: [
+          { label: "1", en: "Hello. About how much is it from here to downtown?", jp: "こんにちは。ここからダウンタウンまでだいたいいくらですか。" },
+          { label: "2", en: "Uh, sorry, where's my seat?", jp: "あの、すみません、私の席はどこですか。" }
+        ]
+      },
+      {
+        exId: "u6-ex3", unit: 6, exerciseLabel: "Ex3（会話文）", fileRef: "File 35",
+        sentences: [
+          { label: "1", en: "Excuse me, do you need a hand?", jp: "すみません、お手伝いしましょうか。" },
+          { label: "2", en: "Yeah, thanks. Which train should I take to get to Kent Ridge Station?", jp: "ええ、ありがとう。ケントリッジ駅に行くにはどの電車に乗ればいいですか。" },
+          { label: "3", en: "You can take the next train on track number three.", jp: "3番線の次の電車に乗ればいいですよ。" },
+          { label: "4", en: "It takes about 15 minutes from here.", jp: "ここから約15分かかります。" },
+          { label: "5", en: "I see. Thanks a lot.", jp: "わかりました。どうもありがとうございます。" }
+        ]
+      },
+
+      // ==================== UNIT 7 (File 39, 40, 41) ====================
+      {
+        exId: "u7-ex1", unit: 7, exerciseLabel: "Ex1（写真描写）", fileRef: "File 39",
+        sentences: [
+          { label: "1-A", en: "The woman is taking a picture.", jp: "その女性は写真を撮っています。" },
+          { label: "1-B", en: "They are facing each other.", jp: "彼らは向かい合っています。" },
+          { label: "1-C", en: "There is a mountain behind the couple.", jp: "そのカップルの後ろに山があります。" },
+          { label: "2-A", en: "Three people are standing next to each other.", jp: "3人の人が隣り合って立っています。" },
+          { label: "2-B", en: "The boy is pushing a cart.", jp: "その男の子はカートを押しています。" },
+          { label: "2-C", en: "The man and the woman are working out at the gym.", jp: "その男性と女性はジムで運動しています。" }
+        ]
+      },
+      {
+        exId: "u7-ex2", unit: 7, exerciseLabel: "Ex2（応答文 Q&A）", fileRef: "File 40",
+        sentences: [
+          { label: "1", en: "Would you like to take a tour to the lake?", jp: "湖へのツアーに参加しませんか。" },
+          { label: "2", en: "Have you made a booking for the hotel?", jp: "ホテルの予約はしましたか。" }
+        ]
+      },
+      {
+        exId: "u7-ex3", unit: 7, exerciseLabel: "Ex3（会話文）", fileRef: "File 41",
+        sentences: [
+          { label: "1", en: "Do you want to take a taxi to the airport or wait for the next airport shuttle?", jp: "空港までタクシーで行きますか、それとも次の空港シャトルバスを待ちますか。" },
+          { label: "2", en: "Which is cheaper?", jp: "どちらが安いですか。" },
+          { label: "3", en: "The airport shuttle is cheaper, but with a big suitcase, a taxi is more convenient.", jp: "空港シャトルバスの方が安いですが、大きなスーツケースがあるならタクシーの方が便利です。" }
+        ]
+      },
+
+      // ==================== UNIT 8 (File 45, 46, 47) ====================
+      {
+        exId: "u8-ex1", unit: 8, exerciseLabel: "Ex1（写真描写）", fileRef: "File 45",
+        sentences: [
+          { label: "1-A", en: "He's littering in the street.", jp: "彼は通りにゴミをポイ捨てしています。" },
+          { label: "1-B", en: "He's throwing the trash in the trash can.", jp: "彼はゴミ箱にゴミを捨てています。" },
+          { label: "1-C", en: "He's picking up the trash on the street.", jp: "彼は通りのゴミを拾っています。" },
+          { label: "2-A", en: "Some bicycles are parked in the parking lot.", jp: "駐車場に自転車が何台か停められています。" },
+          { label: "2-B", en: "Some bicycles are parked illegally.", jp: "自転車が何台か違法駐車されています。" },
+          { label: "2-C", en: "Some bicycles are parked in the parking area for bicycles.", jp: "自転車置き場に自転車が何台か停められています。" }
+        ]
+      },
+      {
+        exId: "u8-ex2", unit: 8, exerciseLabel: "Ex2（応答文 Q&A）", fileRef: "File 46",
+        sentences: [
+          { label: "1", en: "Please turn off the light when you leave the room.", jp: "部屋を出るときは電気を消してください。" },
+          { label: "2", en: "Was the street crowded as usual?", jp: "通りはいつも通り混雑していましたか。" }
+        ]
+      },
+      {
+        exId: "u8-ex3", unit: 8, exerciseLabel: "Ex3（会話文）", fileRef: "File 47",
+        sentences: [
+          { label: "1", en: "Please take this seat.", jp: "どうぞこの席にお座りください。" },
+          { label: "2", en: "Oh, thank you so much.", jp: "ああ、どうもありがとうございます。" },
+          { label: "3", en: "You're welcome.", jp: "どういたしまして。" },
+          { label: "4", en: "I really appreciate it.", jp: "本当に感謝します。" },
+          { label: "5", en: "It was hard for me to stand in the bus.", jp: "バスの中で立っているのがつらかったのです。" }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. VARIATION GUIDE DATA (対策ポイント)
+    // =========================================================================
+    const VARIATION_GUIDE = [
+      {
+        unit: "Unit 1 — 自己紹介",
+        items: [
+          { target: "Writing Ex1-1", orig: "friends / French", change: "classmates, coworkers / Spanish, Chinese" },
+          { target: "Writing Ex1-2", orig: "three children / students", change: "two brothers / teachers, college students" },
+          { target: "Writing Ex1-3", orig: "English / at school", change: "history, math / at home, at the library" },
+          { target: "Writing Ex2", orig: "I / Tokyo", change: "My aunt lives in Osaka. / We live in Kyoto." },
+          { target: "Speaking Ex2", orig: "職業・居住地の入れ替え", change: "I'm a systems engineer. / I teach at college. / I live in Brooklyn. / Near here." }
+        ]
+      },
+      {
+        unit: "Unit 2 — 趣味 / 出会い",
+        items: [
+          { target: "Writing Ex1-1", orig: "watch movies", change: "read books, listen to music" },
+          { target: "Writing Ex1-2", orig: "mother / gardening", change: "father / cooking, fishing" },
+          { target: "Writing Ex1-3", orig: "are your hobbies", change: "is your/his hobby（単数形になるとbe動詞がisに変化）" },
+          { target: "Writing Ex2", orig: "Jogging / refreshed", change: "Swimming, Running / relaxed, happy" },
+          { target: "Speaking Ex2", orig: "体調・再会の挨拶", change: "Pretty good. / Not too bad. / indeed. / I've been busy." }
+        ]
+      },
+      {
+        unit: "Unit 3 — 食べ物 / 見舞い",
+        items: [
+          { target: "Writing Ex1-1", orig: "have breakfast at seven in the morning", change: "have dinner at six in the evening / eat lunch at twelve" },
+          { target: "Writing Ex1-2", orig: "We / tonight", change: "They / tomorrow" },
+          { target: "Writing Ex1-3", orig: "this curry / hot", change: "that soup / spicy, sweet" },
+          { target: "Writing Ex2", orig: "Korean restaurants", change: "Japanese restaurants, ramen shops（※複数形＋areに注意）" },
+          { target: "Speaking Ex2", orig: "症状・お見舞い表現", change: "a cold. / a cough. / a high fever. / Don't work hard. / Please take care of yourself." }
+        ]
+      },
+      {
+        unit: "Unit 4 — スポーツ / 約束",
+        items: [
+          { target: "Writing Ex1-1", orig: "This team is strong", change: "That player is fast" },
+          { target: "Writing Ex1-2", orig: "winning the match", change: "losing the game" },
+          { target: "Writing Ex1-3", orig: "track and field team / the championships", change: "soccer team / the tournament" },
+          { target: "Writing Ex2", orig: "Her / her / practice services", change: "His / him / practice hard" },
+          { target: "Speaking Ex2", orig: "スポーツ・日時の提案", change: "go swimming / go skiing / tomorrow / this afternoon" }
+        ]
+      },
+      {
+        unit: "Unit 5 — 文化 / ほめ言葉・感謝",
+        items: [
+          { target: "Writing Ex1-1", orig: "seen a kabuki play in Japan", change: "visited a shrine in Kyoto / eaten sushi" },
+          { target: "Writing Ex1-2", orig: "busy with her school festival", change: "excited about her trip" },
+          { target: "Writing Ex1-3", orig: "cleaned the entrance", change: "decorated the living room" },
+          { target: "Writing Ex2", orig: "She / British history", change: "He / Japanese culture" },
+          { target: "Speaking Ex2", orig: "ほめ言葉への返し・評価", change: "You are kind to say so. / I am glad you think so. / excellent. / wonderful. / superb." }
+        ]
+      },
+      {
+        unit: "Unit 6 — 交通・乗り物 / あいづち",
+        items: [
+          { target: "Writing Ex1-1", orig: "the airport", change: "the station / the hotel" },
+          { target: "Writing Ex1-2", orig: "trains", change: "buses" },
+          { target: "Writing Ex1-3", orig: "buy a ticket", change: "get a map" },
+          { target: "Writing Ex2", orig: "the seat", change: "the ticket（pay for の for に注意）" },
+          { target: "Speaking Ex2", orig: "将来の予定・あいづち", change: "going to study biology / planning to get a job / do you / really / seriously" }
+        ]
+      },
+      {
+        unit: "Unit 8 — 社会問題 / 注意・許可",
+        items: [
+          { target: "Writing Ex1-1", orig: "labor shortage", change: "environmental protection" },
+          { target: "Writing Ex1-2", orig: "solving nursing care", change: "discussing global warming" },
+          { target: "Writing Ex1-3", orig: "joining the town cleaning", change: "helping the local festival" },
+          { target: "Writing Ex2", orig: "Shortage of human resources / most difficult", change: "Global warming / most serious" },
+          { target: "Speaking Ex2", orig: "許可・注意表現", change: "Of course. / Yes, you may. / Be careful. / Be cautious." }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 5. STATE MANAGEMENT & 1-WORD TOKENIZER
+    // =========================================================================
+    function tokenizeWords(sentence) {
+      return sentence.trim().split(/\s+/).filter(Boolean);
+    }
+
+    let activeMainTab = "practice";
+
+    let config = {
+      sections: {
+        writingEx1: true,
+        writingEx2: true,
+        speaking: true,
+        script: true
+      },
+      scope: "all",
+      selectedUnits: [1, 2, 3, 4, 5, 6, 7, 8],
+      order: "sequential",
+      inputMode: "choice",
+      showTypingChoices: true,
+      speakingManualType: "keyboard",
+      includeSpeakingAlt: false
+    };
+
+    let scriptViewerState = {
+      unitFilter: "all",
+      displayMode: "both",
+      searchQuery: "",
+      revealedRows: {}
+    };
+
+    let quizState = {
+      items: [],
+      currentIndex: 0,
+      results: [],
+      answered: false,
+      targetWords: [],
+      placedTiles: [],
+      bankStatus: [],
+      shuffledWords: [],
+      selectedChoices: {},
+      speakingWordStates: {},
+      typingHintIndex: 0
+    };
+
+    let enterKeyLock = false;
+
+    // =========================================================================
+    // 6. INITIALIZATION & GLOBAL ENTER KEY HANDLER
+    // =========================================================================
+    function init() {
+      renderUnitChips();
+      renderScriptUnitFilters();
+      renderScriptsList();
+      renderVariationGuide();
+      syncTypingChoicesUI();
+      updateQuestionCountBadge();
+      setupGlobalEnterListener();
+    }
+
+    function setupGlobalEnterListener() {
+      document.addEventListener("keydown", function(event) {
+        if (event.key !== "Enter" || event.isComposing) return;
+        if (activeMainTab !== "practice") return;
+
+        const quizScreen = document.getElementById("screen-quiz");
+        if (!quizScreen || quizScreen.classList.contains("hidden")) return;
+
+        event.preventDefault();
+        if (enterKeyLock) return;
+        enterKeyLock = true;
+        setTimeout(() => { enterKeyLock = false; }, 120);
+
+        if (quizState.answered) {
+          nextQuestion();
+        } else {
+          const item = quizState.items[quizState.currentIndex];
+          if (!item) return;
+          const type = item.problem.type;
+          if (type === "scramble") checkScramble();
+          else if (type === "translate") checkTranslate();
+          else if (type === "speaking") {
+            if (config.inputMode === "typing" && config.speakingManualType === "keyboard") {
+              const inp1 = document.getElementById("sp-input-1");
+              const inp2 = document.getElementById("sp-input-2");
+              if (document.activeElement === inp1 && inp2 && !inp2.value.trim()) {
+                inp2.focus();
+                return;
+              }
+            }
+            checkSpeaking();
+          }
+          else if (type === "script") checkScript();
+        }
+      });
+    }
+
+    function switchMainTab(tabName) {
+      activeMainTab = tabName;
+      ["practice", "scripts", "guide"].forEach(t => {
+        const view = document.getElementById("tab-view-" + t);
+        const btn = document.getElementById("tab-btn-" + t);
+        if (t === tabName) {
+          view.classList.remove("hidden");
+          btn.classList.add("active");
+        } else {
+          view.classList.add("hidden");
+          btn.classList.remove("active");
+        }
+      });
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // 7. SETUP UI CONTROLLERS
+    // =========================================================================
+    function toggleSection(key) {
+      config.sections[key] = !config.sections[key];
+      syncSectionPillsUI();
+      updateQuestionCountBadge();
+    }
+
+    function applySectionPreset(preset) {
+      if (preset === "all") {
+        config.sections = { writingEx1: true, writingEx2: true, speaking: true, script: true };
+      } else if (preset === "ws") {
+        config.sections = { writingEx1: true, writingEx2: true, speaking: true, script: false };
+      }
+      syncSectionPillsUI();
+      updateQuestionCountBadge();
+    }
+
+    function syncSectionPillsUI() {
+      ["writingEx1", "writingEx2", "speaking", "script"].forEach(key => {
+        const el = document.getElementById("sec-pill-" + key);
+        if (!el) return;
+        if (config.sections[key]) el.classList.add("active");
+        else el.classList.remove("active");
+      });
+    }
+
+    function renderUnitChips() {
+      const container = document.getElementById("unit-chips-container");
+      const allActive = config.scope === "all";
+
+      const allChip = `
+        <button type="button" class="unit-chip ${allActive ? "active" : ""}" onclick="selectAllScope()">
+          全範囲
+        </button>
+      `;
+
+      const unitChips = UNITS_META.map(u => {
+        const isSelected = !allActive && config.selectedUnits.includes(u.id);
+        return `
+          <button type="button" class="unit-chip ${isSelected ? "active" : ""}" onclick="toggleUnitChip(${u.id})">
+            ${escapeHTML(u.label)}
+          </button>
+        `;
+      }).join("");
+
+      container.innerHTML = allChip + unitChips;
+
+      const caption = document.getElementById("unit-topic-caption");
+      if (allActive) {
+        caption.textContent = "全範囲（Unit 1〜8）を選択中";
+      } else if (config.selectedUnits.length === 0) {
+        caption.textContent = "出題するUnitを選択してください";
+      } else {
+        const labels = config.selectedUnits.map(id => {
+          const meta = UNITS_META.find(m => m.id === id);
+          return meta ? `${meta.label}（${meta.topic}）` : `Unit ${id}`;
+        });
+        caption.textContent = labels.join(" / ");
+      }
+    }
+
+    function selectAllScope() {
+      config.scope = "all";
+      config.selectedUnits = [1, 2, 3, 4, 5, 6, 7, 8];
+      renderUnitChips();
+      updateQuestionCountBadge();
+    }
+
+    function toggleUnitChip(unitId) {
+      if (config.scope === "all") {
+        config.scope = "unit";
+        config.selectedUnits = [unitId];
+      } else {
+        if (config.selectedUnits.includes(unitId)) {
+          config.selectedUnits = config.selectedUnits.filter(id => id !== unitId);
+        } else {
+          config.selectedUnits.push(unitId);
+          config.selectedUnits.sort((a, b) => a - b);
+        }
+        if (config.selectedUnits.length === UNITS_META.length) {
+          config.scope = "all";
+        }
+      }
+      renderUnitChips();
+      updateQuestionCountBadge();
+    }
+
+    function setOrder(order) {
+      config.order = order;
+      document.getElementById("order-seq").classList.toggle("active", order === "sequential");
+      document.getElementById("order-rand").classList.toggle("active", order === "random");
+    }
+
+    function switchInputModeGlobal(mode) {
+      config.inputMode = mode;
+
+      document.getElementById("setup-mode-choice").classList.toggle("active", mode === "choice");
+      document.getElementById("setup-mode-typing").classList.toggle("active", mode === "typing");
+
+      document.getElementById("quiz-mode-choice").classList.toggle("active", mode === "choice");
+      document.getElementById("quiz-mode-typing").classList.toggle("active", mode === "typing");
+
+      syncTypingChoicesUI();
+
+      const quizScreen = document.getElementById("screen-quiz");
+      if (activeMainTab === "practice" && !quizScreen.classList.contains("hidden") && !quizState.answered) {
+        loadQuestion();
+      }
+    }
+
+    function toggleShowTypingChoices() {
+      config.showTypingChoices = !config.showTypingChoices;
+      syncTypingChoicesUI();
+
+      const quizScreen = document.getElementById("screen-quiz");
+      if (activeMainTab === "practice" && !quizScreen.classList.contains("hidden") && config.inputMode === "typing") {
+        const item = quizState.items[quizState.currentIndex];
+        if (!item) return;
+        const type = item.problem.type;
+        if (type === "scramble") updateTypingBankUI("scramble-input");
+        else if (type === "translate") updateTypingBankUI("translate-input");
+        else if (type === "script") updateTypingBankUI("script-input");
+        else if (type === "speaking" && config.speakingManualType === "keyboard") {
+          updateSpeakingTypingBankUI(1);
+          updateSpeakingTypingBankUI(2);
+        }
+      }
+    }
+
+    function setSpeakingManualType(manualType) {
+      config.speakingManualType = manualType;
+      syncSpeakingManualTypeUI();
+
+      const quizScreen = document.getElementById("screen-quiz");
+      if (activeMainTab === "practice" && !quizScreen.classList.contains("hidden") && !quizState.answered) {
+        const item = quizState.items[quizState.currentIndex];
+        if (item && item.problem.type === "speaking" && config.inputMode === "typing") {
+          renderSpeakingQuestion(item);
+        }
+      }
+    }
+
+    function syncSpeakingManualTypeUI() {
+      const isKb = config.speakingManualType === "keyboard";
+      const setupKb = document.getElementById("setup-sp-manual-kb");
+      const setupTiles = document.getElementById("setup-sp-manual-tiles");
+      if (setupKb) setupKb.classList.toggle("active", isKb);
+      if (setupTiles) setupTiles.classList.toggle("active", !isKb);
+    }
+
+    function syncTypingChoicesUI() {
+      const setupRow = document.getElementById("setup-typing-choices-row");
+      const setupBtn = document.getElementById("setup-typing-choices-btn");
+      const setupLabel = document.getElementById("setup-typing-choices-label");
+
+      if (setupRow) {
+        if (config.inputMode === "typing") {
+          setupRow.classList.remove("hidden");
+          setupRow.style.display = "flex";
+        } else {
+          setupRow.classList.add("hidden");
+          setupRow.style.display = "none";
+        }
+      }
+      if (setupBtn) setupBtn.classList.toggle("on", config.showTypingChoices);
+      if (setupLabel) setupLabel.textContent = `単語選択肢表示: ${config.showTypingChoices ? "ON" : "OFF"}`;
+      syncSpeakingManualTypeUI();
+
+      const quizBtn = document.getElementById("quiz-typing-choices-btn");
+      const quizLabel = document.getElementById("quiz-typing-choices-label");
+      if (quizBtn) quizBtn.classList.toggle("on", config.showTypingChoices);
+      if (quizLabel) quizLabel.textContent = `単語選択肢表示: ${config.showTypingChoices ? "ON" : "OFF"}`;
+    }
+
+    function updateAdditionalOptions() {
+      config.includeSpeakingAlt = document.getElementById("chk-opt-speaking-alt").checked;
+      updateQuestionCountBadge();
+    }
+
+    function buildQuizItems() {
+      const targetUnits = config.scope === "all" ? [1, 2, 3, 4, 5, 6, 7, 8] : config.selectedUnits;
+      const items = [];
+
+      targetUnits.forEach(uId => {
+        if (config.sections.writingEx1) {
+          WS_PROBLEMS.filter(p => p.unit === uId && p.section === "writing" && p.type === "scramble").forEach(p => {
+            items.push({ problem: p, activeVar: "standard" });
+          });
+        }
+
+        if (config.sections.writingEx2) {
+          WS_PROBLEMS.filter(p => p.unit === uId && p.section === "writing" && p.type === "translate").forEach(p => {
+            items.push({ problem: p, activeVar: "standard" });
+          });
+        }
+
+        if (config.sections.speaking) {
+          WS_PROBLEMS.filter(p => p.unit === uId && p.section === "speaking").forEach(p => {
+            const b1Line = p.lines.find(l => l.blankIndex === 1);
+            const b2Line = p.lines.find(l => l.blankIndex === 2);
+
+            if (!config.includeSpeakingAlt) {
+              items.push({
+                problem: p,
+                activeVar: "standard",
+                targetSpeakingChoices: { 1: b1Line.choices[0], 2: b2Line.choices[0] }
+              });
+            } else {
+              const maxLen = Math.max(b1Line.choices.length, b2Line.choices.length);
+              for (let i = 0; i < maxLen; i++) {
+                items.push({
+                  problem: p,
+                  activeVar: i === 0 ? "standard" : "variation",
+                  targetSpeakingChoices: {
+                    1: b1Line.choices[i % b1Line.choices.length],
+                    2: b2Line.choices[i % b2Line.choices.length]
+                  }
+                });
+              }
+            }
+          });
+        }
+
+        if (config.sections.script) {
+          LISTENING_EXERCISES.filter(ex => ex.unit === uId).forEach(ex => {
+            ex.sentences.forEach((s, idx) => {
+              items.push({
+                problem: {
+                  id: ex.exId + "-" + idx,
+                  unit: uId,
+                  section: "script",
+                  type: "script",
+                  exId: ex.exId,
+                  exerciseLabel: ex.exerciseLabel,
+                  fileRef: ex.fileRef,
+                  sentenceLabel: s.label,
+                  title: `${ex.exerciseLabel} [${s.label}]`,
+                  theme: `Unit ${uId} · ${ex.exerciseLabel}`,
+                  jp: s.jp,
+                  en: s.en,
+                  words: tokenizeWords(s.en)
+                },
+                activeVar: "standard"
+              });
+            });
+          });
+        }
+      });
+
+      return items;
+    }
+
+    function updateQuestionCountBadge() {
+      const count = buildQuizItems().length;
+      document.getElementById("start-btn-label").textContent = `演習をはじめる（全 ${count} 問）`;
+      const errBox = document.getElementById("setup-error");
+      if (count > 0) errBox.classList.add("hidden");
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      if (copy.length > 1 && copy.every((val, idx) => val === arr[idx])) {
+        [copy[0], copy[1]] = [copy[1], copy[0]];
+      }
+      return copy;
+    }
+
+    // =========================================================================
+    // 8. QUIZ ENGINE
+    // =========================================================================
+    function startQuiz(customItems = null) {
+      let list = customItems ? [...customItems] : buildQuizItems();
+      if (list.length === 0) {
+        document.getElementById("setup-error").classList.remove("hidden");
+        return;
+      }
+
+      if (config.order === "random" && !customItems) {
+        list = shuffleArray(list);
+      }
+
+      quizState.items = list;
+      quizState.currentIndex = 0;
+      quizState.results = [];
+
+      showScreen("quiz");
+      loadQuestion();
+    }
+
+    function retryMistakes() {
+      const mistakes = quizState.results.filter(r => !r.isCorrect).map(r => r.item);
+      if (mistakes.length > 0) {
+        startQuiz(mistakes);
+      }
+    }
+
+    function goHome() {
+      showScreen("setup");
+    }
+
+    function showScreen(name) {
+      ["setup", "quiz", "result"].forEach(s => {
+        document.getElementById("screen-" + s).classList.add("hidden");
+      });
+      document.getElementById("screen-" + name).classList.remove("hidden");
+    }
+
+    function updateProgressHeader() {
+      const total = quizState.items.length;
+      const idx = quizState.currentIndex;
+      document.getElementById("quiz-progress-text").textContent = `${idx + 1} / ${total}`;
+      document.getElementById("quiz-progress-bar").style.width = `${(idx / total) * 100}%`;
+    }
+
+    function loadQuestion() {
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      quizState.answered = false;
+      quizState.typingHintIndex = 0;
+
+      updateProgressHeader();
+
+      if (q.type === "scramble") {
+        const targetWords = [...q.words];
+        quizState.targetWords = targetWords;
+        quizState.placedTiles = [];
+        quizState.shuffledWords = shuffleArray(targetWords);
+        quizState.bankStatus = quizState.shuffledWords.map(() => false);
+        renderScrambleQuestion(item, q);
+      } else if (q.type === "translate") {
+        const targetWords = tokenizeWords(q.answer);
+        quizState.targetWords = targetWords;
+        quizState.placedTiles = [];
+        quizState.shuffledWords = shuffleArray(targetWords);
+        quizState.bankStatus = quizState.shuffledWords.map(() => false);
+        renderTranslateQuestion(item, q);
+      } else if (q.type === "speaking") {
+        quizState.targetWords = [];
+        quizState.selectedChoices = {};
+        quizState.speakingWordStates = {};
+        if (config.inputMode === "typing") {
+          q.lines.filter(l => l.blankIndex).forEach(l => {
+            const bIdx = l.blankIndex;
+            const targetText = item.targetSpeakingChoices[bIdx].text;
+            const words = tokenizeWords(targetText);
+            const shuffled = shuffleArray(words);
+            quizState.speakingWordStates[bIdx] = {
+              targetWords: words,
+              placedTiles: [],
+              shuffledWords: shuffled,
+              bankStatus: shuffled.map(() => false),
+              typingHintIndex: 0
+            };
+          });
+        }
+        renderSpeakingQuestion(item);
+      } else if (q.type === "script") {
+        const targetWords = q.words ? [...q.words] : tokenizeWords(q.en);
+        quizState.targetWords = targetWords;
+        quizState.placedTiles = [];
+        quizState.shuffledWords = shuffleArray(targetWords);
+        quizState.bankStatus = quizState.shuffledWords.map(() => false);
+        renderScriptQuestion(item, q);
+      }
+    }
+
+    // =========================================================================
+    // 9. NORMALIZATION & 1-WORD TILE INTERACTION
+    // =========================================================================
+    function normalizeText(str) {
+      return str
+        .replace(/[’‘]/g, "'")
+        .replace(/[“”]/g, '"')
+        .toLowerCase()
+        .replace(/\bi'm\b/g, "i am")
+        .replace(/\byou're\b/g, "you are")
+        .replace(/\bhe's\b/g, "he is")
+        .replace(/\bshe's\b/g, "she is")
+        .replace(/\bit's\b/g, "it is")
+        .replace(/\bwe're\b/g, "we are")
+        .replace(/\bthey're\b/g, "they are")
+        .replace(/\bwhere's\b/g, "where is")
+        .replace(/\bwhat's\b/g, "what is")
+        .replace(/\bi've\b/g, "i have")
+        .replace(/\byou've\b/g, "you have")
+        .replace(/\bwe've\b/g, "we have")
+        .replace(/\bthey've\b/g, "they have")
+        .replace(/\bi'd\b/g, "i would")
+        .replace(/\bi'll\b/g, "i will")
+        .replace(/\byou'll\b/g, "you will")
+        .replace(/\bisn't\b/g, "is not")
+        .replace(/\baren't\b/g, "are not")
+        .replace(/\bwasn't\b/g, "was not")
+        .replace(/\bweren't\b/g, "were not")
+        .replace(/\bdon't\b/g, "do not")
+        .replace(/\bdoesn't\b/g, "does not")
+        .replace(/\bdidn't\b/g, "did not")
+        .replace(/\bshouldn't\b/g, "should not")
+        .replace(/\bcan't\b/g, "cannot")
+        .replace(/\bwon't\b/g, "will not")
+        .replace(/[.,?!]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function updateTileUI(slotsId) {
+      const slotsEl = document.getElementById(slotsId);
+      const bankEl = document.getElementById("tile-bank");
+      const countBadge = document.getElementById("word-count-badge");
+      if (!slotsEl || !bankEl) return;
+
+      if (countBadge) {
+        countBadge.textContent = `${quizState.placedTiles.length} / ${quizState.targetWords.length} 語`;
+      }
+
+      if (quizState.placedTiles.length === 0) {
+        slotsEl.innerHTML = '<span class="slots-placeholder">下の単語をタップして並べ替える</span>';
+      } else {
+        slotsEl.innerHTML = quizState.placedTiles.map((t, idx) => `
+          <button type="button" class="word-chip placed" onclick="removePlacedTile(${idx}, '${slotsId}')">
+            ${escapeHTML(t.word)}
+          </button>
+        `).join("");
+      }
+
+      bankEl.innerHTML = quizState.shuffledWords.map((word, bankIdx) => {
+        const used = quizState.bankStatus[bankIdx];
+        return `
+          <button type="button" class="word-chip bank" ${used || quizState.answered ? "disabled" : ""} onclick="placeBankTile(${bankIdx}, '${slotsId}')">
+            ${escapeHTML(word)}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function placeBankTile(bankIdx, slotsId) {
+      if (quizState.answered || quizState.bankStatus[bankIdx]) return;
+      quizState.bankStatus[bankIdx] = true;
+      quizState.placedTiles.push({ word: quizState.shuffledWords[bankIdx], bankIdx });
+      updateTileUI(slotsId);
+    }
+
+    function removePlacedTile(slotIdx, slotsId) {
+      if (quizState.answered) return;
+      const removed = quizState.placedTiles.splice(slotIdx, 1)[0];
+      quizState.bankStatus[removed.bankIdx] = false;
+      updateTileUI(slotsId);
+    }
+
+    function undoLastTile(slotsId) {
+      if (quizState.answered || quizState.placedTiles.length === 0) return;
+      const removed = quizState.placedTiles.pop();
+      quizState.bankStatus[removed.bankIdx] = false;
+      updateTileUI(slotsId);
+    }
+
+    function hintNextWord(slotsId) {
+      if (quizState.answered) return;
+      let correctPrefixLen = 0;
+      while (
+        correctPrefixLen < quizState.placedTiles.length &&
+        correctPrefixLen < quizState.targetWords.length &&
+        quizState.placedTiles[correctPrefixLen].word === quizState.targetWords[correctPrefixLen]
+      ) {
+        correctPrefixLen++;
+      }
+
+      if (correctPrefixLen >= quizState.targetWords.length) return;
+
+      while (quizState.placedTiles.length > correctPrefixLen) {
+        const removed = quizState.placedTiles.pop();
+        quizState.bankStatus[removed.bankIdx] = false;
+      }
+
+      const neededWord = quizState.targetWords[correctPrefixLen];
+      const bankIdx = quizState.shuffledWords.findIndex(
+        (w, idx) => !quizState.bankStatus[idx] && w === neededWord
+      );
+      if (bankIdx !== -1) {
+        placeBankTile(bankIdx, slotsId);
+      }
+    }
+
+    function revealNextTypingWord(inputId) {
+      if (quizState.answered) return;
+      const inputEl = document.getElementById(inputId);
+      if (!inputEl) return;
+
+      const currentWords = tokenizeWords(inputEl.value);
+      let matchLen = 0;
+      while (
+        matchLen < currentWords.length &&
+        matchLen < quizState.targetWords.length &&
+        normalizeText(currentWords[matchLen]) === normalizeText(quizState.targetWords[matchLen])
+      ) {
+        matchLen++;
+      }
+
+      const nextIndex = Math.max(matchLen, quizState.typingHintIndex);
+      if (nextIndex >= quizState.targetWords.length) return;
+
+      const revealedSlice = quizState.targetWords.slice(0, nextIndex + 1);
+      quizState.typingHintIndex = nextIndex + 1;
+      inputEl.value = revealedSlice.join(" ") + (quizState.typingHintIndex < quizState.targetWords.length ? " " : "");
+      inputEl.focus();
+    }
+
+    function clearTypingInput(inputId) {
+      if (quizState.answered) return;
+      const inputEl = document.getElementById(inputId);
+      if (!inputEl) return;
+      inputEl.value = "";
+      quizState.typingHintIndex = 0;
+      updateTypingBankUI(inputId);
+      inputEl.focus();
+    }
+
+    function appendTypingChoiceWord(inputId, word) {
+      if (quizState.answered) return;
+      const inputEl = document.getElementById(inputId);
+      if (!inputEl) return;
+      const current = inputEl.value;
+      const needsSpace = current.length > 0 && !/\s$/.test(current);
+      inputEl.value = current + (needsSpace ? " " : "") + word + " ";
+      updateTypingBankUI(inputId);
+      inputEl.focus();
+    }
+
+    function updateTypingBankUI(inputId) {
+      syncTypingChoicesUI();
+      const bankWrap = document.getElementById("typing-bank-wrap");
+      const bankEl = document.getElementById("typing-tile-bank");
+      const inputEl = document.getElementById(inputId);
+      if (!bankWrap || !bankEl) return;
+
+      if (!config.showTypingChoices) {
+        bankWrap.classList.add("hidden");
+        return;
+      }
+      bankWrap.classList.remove("hidden");
+
+      const typedTokens = inputEl
+        ? tokenizeWords(inputEl.value).map(w => normalizeText(w)).filter(Boolean)
+        : [];
+      const availableCounts = {};
+      typedTokens.forEach(tok => {
+        availableCounts[tok] = (availableCounts[tok] || 0) + 1;
+      });
+
+      bankEl.innerHTML = quizState.shuffledWords.map(word => {
+        const normWord = normalizeText(word);
+        let isMatched = false;
+        if (normWord && availableCounts[normWord] > 0) {
+          availableCounts[normWord]--;
+          isMatched = true;
+        }
+        const safeWordAttr = escapeHTML(word).replace(/'/g, "&#39;");
+        return `
+          <button type="button" class="word-chip bank ${isMatched ? "typing-used" : ""}"
+            ${quizState.answered ? "disabled" : ""}
+            onclick="appendTypingChoiceWord('${inputId}', '${safeWordAttr}')">
+            ${escapeHTML(word)}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderTypingChoicesSection(inputId) {
+      return `
+        <div id="typing-bank-wrap" class="stack-xs ${config.showTypingChoices ? "" : "hidden"}">
+          <div style="font-size:11px; color:var(--text-muted);">
+            選択肢（入力した単語は自動でグレー表示・タップで入力欄へ追加も可）
+          </div>
+          <div id="typing-tile-bank" class="word-bank-grid"></div>
+        </div>
+      `;
+    }
+
+    function renderTypingToolbar(inputId) {
+      return `
+        <div class="subtle-toolbar">
+          <button type="button" id="quiz-typing-choices-btn" class="toggle-pill-btn ${config.showTypingChoices ? "on" : ""}" onclick="toggleShowTypingChoices()">
+            <span class="toggle-dot"></span>
+            <span id="quiz-typing-choices-label">単語選択肢表示: ${config.showTypingChoices ? "ON" : "OFF"}</span>
+          </button>
+          <div class="subtle-actions">
+            <button type="button" class="subtle-link-btn" onclick="revealNextTypingWord('${inputId}'); updateTypingBankUI('${inputId}');">1語ヒント</button>
+            <button type="button" class="subtle-link-btn" onclick="clearTypingInput('${inputId}')">クリア</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function resetTiles(slotsId) {
+      if (quizState.answered) return;
+      quizState.placedTiles = [];
+      quizState.bankStatus = quizState.shuffledWords.map(() => false);
+      updateTileUI(slotsId);
+    }
+
+    function renderWordBuilderControls(slotsId) {
+      return `
+        <div class="subtle-toolbar">
+          <span id="word-count-badge">0 / ${quizState.targetWords.length} 語</span>
+          <div class="subtle-actions">
+            <button type="button" class="subtle-link-btn" onclick="hintNextWord('${slotsId}')">1語ヒント</button>
+            <button type="button" class="subtle-link-btn" onclick="undoLastTile('${slotsId}')">1語戻す</button>
+            <button type="button" class="subtle-link-btn" onclick="resetTiles('${slotsId}')">リセット</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderQuestionHeader(q, instruction, extraTag = "") {
+      return `
+        <div>
+          <div class="q-meta-line">
+            <span>Unit ${q.unit} · ${escapeHTML(q.title)}</span>
+            ${extraTag ? `<span class="q-meta-tag">${escapeHTML(extraTag)}</span>` : ""}
+          </div>
+          <p class="q-instruction">${escapeHTML(instruction)}</p>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 10. RENDER: WRITING EXERCISE 1 (1-WORD SCRAMBLE)
+    // =========================================================================
+    function renderScrambleQuestion(item, q) {
+      const card = document.getElementById("question-card");
+      const isChoice = config.inputMode === "choice";
+
+      card.innerHTML = `
+        ${renderQuestionHeader(q, isChoice ? "単語を正しい語順に並べかえましょう。" : "空欄に入る英語を入力しましょう。")}
+
+        <div class="stack-md">
+          <div class="prompt-jp-text">${escapeHTML(q.ja)}</div>
+
+          <div class="sentence-inline-row">
+            ${q.prefix ? `<span>${escapeHTML(q.prefix)}</span>` : ""}
+            ${isChoice
+              ? `<div id="scramble-slots" class="slots-container"></div>`
+              : `<input id="scramble-input" type="text" class="clean-input-inline" autocomplete="off" autocapitalize="off" spellcheck="false" oninput="updateTypingBankUI('scramble-input')" placeholder="空欄に入る英語" />`
+            }
+            ${q.suffix ? `<span>${escapeHTML(q.suffix)}</span>` : ""}
+          </div>
+        </div>
+
+        ${isChoice ? `
+          <div class="stack-sm">
+            ${renderWordBuilderControls("scramble-slots")}
+            <div id="tile-bank" class="word-bank-grid"></div>
+          </div>
+        ` : `
+          <div class="stack-sm">
+            ${renderTypingToolbar("scramble-input")}
+            ${renderTypingChoicesSection("scramble-input")}
+          </div>
+        `}
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <div id="action-buttons">
+          <button type="button" class="btn-primary" onclick="checkScramble()">
+            答え合わせをする <span class="kbd-hint">Enter</span>
+          </button>
+        </div>
+      `;
+
+      if (isChoice) {
+        updateTileUI("scramble-slots");
+      } else {
+        updateTypingBankUI("scramble-input");
+        const inp = document.getElementById("scramble-input");
+        if (inp) inp.focus();
+      }
+    }
+
+    function checkScramble() {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const isChoice = config.inputMode === "choice";
+
+      let userAnswerText = "";
+      if (isChoice) {
+        if (quizState.placedTiles.length < quizState.targetWords.length) {
+          showInlineWarning(`すべての単語（${quizState.targetWords.length}語）を並べてください。`);
+          return;
+        }
+        userAnswerText = quizState.placedTiles.map(t => t.word).join(" ");
+      } else {
+        const inputEl = document.getElementById("scramble-input");
+        userAnswerText = inputEl.value.trim();
+        if (!userAnswerText) {
+          showInlineWarning("空欄に入る英語を入力してください。");
+          return;
+        }
+        inputEl.disabled = true;
+      }
+
+      quizState.answered = true;
+      const correctBlank = quizState.targetWords.join(" ");
+      const normUser = normalizeText(userAnswerText);
+      const isCorrect = normUser === normalizeText(correctBlank) || normUser === normalizeText(q.fullText);
+
+      quizState.results.push({ item, isCorrect, userAnswer: userAnswerText });
+      if (isChoice) updateTileUI("scramble-slots");
+      else updateTypingBankUI("scramble-input");
+
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `
+        <div class="feedback-banner ${isCorrect ? "correct" : "wrong"}">
+          <div class="feedback-heading">${isCorrect ? "正解" : "不正解"}</div>
+          <div class="feedback-answer-text">${escapeHTML(q.fullText)}</div>
+        </div>
+      `;
+
+      renderNextButton();
+    }
+
+    // =========================================================================
+    // 11. RENDER: WRITING EXERCISE 2 (FULL-SENTENCE REORDERING / TYPING)
+    // =========================================================================
+    function renderTranslateQuestion(item, q) {
+      const card = document.getElementById("question-card");
+      const isChoice = config.inputMode === "choice";
+
+      card.innerHTML = `
+        ${renderQuestionHeader(q, isChoice ? "日本文に合うように単語を並べかえましょう。" : "日本文を英語に直して入力しましょう。")}
+
+        <div class="prompt-jp-text">${escapeHTML(q.ja)}</div>
+
+        ${isChoice ? `
+          <div class="stack-sm">
+            <div id="translate-slots" class="slots-container full"></div>
+            ${renderWordBuilderControls("translate-slots")}
+            <div id="tile-bank" class="word-bank-grid"></div>
+          </div>
+        ` : `
+          <div class="stack-sm">
+            <input id="translate-input" type="text" class="clean-input" autocomplete="off" autocapitalize="off" spellcheck="false" oninput="updateTypingBankUI('translate-input')" placeholder="英文を入力..." />
+            ${renderTypingToolbar("translate-input")}
+            ${renderTypingChoicesSection("translate-input")}
+          </div>
+        `}
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <div id="action-buttons">
+          <button type="button" class="btn-primary" onclick="checkTranslate()">
+            答え合わせをする <span class="kbd-hint">Enter</span>
+          </button>
+        </div>
+      `;
+
+      if (isChoice) {
+        updateTileUI("translate-slots");
+      } else {
+        updateTypingBankUI("translate-input");
+        const inp = document.getElementById("translate-input");
+        if (inp) inp.focus();
+      }
+    }
+
+    function checkTranslate() {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const isChoice = config.inputMode === "choice";
+
+      let userAnswerText = "";
+      if (isChoice) {
+        if (quizState.placedTiles.length < quizState.targetWords.length) {
+          showInlineWarning(`すべての単語（${quizState.targetWords.length}語）を並べてください。`);
+          return;
+        }
+        userAnswerText = quizState.placedTiles.map(t => t.word).join(" ");
+      } else {
+        const inputEl = document.getElementById("translate-input");
+        userAnswerText = inputEl.value.trim();
+        if (!userAnswerText) {
+          showInlineWarning("英文を入力してください。");
+          return;
+        }
+        inputEl.disabled = true;
+      }
+
+      quizState.answered = true;
+      const isCorrect = isChoice
+        ? userAnswerText === q.answer
+        : normalizeText(userAnswerText) === normalizeText(q.answer);
+
+      quizState.results.push({ item, isCorrect, userAnswer: userAnswerText });
+      if (isChoice) updateTileUI("translate-slots");
+      else updateTypingBankUI("translate-input");
+
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `
+        <div class="feedback-banner ${isCorrect ? "correct" : "wrong"}">
+          <div class="feedback-heading">${isCorrect ? "正解" : "不正解"}</div>
+          <div class="feedback-answer-text">${escapeHTML(q.answer)}</div>
+        </div>
+      `;
+
+      renderNextButton();
+    }
+
+    // =========================================================================
+    // 12. RENDER: SPEAKING SECTION (DIALOGUE FILL-IN-THE-BLANK)
+    // =========================================================================
+    function updateSpeakingWordTileUI(bIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st) return;
+
+      const slotsEl = document.getElementById("sp-slots-" + bIdx);
+      const bankEl = document.getElementById("sp-bank-" + bIdx);
+      const countBadge = document.getElementById("sp-count-" + bIdx);
+      if (!slotsEl || !bankEl) return;
+
+      if (countBadge) {
+        countBadge.textContent = `${st.placedTiles.length} / ${st.targetWords.length} 語`;
+      }
+
+      if (st.placedTiles.length === 0) {
+        slotsEl.innerHTML = `<span class="slots-placeholder">(${bIdx}) 下の単語をタップして並べ替える</span>`;
+      } else {
+        slotsEl.innerHTML = st.placedTiles.map((t, idx) => `
+          <button type="button" class="word-chip placed" onclick="removeSpeakingPlacedTile(${bIdx}, ${idx})">
+            ${escapeHTML(t.word)}
+          </button>
+        `).join("");
+      }
+
+      bankEl.innerHTML = st.shuffledWords.map((word, bankIdx) => {
+        const used = st.bankStatus[bankIdx];
+        return `
+          <button type="button" class="word-chip bank" ${used || quizState.answered ? "disabled" : ""} onclick="placeSpeakingBankTile(${bIdx}, ${bankIdx})">
+            ${escapeHTML(word)}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function placeSpeakingBankTile(bIdx, bankIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st || quizState.answered || st.bankStatus[bankIdx]) return;
+      st.bankStatus[bankIdx] = true;
+      st.placedTiles.push({ word: st.shuffledWords[bankIdx], bankIdx });
+      updateSpeakingWordTileUI(bIdx);
+    }
+
+    function removeSpeakingPlacedTile(bIdx, slotIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st || quizState.answered) return;
+      const removed = st.placedTiles.splice(slotIdx, 1)[0];
+      st.bankStatus[removed.bankIdx] = false;
+      updateSpeakingWordTileUI(bIdx);
+    }
+
+    function undoSpeakingLastTile(bIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st || quizState.answered || st.placedTiles.length === 0) return;
+      const removed = st.placedTiles.pop();
+      st.bankStatus[removed.bankIdx] = false;
+      updateSpeakingWordTileUI(bIdx);
+    }
+
+    function hintSpeakingNextWord(bIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st || quizState.answered) return;
+      let correctPrefixLen = 0;
+      while (
+        correctPrefixLen < st.placedTiles.length &&
+        correctPrefixLen < st.targetWords.length &&
+        st.placedTiles[correctPrefixLen].word === st.targetWords[correctPrefixLen]
+      ) {
+        correctPrefixLen++;
+      }
+
+      if (correctPrefixLen >= st.targetWords.length) return;
+
+      while (st.placedTiles.length > correctPrefixLen) {
+        const removed = st.placedTiles.pop();
+        st.bankStatus[removed.bankIdx] = false;
+      }
+
+      const neededWord = st.targetWords[correctPrefixLen];
+      const bankIdx = st.shuffledWords.findIndex(
+        (w, idx) => !st.bankStatus[idx] && w === neededWord
+      );
+      if (bankIdx !== -1) {
+        placeSpeakingBankTile(bIdx, bankIdx);
+      }
+    }
+
+    function resetSpeakingTiles(bIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st || quizState.answered) return;
+      st.placedTiles = [];
+      st.bankStatus = st.shuffledWords.map(() => false);
+      updateSpeakingWordTileUI(bIdx);
+    }
+
+    function revealNextSpeakingTypingWord(bIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st || quizState.answered) return;
+      const inputEl = document.getElementById("sp-input-" + bIdx);
+      if (!inputEl) return;
+
+      const currentWords = tokenizeWords(inputEl.value);
+      let matchLen = 0;
+      while (
+        matchLen < currentWords.length &&
+        matchLen < st.targetWords.length &&
+        normalizeText(currentWords[matchLen]) === normalizeText(st.targetWords[matchLen])
+      ) {
+        matchLen++;
+      }
+
+      const nextIndex = Math.max(matchLen, st.typingHintIndex || 0);
+      if (nextIndex >= st.targetWords.length) return;
+
+      const revealedSlice = st.targetWords.slice(0, nextIndex + 1);
+      st.typingHintIndex = nextIndex + 1;
+      inputEl.value = revealedSlice.join(" ") + (st.typingHintIndex < st.targetWords.length ? " " : "");
+      updateSpeakingTypingBankUI(bIdx);
+      inputEl.focus();
+    }
+
+    function clearSpeakingTypingInput(bIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st || quizState.answered) return;
+      const inputEl = document.getElementById("sp-input-" + bIdx);
+      if (!inputEl) return;
+      inputEl.value = "";
+      st.typingHintIndex = 0;
+      updateSpeakingTypingBankUI(bIdx);
+      inputEl.focus();
+    }
+
+    function appendSpeakingTypingChoiceWord(bIdx, word) {
+      if (quizState.answered) return;
+      const inputEl = document.getElementById("sp-input-" + bIdx);
+      if (!inputEl) return;
+      const current = inputEl.value;
+      const needsSpace = current.length > 0 && !/\s$/.test(current);
+      inputEl.value = current + (needsSpace ? " " : "") + word + " ";
+      updateSpeakingTypingBankUI(bIdx);
+      inputEl.focus();
+    }
+
+    function updateSpeakingTypingBankUI(bIdx) {
+      const st = quizState.speakingWordStates[bIdx];
+      if (!st) return;
+
+      const bankWrap = document.getElementById("sp-typing-bank-wrap-" + bIdx);
+      const bankEl = document.getElementById("sp-typing-bank-" + bIdx);
+      const inputEl = document.getElementById("sp-input-" + bIdx);
+      if (!bankWrap || !bankEl) return;
+
+      if (!config.showTypingChoices) {
+        bankWrap.classList.add("hidden");
+        return;
+      }
+      bankWrap.classList.remove("hidden");
+
+      const typedTokens = inputEl
+        ? tokenizeWords(inputEl.value).map(w => normalizeText(w)).filter(Boolean)
+        : [];
+      const availableCounts = {};
+      typedTokens.forEach(tok => {
+        availableCounts[tok] = (availableCounts[tok] || 0) + 1;
+      });
+
+      bankEl.innerHTML = st.shuffledWords.map(word => {
+        const normWord = normalizeText(word);
+        let isMatched = false;
+        if (normWord && availableCounts[normWord] > 0) {
+          availableCounts[normWord]--;
+          isMatched = true;
+        }
+        const safeWordAttr = escapeHTML(word).replace(/'/g, "&#39;");
+        return `
+          <button type="button" class="word-chip bank ${isMatched ? "typing-used" : ""}"
+            ${quizState.answered ? "disabled" : ""}
+            onclick="appendSpeakingTypingChoiceWord(${bIdx}, '${safeWordAttr}')">
+            ${escapeHTML(word)}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderSpeakingQuestion(item) {
+      const q = item.problem;
+      const targets = item.targetSpeakingChoices;
+      const card = document.getElementById("question-card");
+      const isChoice = config.inputMode === "choice";
+      const isKeyboardManual = !isChoice && config.speakingManualType === "keyboard";
+
+      const dialogueHTML = q.lines.map(line => {
+        const pillClass = line.speaker === "A" ? "speaker-pill a" : "speaker-pill";
+
+        if (!line.blankIndex) {
+          return `
+            <div class="dialogue-row">
+              <span class="${pillClass}">${line.speaker}</span>
+              <div style="font-size:15px; font-weight:500; padding-top:2px;">${escapeHTML(line.text)}</div>
+            </div>
+          `;
+        } else {
+          const bIdx = line.blankIndex;
+          const targetObj = targets[bIdx];
+
+          if (isChoice) {
+            const chosen = quizState.selectedChoices[bIdx] || "";
+            return `
+              <div class="dialogue-row">
+                <span class="${pillClass}">${line.speaker}</span>
+                <div class="stack-xs" style="flex:1;">
+                  <div class="speaking-hint-caption">(${bIdx}) ${escapeHTML(line.jaHint)}</div>
+                  <div style="font-size:15px; font-weight:600; line-height:1.7;">
+                    ${escapeHTML(line.prefix)}
+                    <span class="speaking-blank-inline ${chosen ? "filled" : ""}">
+                      ${chosen ? escapeHTML(chosen) : `(${bIdx})`}
+                    </span>
+                    ${escapeHTML(line.suffix)}
+                  </div>
+                  <div class="speaking-choice-list">
+                    ${line.choices.map((c, cIdx) => {
+                      const isSelected = chosen === c.text;
+                      return `
+                        <button type="button" class="speaking-choice-btn ${isSelected ? "selected" : ""}"
+                          ${quizState.answered ? "disabled" : ""}
+                          onclick="selectSpeakingChoice(${bIdx}, ${cIdx})">
+                          ${escapeHTML(c.text)}
+                        </button>
+                      `;
+                    }).join("")}
+                  </div>
+                </div>
+              </div>
+            `;
+          } else if (isKeyboardManual) {
+            return `
+              <div class="dialogue-row">
+                <span class="${pillClass}">${line.speaker}</span>
+                <div class="stack-sm" style="flex:1;">
+                  <div class="speaking-hint-caption">
+                    (${bIdx}) ${escapeHTML(line.jaHint)}
+                    ${config.includeSpeakingAlt ? ` · 指定: ${escapeHTML(targetObj.text)}` : ""}
+                  </div>
+                  <div class="sentence-inline-row">
+                    ${line.prefix ? `<span>${escapeHTML(line.prefix)}</span>` : ""}
+                    <input id="sp-input-${bIdx}" type="text" class="clean-input-inline" style="flex:1; min-width:180px;"
+                      autocomplete="off" autocapitalize="off" spellcheck="false"
+                      oninput="updateSpeakingTypingBankUI(${bIdx})"
+                      placeholder="(${bIdx}) 英語を入力" />
+                    ${line.suffix ? `<span>${escapeHTML(line.suffix)}</span>` : ""}
+                  </div>
+                  <div class="subtle-toolbar">
+                    <span style="font-size:11px; color:var(--text-muted);">(${bIdx}) 解答欄</span>
+                    <div class="subtle-actions">
+                      <button type="button" class="subtle-link-btn" onclick="revealNextSpeakingTypingWord(${bIdx})">1語ヒント</button>
+                      <button type="button" class="subtle-link-btn" onclick="clearSpeakingTypingInput(${bIdx})">クリア</button>
+                    </div>
+                  </div>
+                  <div id="sp-typing-bank-wrap-${bIdx}" class="stack-xs ${config.showTypingChoices ? "" : "hidden"}">
+                    <div id="sp-typing-bank-${bIdx}" class="word-bank-grid"></div>
+                  </div>
+                </div>
+              </div>
+            `;
+          } else {
+            const st = quizState.speakingWordStates[bIdx];
+            const totalWords = st ? st.targetWords.length : 0;
+            return `
+              <div class="dialogue-row">
+                <span class="${pillClass}">${line.speaker}</span>
+                <div class="stack-sm" style="flex:1;">
+                  <div class="speaking-hint-caption">
+                    (${bIdx}) ${escapeHTML(line.jaHint)}
+                    ${config.includeSpeakingAlt ? ` · 指定: ${escapeHTML(targetObj.text)}` : ""}
+                  </div>
+                  <div class="sentence-inline-row">
+                    ${line.prefix ? `<span>${escapeHTML(line.prefix)}</span>` : ""}
+                    <div id="sp-slots-${bIdx}" class="slots-container" style="flex:1; min-width:180px;"></div>
+                    ${line.suffix ? `<span>${escapeHTML(line.suffix)}</span>` : ""}
+                  </div>
+                  <div class="subtle-toolbar">
+                    <span id="sp-count-${bIdx}">0 / ${totalWords} 語</span>
+                    <div class="subtle-actions">
+                      <button type="button" class="subtle-link-btn" onclick="hintSpeakingNextWord(${bIdx})">1語ヒント</button>
+                      <button type="button" class="subtle-link-btn" onclick="undoSpeakingLastTile(${bIdx})">1語戻す</button>
+                      <button type="button" class="subtle-link-btn" onclick="resetSpeakingTiles(${bIdx})">リセット</button>
+                    </div>
+                  </div>
+                  <div id="sp-bank-${bIdx}" class="word-bank-grid"></div>
+                </div>
+              </div>
+            `;
+          }
+        }
+      }).join("");
+
+      const manualToolbarHTML = !isChoice ? `
+        <div class="subtle-toolbar" style="padding:8px 12px; border-radius:var(--radius-md); background-color:var(--bg-page); border:1px solid var(--border);">
+          <div class="compact-mode-switch">
+            <button type="button" class="compact-mode-btn ${isKeyboardManual ? "active" : ""}" onclick="setSpeakingManualType('keyboard')">キーボード入力</button>
+            <button type="button" class="compact-mode-btn ${!isKeyboardManual ? "active" : ""}" onclick="setSpeakingManualType('tiles')">1単語並べ替え</button>
+          </div>
+          ${isKeyboardManual ? `
+            <button type="button" id="quiz-typing-choices-btn" class="toggle-pill-btn ${config.showTypingChoices ? "on" : ""}" onclick="toggleShowTypingChoices()">
+              <span class="toggle-dot"></span>
+              <span id="quiz-typing-choices-label">単語選択肢表示: ${config.showTypingChoices ? "ON" : "OFF"}</span>
+            </button>
+          ` : `<span style="font-size:11px; color:var(--text-muted);">チップをタップして並べ替え</span>`}
+        </div>
+      ` : "";
+
+      const instructionText = isChoice
+        ? "対話の空欄 (1)・(2) に入る適切な表現を選択しましょう。"
+        : (isKeyboardManual
+          ? "対話の空欄 (1)・(2) に入る英語を入力しましょう。"
+          : "対話の空欄 (1)・(2) に入る単語を順番に並べましょう。");
+
+      card.innerHTML = `
+        ${renderQuestionHeader(
+          q,
+          instructionText,
+          item.activeVar === "variation" ? "Ex2 別表現" : ""
+        )}
+
+        ${manualToolbarHTML}
+
+        <div class="dialogue-block">${dialogueHTML}</div>
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <div id="action-buttons">
+          <button type="button" class="btn-primary" onclick="checkSpeaking()">
+            答え合わせをする <span class="kbd-hint">Enter</span>
+          </button>
+        </div>
+      `;
+
+      if (!isChoice) {
+        if (isKeyboardManual) {
+          q.lines.filter(l => l.blankIndex).forEach(l => {
+            updateSpeakingTypingBankUI(l.blankIndex);
+          });
+          const inp1 = document.getElementById("sp-input-1");
+          if (inp1) inp1.focus();
+        } else {
+          q.lines.filter(l => l.blankIndex).forEach(l => {
+            updateSpeakingWordTileUI(l.blankIndex);
+          });
+        }
+      }
+    }
+
+    function selectSpeakingChoice(blankIndex, choiceIdx) {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const line = item.problem.lines.find(l => l.blankIndex === blankIndex);
+      if (!line || !line.choices[choiceIdx]) return;
+      quizState.selectedChoices[blankIndex] = line.choices[choiceIdx].text;
+      renderSpeakingQuestion(item);
+    }
+
+    function checkSpeaking() {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const targets = item.targetSpeakingChoices;
+      const blankLines = q.lines.filter(l => l.blankIndex);
+      const isChoice = config.inputMode === "choice";
+      const isKeyboardManual = !isChoice && config.speakingManualType === "keyboard";
+
+      const userAnswersMap = {};
+
+      if (isChoice) {
+        const allPicked = blankLines.every(l => Boolean(quizState.selectedChoices[l.blankIndex]));
+        if (!allPicked) {
+          showInlineWarning("空欄 (1) と (2) の両方を選択してください。");
+          return;
+        }
+        blankLines.forEach(l => {
+          userAnswersMap[l.blankIndex] = quizState.selectedChoices[l.blankIndex];
+        });
+      } else if (isKeyboardManual) {
+        for (const l of blankLines) {
+          const bIdx = l.blankIndex;
+          const inputEl = document.getElementById("sp-input-" + bIdx);
+          const val = inputEl ? inputEl.value.trim() : "";
+          if (!val) {
+            showInlineWarning(`空欄 (${bIdx}) の英語を入力してください。`);
+            if (inputEl) inputEl.focus();
+            return;
+          }
+          userAnswersMap[bIdx] = val;
+        }
+        blankLines.forEach(l => {
+          const inputEl = document.getElementById("sp-input-" + l.blankIndex);
+          if (inputEl) inputEl.disabled = true;
+        });
+      } else {
+        for (const l of blankLines) {
+          const bIdx = l.blankIndex;
+          const st = quizState.speakingWordStates[bIdx];
+          if (!st || st.placedTiles.length < st.targetWords.length) {
+            showInlineWarning(`空欄 (${bIdx}) の単語（${st.targetWords.length}語）をすべて並べてください。`);
+            return;
+          }
+          userAnswersMap[bIdx] = st.placedTiles.map(t => t.word).join(" ");
+        }
+      }
+
+      quizState.answered = true;
+
+      const isCorrect = blankLines.every(l => {
+        const idx = l.blankIndex;
+        if (!config.includeSpeakingAlt) {
+          return l.choices.some(c => normalizeText(c.text) === normalizeText(userAnswersMap[idx]));
+        }
+        return normalizeText(userAnswersMap[idx]) === normalizeText(targets[idx].text);
+      });
+
+      const userSummary = blankLines.map(l => `(${l.blankIndex}) ${userAnswersMap[l.blankIndex]}`).join(" / ");
+      quizState.results.push({ item, isCorrect, userAnswer: userSummary });
+
+      if (isChoice) {
+        renderSpeakingQuestion(item);
+      } else if (isKeyboardManual) {
+        blankLines.forEach(l => updateSpeakingTypingBankUI(l.blankIndex));
+      } else {
+        blankLines.forEach(l => updateSpeakingWordTileUI(l.blankIndex));
+      }
+
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `
+        <div class="feedback-banner ${isCorrect ? "correct" : "wrong"}">
+          <div class="feedback-heading">${isCorrect ? "正解" : "不正解"}</div>
+          <div class="stack-xs">
+            ${blankLines.map(l => {
+              const idx = l.blankIndex;
+              const others = l.choices.filter(c => c.text !== targets[idx].text).map(c => c.text).join(" / ");
+              return `
+                <div>
+                  <div class="feedback-answer-text">(${idx}) ${escapeHTML(targets[idx].text)}</div>
+                  <div style="font-size:12px; color:var(--text-muted);">別表現: ${escapeHTML(others)}</div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+
+      renderNextButton();
+    }
+
+    // =========================================================================
+    // 13. RENDER: LISTENING TRANSCRIPT (1-WORD REORDERING / TYPING)
+    // =========================================================================
+    function renderScriptQuestion(item, q) {
+      const card = document.getElementById("question-card");
+      const isChoice = config.inputMode === "choice";
+
+      card.innerHTML = `
+        ${renderQuestionHeader(q, isChoice ? "日本語訳に合うように単語を並べかえましょう。" : "日本語訳に合う英文を入力しましょう。")}
+
+        <div class="prompt-jp-text">${escapeHTML(q.jp)}</div>
+
+        ${isChoice ? `
+          <div class="stack-sm">
+            <div id="script-slots" class="slots-container full"></div>
+            ${renderWordBuilderControls("script-slots")}
+            <div id="tile-bank" class="word-bank-grid"></div>
+          </div>
+        ` : `
+          <div class="stack-sm">
+            <input id="script-input" type="text" class="clean-input" autocomplete="off" autocapitalize="off" spellcheck="false" oninput="updateTypingBankUI('script-input')" placeholder="英文を入力..." />
+            ${renderTypingToolbar("script-input")}
+            ${renderTypingChoicesSection("script-input")}
+          </div>
+        `}
+
+        <div id="feedback-area" class="hidden"></div>
+
+        <div id="action-buttons">
+          <button type="button" class="btn-primary" onclick="checkScript()">
+            答え合わせをする <span class="kbd-hint">Enter</span>
+          </button>
+        </div>
+      `;
+
+      if (isChoice) {
+        updateTileUI("script-slots");
+      } else {
+        updateTypingBankUI("script-input");
+        const inp = document.getElementById("script-input");
+        if (inp) inp.focus();
+      }
+    }
+
+    function checkScript() {
+      if (quizState.answered) return;
+      const item = quizState.items[quizState.currentIndex];
+      const q = item.problem;
+      const isChoice = config.inputMode === "choice";
+
+      let userAnswerText = "";
+      if (isChoice) {
+        if (quizState.placedTiles.length < quizState.targetWords.length) {
+          showInlineWarning(`すべての単語（${quizState.targetWords.length}語）を並べてください。`);
+          return;
+        }
+        userAnswerText = quizState.placedTiles.map(t => t.word).join(" ");
+      } else {
+        const inputEl = document.getElementById("script-input");
+        userAnswerText = inputEl.value.trim();
+        if (!userAnswerText) {
+          showInlineWarning("英文を入力してください。");
+          return;
+        }
+        inputEl.disabled = true;
+      }
+
+      quizState.answered = true;
+      const isCorrect = isChoice
+        ? userAnswerText === q.en
+        : normalizeText(userAnswerText) === normalizeText(q.en);
+
+      quizState.results.push({ item, isCorrect, userAnswer: userAnswerText });
+      if (isChoice) updateTileUI("script-slots");
+      else updateTypingBankUI("script-input");
+
+      const parentEx = LISTENING_EXERCISES.find(e => e.exId === q.exId);
+      const contextLinesHTML = parentEx ? parentEx.sentences.map(s => {
+        const isCurrent = s.en === q.en && s.label === q.sentenceLabel;
+        return `
+          <div class="context-line ${isCurrent ? "current" : ""}">
+            <div style="font-weight:600; color:var(--text-main);">${escapeHTML(s.label)}. ${escapeHTML(s.en)}</div>
+            <div style="color:var(--text-muted);">${escapeHTML(s.jp)}</div>
+          </div>
+        `;
+      }).join("") : "";
+
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `
+        <div class="feedback-banner ${isCorrect ? "correct" : "wrong"}">
+          <div class="feedback-heading">${isCorrect ? "正解" : "不正解"}</div>
+          <div class="feedback-answer-text">${escapeHTML(q.en)}</div>
+          ${parentEx ? `
+            <div>
+              <button type="button" class="accordion-toggle" onclick="document.getElementById('script-context-box').classList.toggle('hidden')">
+                前後文脈を見る
+              </button>
+              <div id="script-context-box" class="context-panel hidden">
+                ${contextLinesHTML}
+              </div>
+            </div>
+          ` : ""}
+        </div>
+      `;
+
+      renderNextButton();
+    }
+
+    // =========================================================================
+    // 14. NAVIGATION & RESULTS
+    // =========================================================================
+    function showInlineWarning(msg) {
+      const fb = document.getElementById("feedback-area");
+      fb.classList.remove("hidden");
+      fb.innerHTML = `<div class="warning-banner">${escapeHTML(msg)}</div>`;
+    }
+
+    function renderNextButton() {
+      const isLast = quizState.currentIndex === quizState.items.length - 1;
+      const btnArea = document.getElementById("action-buttons");
+      btnArea.innerHTML = `
+        <button type="button" class="btn-secondary" onclick="nextQuestion()">
+          ${isLast ? "結果を見る" : "次の問題へ"} <span class="kbd-hint">Enter</span>
+        </button>
+      `;
+    }
+
+    function nextQuestion() {
+      if (quizState.currentIndex < quizState.items.length - 1) {
+        quizState.currentIndex++;
+        loadQuestion();
+      } else {
+        showResults();
+      }
+    }
+
+    function showResults() {
+      showScreen("result");
+
+      const total = quizState.results.length;
+      const correct = quizState.results.filter(r => r.isCorrect).length;
+      const rate = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      document.getElementById("res-rate").textContent = `${rate}%`;
+      document.getElementById("res-sub-stats").textContent = `${correct} / ${total} 問正解`;
+
+      const retryBtn = document.getElementById("btn-retry-mistakes");
+      if (correct < total) retryBtn.classList.remove("hidden");
+      else retryBtn.classList.add("hidden");
+
+      const breakdownEl = document.getElementById("res-breakdown");
+      breakdownEl.innerHTML = quizState.results.map(r => {
+        const q = r.item.problem;
+        let prompt = "";
+        let correctAns = "";
+
+        if (q.type === "speaking") {
+          const b1 = q.lines.find(l => l.blankIndex === 1);
+          const b2 = q.lines.find(l => l.blankIndex === 2);
+          prompt = `${q.theme}（${b1.jaHint} / ${b2.jaHint}）`;
+          correctAns = `(1) ${r.item.targetSpeakingChoices[1].text} / (2) ${r.item.targetSpeakingChoices[2].text}`;
+        } else if (q.type === "script") {
+          prompt = q.jp;
+          correctAns = q.en;
+        } else {
+          prompt = q.ja;
+          correctAns = q.type === "scramble" ? q.fullText : q.answer;
+        }
+
+        return `
+          <div class="result-row">
+            <div class="stack-xs">
+              <div style="font-size:12px; font-weight:600; color:var(--text-muted);">Unit ${q.unit} · ${escapeHTML(q.title)}</div>
+              <div style="font-size:14px; font-weight:600;">${escapeHTML(prompt)}</div>
+              <div style="font-size:12px; color:var(--text-muted);">解答: ${escapeHTML(r.userAnswer)}</div>
+              ${!r.isCorrect ? `<div style="font-size:12px; font-weight:600; color:var(--accent);">正解: ${escapeHTML(correctAns)}</div>` : ""}
+            </div>
+            <span class="result-status ${r.isCorrect ? "ok" : "ng"}">
+              ${r.isCorrect ? "正解" : "要復習"}
+            </span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // 15. TAB 2: LISTENING TRANSCRIPT VIEWER
+    // =========================================================================
+    function renderScriptUnitFilters() {
+      const container = document.getElementById("script-unit-filters");
+      const filters = [{ id: "all", label: "すべて" }, ...UNITS_META.map(u => ({ id: u.id, label: u.label }))];
+
+      container.innerHTML = filters.map(f => {
+        const isActive = scriptViewerState.unitFilter === f.id;
+        const arg = typeof f.id === "string" ? `'${f.id}'` : f.id;
+        return `
+          <button type="button" class="filter-chip ${isActive ? "active" : ""}" onclick="setScriptUnitFilter(${arg})">
+            ${f.label}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function setScriptUnitFilter(unitId) {
+      scriptViewerState.unitFilter = unitId;
+      renderScriptUnitFilters();
+      renderScriptsList();
+    }
+
+    function setScriptDisplayMode(mode) {
+      scriptViewerState.displayMode = mode;
+      scriptViewerState.revealedRows = {};
+
+      ["both", "hide-jp", "hide-en"].forEach(m => {
+        document.getElementById("disp-mode-" + m).classList.toggle("active", m === mode);
+      });
+
+      renderScriptsList();
+    }
+
+    function handleScriptSearch(val) {
+      scriptViewerState.searchQuery = val.trim();
+      const clearBtn = document.getElementById("script-search-clear");
+      clearBtn.classList.toggle("hidden", !scriptViewerState.searchQuery);
+      renderScriptsList();
+    }
+
+    function clearScriptSearch() {
+      document.getElementById("script-search-input").value = "";
+      handleScriptSearch("");
+    }
+
+    function toggleRevealScriptRow(rowKey) {
+      if (scriptViewerState.displayMode === "both") return;
+      scriptViewerState.revealedRows[rowKey] = !scriptViewerState.revealedRows[rowKey];
+      renderScriptsList();
+    }
+
+    function highlightText(text, query) {
+      if (!query) return escapeHTML(text);
+      const escapedQuery = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const regex = new RegExp(`(${escapedQuery})`, "gi");
+      return escapeHTML(text).replace(regex, '<mark class="hl">$1</mark>');
+    }
+
+    function renderScriptsList() {
+      const container = document.getElementById("scripts-list-container");
+      const query = scriptViewerState.searchQuery.toLowerCase();
+      const unitFilter = scriptViewerState.unitFilter;
+      const mode = scriptViewerState.displayMode;
+
+      const filteredUnits = UNITS_META.filter(u => unitFilter === "all" || u.id === unitFilter);
+      let totalMatchedSentences = 0;
+      const htmlParts = [];
+
+      filteredUnits.forEach(u => {
+        const unitExercises = LISTENING_EXERCISES.filter(ex => ex.unit === u.id);
+        let unitCardsHTML = "";
+
+        unitExercises.forEach(ex => {
+          const matchedSentences = ex.sentences
+            .map((s, idx) => ({ ...s, origIdx: idx }))
+            .filter(s => !query || s.en.toLowerCase().includes(query) || s.jp.toLowerCase().includes(query));
+
+          if (matchedSentences.length === 0) return;
+          totalMatchedSentences += matchedSentences.length;
+
+          const rowsHTML = matchedSentences.map(s => {
+            const rowKey = `${ex.exId}-${s.origIdx}`;
+            const isRevealed = Boolean(scriptViewerState.revealedRows[rowKey]);
+            const hideEn = mode === "hide-en" && !isRevealed;
+            const hideJp = mode === "hide-jp" && !isRevealed;
+            const isInteractive = mode !== "both";
+
+            return `
+              <div class="sentence-item ${isInteractive ? "interactive" : ""}" onclick="toggleRevealScriptRow('${rowKey}')">
+                <span class="sentence-num">${escapeHTML(s.label)}</span>
+                <div class="stack-xs" style="flex:1;">
+                  <div style="font-size:14px; font-weight:600; color:var(--text-main);">
+                    ${hideEn ? '<span class="mask-pill">タップして英文を表示</span>' : highlightText(s.en, scriptViewerState.searchQuery)}
+                  </div>
+                  <div style="font-size:13px; color:var(--text-sub);">
+                    ${hideJp ? '<span class="mask-pill">タップして和訳を表示</span>' : highlightText(s.jp, scriptViewerState.searchQuery)}
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join("");
+
+          unitCardsHTML += `
+            <div class="ex-block">
+              <div class="ex-block-head">
+                <span class="ex-block-title">${escapeHTML(ex.exerciseLabel)} · ${escapeHTML(ex.fileRef)}</span>
+                <button type="button" class="ex-practice-link" onclick="practiceSpecificListeningExercise('${ex.exId}')">
+                  並べ替え演習 →
+                </button>
+              </div>
+              <div>${rowsHTML}</div>
+            </div>
+          `;
+        });
+
+        if (unitCardsHTML) {
+          htmlParts.push(`
+            <section>
+              <h3 class="unit-section-title">${escapeHTML(u.label)} <span>${escapeHTML(u.topic)}</span></h3>
+              <div class="stack-md">${unitCardsHTML}</div>
+            </section>
+          `);
+        }
+      });
+
+      document.getElementById("script-match-count").textContent = `${totalMatchedSentences}文`;
+
+      if (htmlParts.length === 0) {
+        container.innerHTML = `
+          <div class="card" style="text-align:center;">
+            <div style="font-size:14px; font-weight:600; margin-bottom:4px;">該当する文章が見つかりませんでした</div>
+            <div style="font-size:13px; color:var(--text-muted);">別のキーワードで検索するか、フィルターを「すべて」に戻してください。</div>
+          </div>
+        `;
+      } else {
+        container.innerHTML = htmlParts.join("");
+      }
+    }
+
+    function practiceSpecificListeningExercise(exId) {
+      const ex = LISTENING_EXERCISES.find(e => e.exId === exId);
+      if (!ex) return;
+
+      const customItems = ex.sentences.map((s, idx) => ({
+        problem: {
+          id: `${ex.exId}-${idx}`,
+          unit: ex.unit,
+          section: "script",
+          type: "script",
+          exId: ex.exId,
+          exerciseLabel: ex.exerciseLabel,
+          fileRef: ex.fileRef,
+          sentenceLabel: s.label,
+          title: `${ex.exerciseLabel} [${s.label}]`,
+          theme: `Unit ${ex.unit} · ${ex.exerciseLabel}`,
+          jp: s.jp,
+          en: s.en,
+          words: tokenizeWords(s.en)
+        },
+        activeVar: "standard"
+      }));
+
+      switchMainTab("practice");
+      startQuiz(customItems);
+    }
+
+    // =========================================================================
+    // 16. TAB 3: VARIATION GUIDE
+    // =========================================================================
+    function renderVariationGuide() {
+      const container = document.getElementById("variation-guide-container");
+      container.innerHTML = VARIATION_GUIDE.map(group => `
+        <div class="guide-card">
+          <div class="guide-card-head">${escapeHTML(group.unit)}</div>
+          <div>
+            ${group.items.map(item => `
+              <div class="guide-row">
+                <div class="guide-target">${escapeHTML(item.target)}</div>
+                <div style="font-weight:600; color:var(--text-main);">
+                  元の表現: <span style="color:var(--accent);">${escapeHTML(item.orig)}</span>
+                </div>
+                <div style="color:var(--text-sub); margin-top:2px;">
+                  入れ替え例: ${escapeHTML(item.change)}
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    window.onload = init;
+  </script>
+</body>
+</html>
